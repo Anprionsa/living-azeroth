@@ -28,7 +28,7 @@ The data is canonical for what a talent does; the documents rendered on the page
 
 ## Forever issue tracker
 
-`index.html` tracks WoW Forever beta community issues against the team's stated goals, with who on the team each issue lands with. The working copy is a hosted page with a shared database; the site carries a dated snapshot of it. To refresh the snapshot, export the store's `issues`, `goals`, `team`, `premise`, and `meta` collections (one JSON file per document, in `<export>/<collection>/<id>.json`) and run:
+`index.html` tracks WoW Forever community issues, from the beta through launch, against the team's stated goals, with who on the team each issue lands with. The working copy is a hosted page with a shared database; the site carries a dated snapshot of it. To refresh the snapshot, export the store's `issues`, `goals`, `team`, `premise`, and `meta` collections (one JSON file per document, in `<export>/<collection>/<id>.json`) and run:
 
 ```bash
 python tools/build_forever_tracker.py <export> --date YYYY-MM-DD

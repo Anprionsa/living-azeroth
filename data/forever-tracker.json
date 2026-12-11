@@ -2,28 +2,40 @@
  "issues": [
   {
    "id": "ah-price-controls",
-   "title": "Auction house and vendor price controls",
-   "category": "Professions and economy",
-   "type": "Design",
-   "status": "open",
-   "fit": "compatible",
-   "firstSeen": "2026-10-09",
-   "lastChecked": "2026-10-09",
-   "community": "A forum thread says the auction house throws an error when listing below the current price (\"It feels like the AH has training wheels on\"). Crafted wands were cut to 1 copper at vendors on Oct 1, which killed a leveling income source.",
-   "blizzard": "Wand vendor prices were partly restored on Oct 8 after complaints. At the Sept 17 Q&A, Blizzard said it would adjust material and consumable supply as needed. Nothing on the listing error. Stone (4Gamers): players will earn \"significantly more gold\" than in 2004-05.",
    "ask": "Ask what the listing rule is. A floor under undercutting is a market rule players should be told about, not find through an error.",
+   "blizzard": "Wand vendor prices were partly restored on Oct 8 after complaints. At the Sept 17 Q&A, Blizzard said it would adjust material and consumable supply as needed. Nothing on the listing error. Stone (4Gamers): players will earn \"significantly more gold\" than in 2004-05.",
+   "category": "Professions and economy",
+   "community": "A forum thread says the auction house throws an error when listing below the current price (\"It feels like the AH has training wheels on\"). Crafted wands were cut to 1 copper at vendors on Oct 1, which killed a leveling income source.",
+   "firstSeen": "2026-10-09",
+   "fit": "compatible",
+   "lastChecked": "2026-11-27",
+   "owner": "",
+   "relayed": false,
    "sources": [
     {
      "label": "4Gamers: Stone and Longdale interview (Chinese)",
      "url": "https://www.4gamers.com.tw/news/detail/82510/wow-forever-gdkp-ban-europe-america-sd-high-elf"
+    },
+    {
+     "label": "Wowhead: are vendor shuffles dead?",
+     "url": "https://www.wowhead.com/forever/news/are-vendor-shuffles-dead-in-wow-forever-383458"
     }
    ],
-   "relayed": false,
-   "owner": "",
+   "status": "open",
+   "title": "Auction house and vendor price controls",
+   "type": "Design",
    "updates": [
     {
      "date": "2026-10-09",
      "note": "Logged from the working notes."
+    },
+    {
+     "date": "2026-10-15",
+     "note": "Oct 15 build: many crafted items' vendor prices cut again. The auction house now shows equip level and suffix stats."
+    },
+    {
+     "date": "2026-11-27",
+     "note": "Economy holds: a Blizzard staffer said support \"really doesn't have any involvement on those holds.\""
     }
    ]
   },
@@ -88,7 +100,7 @@
    "community": "Environments praised, including the new zones. Player models, armor, weapons, and creatures don't look like the same game. The toggle only covers player models. A Reddit post names the gap: Classic is pulp fantasy (noisy handmade detail, real metal, earthy palette with saturated accents), retail is whimsical high fantasy. Evidence cited: the new Cindercloth set, foam-looking new weapons, the new paladin mount, and the Skyborne's pastel design language.",
    "firstSeen": "2026-09-14",
    "fit": "compatible",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-10-16",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -131,6 +143,10 @@
     {
      "label": "Blizzard: Beta development notes, Oct 8 build",
      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-8/2360696/5"
+    },
+    {
+     "label": "Kaivax: datamined in the latest beta build",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2385060"
     }
    ],
    "status": "acknowledged",
@@ -160,18 +176,22 @@
     {
      "date": "2026-10-08",
      "note": "More swaps: character creation portraits have SD versions with the SD toggle on, oversized shoulders on new armor sets were shrunk, and Greenfield said dwarf armor attachment problems are being looked at for launch. A small thread questioning the Incubus downgrade (\"Whats this obsession with old ugly SD graphics\") shows the other side exists, but it's far smaller."
+    },
+    {
+     "date": "2026-10-16",
+     "note": "Datamined art for a wolfpack mount, a seasonal pet, a tent toy and Blademaster and totem ensembles drew complaints that it didn't fit. Kaivax: \"these assets are not intended for this version of World of Warcraft.\" None appeared in the shop through Dec 10."
     }
    ]
   },
   {
    "id": "auto-shot-timing",
-   "ask": "Nothing to send. Useful as the first confirmed case of retail behavior inherited by default.",
-   "blizzard": "Confirmed unintended (Sept 23). As of Oct 9 the ranged code needs a rework, which is underway; no date.",
+   "ask": "Nothing to send.",
+   "blizzard": "Oct 15 build: Auto Shot and wands need you to stand still for 0.5 seconds, \"matching early versions of World of Warcraft.\" A macro-spam bypass was hotfixed (#361). The remaining cast time was ruled intended and closed as feedback (#387, Oct 20).",
    "category": "Classes",
    "community": "The 0.5-second windup before Auto Shot and wand shots isn't working, so ranged users barely stop moving. Some want to keep it. Others say indefinite kiting breaks the open world.",
    "firstSeen": "2026-09-23",
    "fit": "bug",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-10-20",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -190,9 +210,21 @@
     {
      "label": "Community bug tracker #14",
      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/14"
+    },
+    {
+     "label": "Blizzard: Beta development notes, Oct 15 build",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2360696"
+    },
+    {
+     "label": "Community bug tracker #361",
+     "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/361"
+    },
+    {
+     "label": "Community bug tracker #387",
+     "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/387"
     }
    ],
-   "status": "change-coming",
+   "status": "fixed",
    "title": "Auto Shot and wand fire almost instantly",
    "type": "Bug",
    "updates": [
@@ -211,18 +243,120 @@
     {
      "date": "2026-10-09",
      "note": "Not fixed. Auto Shot still has a 0.1 to 0.2 second cast. On the community tracker: \"This is a known issue. Ranged code needs a rework and it's being worked on\" (#289). A larger job than the quick fix reported on Sept 23. The related bug, melee resetting Auto Shot, is also confirmed (#14)."
+    },
+    {
+     "date": "2026-10-15",
+     "note": "Fixed in the Oct 15 build: 0.5 seconds standing still before Auto Shot and wand shots. A macro that spammed Auto Shot skipped the windup; hotfixed (#361)."
+    },
+    {
+     "date": "2026-10-20",
+     "note": "#387 (\"Auto Shot combines the drawbacks of Classic Era and WotLK mechanics\") closed by AidanZMoon as feedback. A commenter: \"The cast time is intended.\""
+    }
+   ]
+  },
+  {
+   "id": "bg-queues",
+   "ask": "Nothing to send.",
+   "blizzard": "No post. The reporter says it was fixed as of Nov 25, 09:00 CET, and closed the issue.",
+   "category": "PvP and layering",
+   "community": "Solo battleground queues never popped for some players, reported from NA, EU, Asia and Taiwan (#538, #604).",
+   "firstSeen": "2026-11-16",
+   "fit": "bug",
+   "lastChecked": "2026-11-25",
+   "owner": "",
+   "relayed": false,
+   "sources": [
+    {
+     "label": "Community bug tracker #538",
+     "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/538"
+    },
+    {
+     "label": "Community bug tracker #604",
+     "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/604"
+    }
+   ],
+   "status": "fixed",
+   "title": "Battleground queues don't pop for some players",
+   "type": "Bug",
+   "updates": [
+    {
+     "date": "2026-11-16",
+     "note": "Filed (#538)."
+    },
+    {
+     "date": "2026-11-23",
+     "note": "EU report merged as a duplicate (#604)."
+    },
+    {
+     "date": "2026-11-25",
+     "note": "Reported fixed; closed."
+    }
+   ]
+  },
+  {
+   "id": "blackmaw-gold-exploit",
+   "ask": "Nothing to send on the farm. The lasting ask is consistency: post the rule before the next exploit, so enforcement doesn't look like it depends on who's watching.",
+   "blizzard": "Nov 16: Blackmaw Hold enemies no longer drop loot. Kaivax (Nov 17): \"we are in the process of removing all such gold earned, as well as applying account suspensions to significant abusers.\" Customer Support (Nov 18): the thresholds were fixed and \"the same for streamers.\"",
+   "category": "Professions and economy",
+   "community": "On the second weekend, a vendor-loot farm in Blackmaw Hold (over 100 gold an hour, per Wowhead) spread, including on streams. Forum threads accuse Blizzard of a double standard for streamers (\"BAN STREAMERS, the double standard will make your players quit the game\").",
+   "firstSeen": "2026-11-14",
+   "fit": "bug",
+   "lastChecked": "2026-11-23",
+   "owner": "",
+   "relayed": false,
+   "sources": [
+    {
+     "label": "Kaivax: Actions for Blackmaw Hold abuse, Nov 17",
+     "url": "https://us.forums.blizzard.com/en/wow/t/actions-for-blackmaw-hold-abuse-november-17/2419757"
+    },
+    {
+     "label": "PC Gamer: the now-hotfixed grind",
+     "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-economy-has-a-problem-as-a-now-hotfixed-grind-rakes-in-thousands-of-gold-for-the-people-who-got-in-early/"
+    },
+    {
+     "label": "GameSpot: exploit lands streamers in hot water",
+     "url": "https://www.gamespot.com/articles/wow-forever-exploit-lands-streamers-in-hot-water-after-farming-thousands-of-gold/"
+    },
+    {
+     "label": "Dexerto: players say streamers got away with it",
+     "url": "https://www.dexerto.com/world-of-warcraft/wow-forever-players-say-twitch-streamers-are-getting-away-with-the-same-gold-trick-that-got-them-banned-3429090/"
+    }
+   ],
+   "status": "fixed",
+   "title": "Blackmaw Hold gold farm",
+   "type": "Bug",
+   "updates": [
+    {
+     "date": "2026-11-14",
+     "note": "The farm spreads over the weekend."
+    },
+    {
+     "date": "2026-11-16",
+     "note": "Hotfix: Blackmaw Hold enemies stop dropping loot."
+    },
+    {
+     "date": "2026-11-17",
+     "note": "Kaivax: gold removed, suspensions for significant abusers, after \"investigating the overall economic impact.\""
+    },
+    {
+     "date": "2026-11-18",
+     "note": "Support: fixed thresholds, the same for streamers."
+    },
+    {
+     "date": "2026-11-23",
+     "note": "Kotaku: Blizzard is \"still playing whack-a-mole\" with gold exploits."
     }
    ]
   },
   {
    "id": "caster-weak-early",
-   "ask": "Recheck a druid at 10 and 20 against a mage and hunter. If the gap closes, this is done.",
-   "blizzard": "Sept 24 build: Wrath base damage up about 50%; druid heals can crit. Several notes describe smoothing progression moments while leveling.",
+   "ask": "Ask where the added spell power gear goes: quest rewards in the 15 to 40 zones, not dungeon drops, so solo casters see it.",
+   "blizzard": "Partly fixed in beta (Wrath up about 50%, druid heal crits). Podcast 8 (Nov 19): Zierhut says there isn't enough spell power gear for levels 15 to 40, and more is coming.",
    "category": "Classes",
    "community": "A player quit druid at 10 for hitting half as hard as their hunter and mage. Wrath for 14-21 against a mage Fireball for 50-60. Bear form meleeing for 10-15, partly because forms now scale with weapons. 62 replies in four hours.",
    "firstSeen": "2026-09-21",
    "fit": "compatible",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-11-19",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -245,9 +379,13 @@
     {
      "label": "Community bug tracker #243",
      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/243"
+    },
+    {
+     "label": "Forum: Podcast 8 summary",
+     "url": "https://us.forums.blizzard.com/en/wow/t/podcast-8-summary/2422612"
     }
    ],
-   "status": "fixed",
+   "status": "change-coming",
    "title": "Druid and casters weak before first spell power weapon",
    "type": "Design",
    "updates": [
@@ -266,6 +404,10 @@
     {
      "date": "2026-10-09",
      "note": "A new community tracker report says spell power weapons are close to absent from world quests (#243, not reviewed yet). If it holds, the gear the base damage cuts assume arrives later than modeled."
+    },
+    {
+     "date": "2026-11-19",
+     "note": "Podcast 8: Zierhut admits there isn't enough spell power gear between 15 and 40, with more coming. Balance druid's Wrath and Starfire talents will likely merge and Moonfury will be reworked."
     }
    ]
   },
@@ -277,7 +419,7 @@
    "community": "Players collecting three relics in Stormrage Barrow Den got \"no loot\" errors; relics were lootable by one person at a time, and griefers spam-clicked them to block others.",
    "firstSeen": "2026-09-27",
    "fit": "bug",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-10-16",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -288,6 +430,10 @@
     {
      "label": "Blizzard: Beta development notes, Oct 1 build",
      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-1/2360696/4"
+    },
+    {
+     "label": "Kaivax: druid cat form quest hotfix",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2384010"
     }
    ],
    "status": "fixed",
@@ -301,6 +447,14 @@
     {
      "date": "2026-10-01",
      "note": "The Oct 1 build notes list the loot fix."
+    },
+    {
+     "date": "2026-10-14",
+     "note": "Unlootable for hours again in Moonglade, with players blaming Horde griefing or a stuck object."
+    },
+    {
+     "date": "2026-10-16",
+     "note": "Kaivax: hotfixed."
     }
    ]
   },
@@ -353,23 +507,27 @@
   },
   {
    "id": "chat-moderation",
-   "title": "Racism and abuse in general and trade chat",
-   "category": "UI and names",
-   "type": "Request",
-   "status": "open",
-   "fit": "compatible",
-   "firstSeen": "2026-10-09",
-   "lastChecked": "2026-10-09",
-   "community": "\"Since when did open racism become acceptable in WoW?\" (770+ replies, 1,495 likes) and \"Chat cesspool\" ask for real enforcement in general and trade chat, alongside the name enforcement.",
-   "blizzard": "No response found. Name enforcement has been active since Sept 24; nothing public on chat.",
    "ask": "Ask for the same enforcement on chat that names got. Protecting the social experience is one of the four pillars.",
-   "sources": [],
-   "relayed": false,
+   "blizzard": "No response found. Name enforcement has been active since Sept 24; nothing public on chat.",
+   "category": "UI and names",
+   "community": "\"Since when did open racism become acceptable in WoW?\" (770+ replies, 1,495 likes) and \"Chat cesspool\" ask for real enforcement in general and trade chat, alongside the name enforcement.",
+   "firstSeen": "2026-10-09",
+   "fit": "compatible",
+   "lastChecked": "2026-10-11",
    "owner": "",
+   "relayed": false,
+   "sources": [],
+   "status": "open",
+   "title": "Racism and abuse in general and trade chat",
+   "type": "Request",
    "updates": [
     {
      "date": "2026-10-09",
      "note": "Logged from the working notes."
+    },
+    {
+     "date": "2026-10-11",
+     "note": "\"Racism on the WoW Forever Beta Needs to Be Taken Seriously\" (370 likes) describes harassment over non-English chat and names, and asks for enforcement. No reply."
     }
    ]
   },
@@ -381,7 +539,7 @@
    "community": "Hunter pets losing abilities on relog, casting interrupted by auto-attack, spellcasting timing.",
    "firstSeen": "2026-09-18",
    "fit": "bug",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-12-08",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -392,6 +550,34 @@
     {
      "label": "Community bug tracker #265",
      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/265"
+    },
+    {
+     "label": "Community bug tracker #356",
+     "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/356"
+    },
+    {
+     "label": "Community bug tracker #354",
+     "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/354"
+    },
+    {
+     "label": "Community bug tracker #369",
+     "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/369"
+    },
+    {
+     "label": "Community bug tracker #555",
+     "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/555"
+    },
+    {
+     "label": "Community bug tracker #633",
+     "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/633"
+    },
+    {
+     "label": "Kaivax: Class tuning incoming, Dec 4 and 7",
+     "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971"
+    },
+    {
+     "label": "Gamerfuzion: Dec 8 hotfixes",
+     "url": "https://www.gamerfuzion.com/world-of-warcraft-forever-december-8-hotfixes-pet-health-consumables-craftsmans-writs-raids-tonight/"
     }
    ],
    "status": "open",
@@ -405,6 +591,34 @@
     {
      "date": "2026-10-09",
      "note": "Known, not fixed: macros cast the highest rank of an override spell even if you don't know it, breaking Vanguard Charge macros below max rank (#265, sent to engineering). Arcane Missiles doesn't lose ticks to pushback (#21). The spell queue window breaks with on-next-hit abilities (#22). Bear Form multiplies temporary armor buffs (#20)."
+    },
+    {
+     "date": "2026-10-10",
+     "note": "Rulings: Divine Aegis stacking intended (#286), Renew crits not triggering it intended (#295), Penance's Renewed Hope once per cast intended (#288). Three of four were errors in the class articles, not the game."
+    },
+    {
+     "date": "2026-10-13",
+     "note": "Fixed for Oct 15: Faerie Fire rank stacking (#308), Siphon Life crits (#303), inverted Frost Channeling threat (#324) and Improved Mend Pet cost (#316), Mind Vision interrupting drinking (#321). Tremor Totem stays at 30 yards (#301)."
+    },
+    {
+     "date": "2026-10-15",
+     "note": "Oct 15 build breaks: stance and stealth bars stop paging (#356), Grounding Totem breaks on non-damaging spells (#354, hotfix promised), Power Word: Shield can't refresh at equal strength (#379), Touch of the Grave misses almost every time (#369). Furor now keeps cat energy, reversing the tracker ruling (#127). Faerie Fire in form no longer procs Omen of Clarity, filed as a fix; players dispute it."
+    },
+    {
+     "date": "2026-11-16",
+     "note": "Hotfixes: Vampiric Embrace party healing halved; Windfury Totem fixed."
+    },
+    {
+     "date": "2026-11-25",
+     "note": "Armor-reduction debuffs not reducing mitigation in dungeons, marked critical, shows as done (#555). AidanZMoon on Summon Hawk: \"there's no way to get all of the behaviors players want with Hawks currently without introducing a new button\" (#633)."
+    },
+    {
+     "date": "2026-12-07",
+     "note": "Class tuning in two batches (Dec 4 and 7), \"to bring those that are under- and over-performing closer together\": hunters down across specs, rogues, Shadow priests and shamans up, druid and paladin tank threat adjusted."
+    },
+    {
+     "date": "2026-12-08",
+     "note": "Hunter and warlock pets: base health +25%, auto attack damage -20%, called a bug fix. Hunter pets take the hunter's ranged hit."
     }
    ]
   },
@@ -557,7 +771,7 @@
    "community": "Dalaran is live in the beta as an Alliance sanctuary: trainers, seven profession trainers, a stable master, barber, transmogrifier, and battlemasters for all four battlegrounds. Horde aren't welcome inside the walls. It's the Wrath-sized city with Wrath's shop and NPC names.",
    "firstSeen": "2026-09-29",
    "fit": "compatible",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-10-15",
    "owner": "Josh Greenfield",
    "relayed": false,
    "sources": [
@@ -580,6 +794,10 @@
     {
      "label": "WoW Forever Podcast, episode 3 (dungeons)",
      "url": "https://www.youtube.com/watch?v=LwOWAf06YPg"
+    },
+    {
+     "label": "Blizzard: Beta development notes, Oct 15 build",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2360696"
     }
    ],
    "status": "wont-change",
@@ -597,21 +815,24 @@
     {
      "date": "2026-10-09",
      "note": "Greenfield on X: \"horde having full access to Dalaran isn't really intended. We'll take a look at this tomorrow and likely get some adjustments out.\" Horde earning Kirin Tor reputation is already fixed internally. Podcast 3: Hartman said the team planned separate faction entrances to the dungeon, then used the Horde sewer route for both because it paced better. On faction asymmetry in general: \"Not all content is for every race class combo.\""
+    },
+    {
+     "date": "2026-10-15",
+     "note": "Oct 15 build: Horde \"are no longer welcome in Dalaran under any circumstances and will be attacked on sight.\" The City of Dalaran dungeon stays open to them, and Horde Kirin Tor reputation is fixed."
     }
    ]
   },
   {
    "id": "dalaran-arcane-immune",
-   "title": "Dalaran's arcane-immune enemies",
-   "category": "Classes",
-   "type": "Design",
-   "status": "wont-change",
-   "fit": "compatible",
-   "firstSeen": "2026-10-08",
-   "lastChecked": "2026-10-09",
-   "community": "City of Dalaran is heavy on arcane-immune enemies, and Arcane mages complained in testing. Arcane immunity also blocks non-damage debuffs, so Hunter's Mark doesn't land on Dalaran's elementals (#296, not reviewed yet).",
-   "blizzard": "Podcast 3: creatures should act the way you'd expect, and other dungeons will challenge different classes.",
    "ask": "Accept the immunity, and ask that it block damage only, so utility like Hunter's Mark still lands. That part is a bug report, not a design change.",
+   "blizzard": "Podcast 3: creatures should act the way you'd expect, and other dungeons will challenge different classes.",
+   "category": "Classes",
+   "community": "City of Dalaran is heavy on arcane-immune enemies, and Arcane mages complained in testing. Arcane immunity also blocks non-damage debuffs, so Hunter's Mark doesn't land on Dalaran's elementals (#296, not reviewed yet).",
+   "firstSeen": "2026-10-08",
+   "fit": "compatible",
+   "lastChecked": "2026-10-09",
+   "owner": "",
+   "relayed": false,
    "sources": [
     {
      "label": "WoW Forever Podcast, episode 3 (dungeons)",
@@ -622,8 +843,9 @@
      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/296"
     }
    ],
-   "relayed": false,
-   "owner": "",
+   "status": "wont-change",
+   "title": "Dalaran's arcane-immune enemies",
+   "type": "Design",
    "updates": [
     {
      "date": "2026-10-08",
@@ -633,16 +855,15 @@
   },
   {
    "id": "dungeon-maps-stones",
-   "title": "No dungeon maps, no summoning stones",
+   "ask": "Reversal ask, reasoned on the pillars. Nothing new to send.",
+   "blizzard": "Stated decisions. Podcast 3 (Hartman, Ryder) on maps and stones. TechRadar (Oct 11): stones would \"shrink the world\" and \"marginalize part of the identity of a class like Warlock,\" failing \"Nurture and Protect Social Experiences\" and \"World as the Main Character.\" Ritual of Summoning into instances was closed off by Oct 10 (#198).",
    "category": "Leveling and difficulty",
-   "type": "Design",
-   "status": "wont-change",
-   "fit": "reversal",
-   "firstSeen": "2026-10-08",
-   "lastChecked": "2026-10-09",
    "community": "Forever's dungeons have no maps, and summoning stones won't summon. Some new dungeons are large: one is \"at least four times as big\" as City of Dalaran, and Blackmaw Hold is probably bigger than Blackrock Depths.",
-   "blizzard": "Stated decisions (podcast 3). Hartman: \"If you have a dungeon map, people find the shortest route possible and try to avoid stuff.\" Summoning stones won't summon because travel \"has value,\" and shortcuts shrink the world and concentrate PvP at hot spots. Ryder: dungeons should feel \"apathetic to the player's existence.\"",
-   "ask": "Reversal ask; both are reasoned decisions. Worth watching: Ritual of Summoning can currently port players into an instance from outside the zone (#198, Seen, open), which cuts against the travel reasoning.",
+   "firstSeen": "2026-10-08",
+   "fit": "reversal",
+   "lastChecked": "2026-10-11",
+   "owner": "Jay Hartman",
+   "relayed": false,
    "sources": [
     {
      "label": "WoW Forever Podcast, episode 3 (dungeons)",
@@ -651,26 +872,39 @@
     {
      "label": "Community bug tracker #198",
      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/198"
+    },
+    {
+     "label": "TechRadar: why no summoning stones",
+     "url": "https://www.techradar.com/gaming/blizzard-explains-why-wow-forever-wont-have-summoning-stones-says-easy-quick-access-to-teleports-shrink-the-world-and-easily-erodes-its-core-design-pillars"
     }
    ],
-   "relayed": false,
-   "owner": "Jay Hartman",
+   "status": "wont-change",
+   "title": "No dungeon maps, no summoning stones",
+   "type": "Design",
    "updates": [
     {
      "date": "2026-10-08",
      "note": "Logged from the working notes."
+    },
+    {
+     "date": "2026-10-10",
+     "note": "Ritual of Summoning no longer works into instances, closing #198."
+    },
+    {
+     "date": "2026-10-11",
+     "note": "TechRadar: summoning stones fail two pillars; the team has to \"hold the line when it comes to our pillars.\" The same week, \"Summoning stones please\" reached 101 likes."
     }
    ]
   },
   {
    "id": "dungeon-xp",
-   "ask": "Rerun a dungeon at level with the party fix before judging the 20%. A flat cut can't tell a farming loop from a group doing Wailing Caverns twice for Deviate Hides. Daily diminishing returns on repeat runs can, and it's still the cleanest compatible ask.",
-   "blizzard": "Partly reversed. Oct 1: dungeon quest bonus XP cut 50%. Oct 8: kill XP up about 20% and the party-level XP bug fixed, which Blizzard expects to matter more. Ryder (podcast 3): the cut wasn't congruent with Classic dungeon quests built for repeat runs. Greenfield: dungeon leveling should now be close to optimal questing with perfect play.",
+   "ask": "Run the same dungeon at level now, with the 60% kill XP and the 12-level rule, before asking for more. The open part is roles: tanks and healers still have no reason to rerun once their quests are done. Ask for a role or completion bonus, not a flat XP raise.",
+   "blizzard": "Reversed in steps after launch. Nov 8 hotfix: dungeon kill XP up 50%, which Kaivax said took it \"from 40% of the values in Classic Era to 60%.\" Nov 13: kills worth no XP to the party if any member trivializes the enemy, revised Nov 14 to only when a player is more than 12 levels above it. Nov 20: dungeon resets cut from 10 to 5 per hour. Earlier, in beta: Oct 1 quest bonus cut 50%, Oct 8 kill XP up about 20% plus the party-level fix.",
    "category": "Leveling and difficulty",
    "community": "A full run is worth about 1 to 1.5 bars. 9 to 18 XP per elite in Ragefire Chasm. Groups run each dungeon once, skip every pack, and never come back. Defenders say a first clear pays about three runs' worth. The Oct 1 quest XP cut set off the beta's biggest argument: three threads past 1,000 replies in a week. Healers, tanks, and friends-and-family groups level through dungeons.",
    "firstSeen": "2026-09-19",
    "fit": "compatible",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-11-20",
    "owner": "Josh Greenfield",
    "relayed": false,
    "sources": [
@@ -725,6 +959,26 @@
     {
      "label": "Johnny Cash on X: dungeons are fun",
      "url": "https://x.com/QuestTheLine/status/2108239926026477607"
+    },
+    {
+     "label": "Kaivax: Player-level dungeon XP adjustment, Nov 14",
+     "url": "https://us.forums.blizzard.com/en/wow/t/player-level-dungeon-xp-adjustment-november-14/2416343"
+    },
+    {
+     "label": "Icy Veins: players blame dungeon XP nerfs for toxic groups and healer shortages",
+     "url": "https://www.icy-veins.com/wow-forever/news/wow-forever-players-blame-dungeon-xp-nerfs-for-toxic-groups-and-healer-shortages/"
+    },
+    {
+     "label": "Massively OP: Forever struggles to balance dungeon mob and quest XP",
+     "url": "https://massivelyop.com/2026/11/10/world-of-warcraft-forever-struggles-to-find-the-right-balance-of-dungeon-mob-and-quest-xp/"
+    },
+    {
+     "label": "Blizzard: WoW Forever hotfixes (living thread)",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2403040"
+    },
+    {
+     "label": "Forum: Podcast 8 summary",
+     "url": "https://us.forums.blizzard.com/en/wow/t/podcast-8-summary/2422612"
     }
    ],
    "status": "fixed",
@@ -758,6 +1012,38 @@
     {
      "date": "2026-10-08",
      "note": "Podcast 3: Rowan Ryder conceded \"the XP change just wasn't congruent with a lot of classic quest design in dungeons,\" naming quests like Deviate Hides that assume several runs, and said \"just grinding dungeons isn't the optimal way to play.\" Greenfield said that with perfect play dungeon leveling should now be close to optimal questing. Johnny Cash on X: \"We want the open world to be lively, but dungeons are fun, too!\" First reaction, \"20% was a joke of a fix\" (390 replies), came before most players had tried the party fix."
+    },
+    {
+     "date": "2026-10-14",
+     "note": "Second-order effects in the forums: \"Tank just left my dungeon group in the middle of WC because he finished his quest\" (373 likes) and \"39xp a kill in deadmines.\" Threads predict paid boosting and hybrids need-rolling everything, since everyone levels as DPS."
+    },
+    {
+     "date": "2026-11-02",
+     "note": "Per third-party summaries of the final beta notes, launch shipped with no dungeon XP change."
+    },
+    {
+     "date": "2026-11-08",
+     "note": "Hotfix at about 11:05 a.m. PST: dungeon kill XP up 50%, \"so it feels better to go back in for more runs\" (Kaivax). Icy Veins the same day: players blame the dungeon XP nerfs for toxic groups and a healer shortage."
+    },
+    {
+     "date": "2026-11-10",
+     "note": "Kaivax, in \"The majority WANTS increased dungeon XP\": the hotfix \"took dungeon kill XP from 40% of the values in Classic Era to 60%,\" which Blizzard feels fits the rest of Forever's content. That thread passed 4,000 replies by Nov 19 (third-party count)."
+    },
+    {
+     "date": "2026-11-13",
+     "note": "Anti-boosting hotfix: no kill XP for the party if the enemy is trivial to any member. Players reported dungeons giving no XP at all."
+    },
+    {
+     "date": "2026-11-14",
+     "note": "Kaivax: the Nov 13 rule \"missed the mark because of the overall level range of the enemies.\" XP is now nullified only when a player is more than 12 levels above the enemies."
+    },
+    {
+     "date": "2026-11-19",
+     "note": "Podcast 8: tanks are plentiful because Protection paladin and warrior feel good, but the healer shortage persists."
+    },
+    {
+     "date": "2026-11-20",
+     "note": "Hotfix: each dungeon can be reset and entered 5 times per hour, down from 10. Aimed at farming loops, not leveling groups."
     }
    ]
   },
@@ -806,6 +1092,45 @@
    "updates": []
   },
   {
+   "id": "economy-holds",
+   "ask": "Ask for the rule on gifted gold and a way to refuse unsolicited mail, so a hold can't be planted on someone.",
+   "blizzard": "Kaivax (Oct 13): \"There may be false positives while things are fine tuned,\" a hold alone leaves \"no permanent strikes,\" and the systems \"will also be deployed to all versions of World of Warcraft if proven successful.\" Customer Support later confirmed some RMT bans were false positives (secondhand). Nov 27: support \"really doesn't have any involvement on those holds.\"",
+   "category": "Professions and economy",
+   "community": "Accounts suspected of buying or selling gold lose trade, mail, guild bank and auction house access while Blizzard investigates. Players report strangers mailing streamers exactly 7 gold from characters deleted right after, so the mail can't be returned (unverified). Others were held after a friend gave them gold. Nobody knows whether gold between guildmates is safe.",
+   "firstSeen": "2026-10-13",
+   "fit": "compatible",
+   "lastChecked": "2026-11-27",
+   "owner": "",
+   "relayed": false,
+   "sources": [
+    {
+     "label": "Kaivax: Temporary economy holds, Oct 13",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2381433"
+    },
+    {
+     "label": "Forum: 7 gold mailed to streamers",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2380970"
+    }
+   ],
+   "status": "acknowledged",
+   "title": "Automatic economy holds and false positives",
+   "type": "Design",
+   "updates": [
+    {
+     "date": "2026-10-13",
+     "note": "Kaivax explains the \"restricted\" auction house, trade and mail reports: temporary holds that lift automatically if suspicion clears. 492 likes, the most of any thread that week."
+    },
+    {
+     "date": "2026-11-11",
+     "note": "Customer Support confirms some Nov 6 RMT bans were false positives, overturned on human review (secondhand)."
+    },
+    {
+     "date": "2026-11-27",
+     "note": "A Blizzard staffer says support has no involvement in the holds."
+    }
+   ]
+  },
+  {
    "id": "emergent-tricks",
    "ask": "Push on the replacements, not the removal: Shifting Power and Twist of Light should keep the payoff of the old trick. Ask for the timing-bonus version of seal twisting.",
    "blizzard": "Removed as unintuitive to new players (podcast 2). Shifting Power replaces power shifting: 40 energy for cat form's mana cost on a 16 second cooldown, talented to 8, so intellect, Innervate, and mana potions matter again. Zirene floated a seal-twisting version with a bonus for perfect timing; Zierhut argued back that a new player watching a swing timer \"stood in the fire.\"",
@@ -813,7 +1138,7 @@
    "community": "Power shifting, totem twisting, and seal twisting were where much of Classic's skill ceiling lived for many players.",
    "firstSeen": "2026-10-01",
    "fit": "compatible",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-10-15",
    "owner": "Kris Zierhut",
    "relayed": false,
    "sources": [
@@ -836,6 +1161,10 @@
     {
      "label": "Community bug tracker #292",
      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/292"
+    },
+    {
+     "label": "Wowhead: Paladin class deep dive",
+     "url": "https://www.wowhead.com/forever/news/paladin-class-deep-dive-in-wow-forever-383440"
     }
    ],
    "status": "wont-change",
@@ -857,6 +1186,10 @@
     {
      "date": "2026-10-08",
      "note": "Oct 8 build: Wolfshead Helm gives 5 energy on Shifting Power instead of on shifting. Powershift macros locking forms for about 3 seconds is open on the community tracker (#292)."
+    },
+    {
+     "date": "2026-10-15",
+     "note": "Paladin deep dive: seal twisting isn't baseline. Twist of Light (Retribution 31) replaces it with Echoes. The timing-bonus version Zirene floated didn't ship."
     }
    ]
   },
@@ -954,6 +1287,49 @@
    ]
   },
   {
+   "id": "faction-locks",
+   "ask": "Reversal ask. The version that could land: an exception for a character joining a guild that already exists on the locked faction.",
+   "blizzard": "Kaivax (Nov 9): \"even the most extreme case in a region is currently at roughly a 55/45 split,\" and \"it will become increasingly difficult to create characters on the more populous faction.\" No transfers between rulesets (podcast 4). Greenfield (podcast 7, as reported): the team has \"tightened it up,\" and players still without a Horde character should \"start making other arrangements.\"",
+   "category": "PvP and layering",
+   "community": "Players on PvP rulesets can't create Horde characters in North America or Alliance on EU Roleplay-PvP, which splits friends who planned to play together (\"Horde faction lock preventing friends from playing together\"). On the EU forums: \"So sad to feel forced to play Alliance.\"",
+   "firstSeen": "2026-11-09",
+   "fit": "reversal",
+   "lastChecked": "2026-11-12",
+   "owner": "",
+   "relayed": false,
+   "sources": [
+    {
+     "label": "Kaivax: PvP faction balance updates, Nov 10",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2408781"
+    },
+    {
+     "label": "MMOHuts: faction locks aren't going away soon",
+     "url": "https://mmohuts.com/news/wow-forever-pvp-realm-faction-locks-arent-going-away-soon"
+    },
+    {
+     "label": "Forum: Horde faction lock preventing friends from playing together",
+     "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-pvp-%E2%80%93-horde-faction-lock-preventing-friends-from-playing-together/2434228"
+    }
+   ],
+   "status": "wont-change",
+   "title": "Faction locks on PvP rulesets",
+   "type": "Design",
+   "updates": [
+    {
+     "date": "2026-10-27",
+     "note": "Horde on the PvP ruleset was already blocked during name reservation (secondhand)."
+    },
+    {
+     "date": "2026-11-09",
+     "note": "Kaivax's faction balance post: creation limits follow the overall state of each region's PvP rulesets. Trial characters had no measurable effect."
+    },
+    {
+     "date": "2026-11-12",
+     "note": "Podcast 7: about 10% population difference is the usual launch tolerance (as reported by MMOHuts)."
+    }
+   ]
+  },
+  {
    "id": "fog-density",
    "ask": "The complaint is that specific zones miss the stated target. List them by zone, and ask for grading that errs neutral.",
    "blizzard": "No response. Stated intent: fog placed per zone and each zone relit against the 1.12 client to keep its character.",
@@ -961,7 +1337,7 @@
    "community": "Durotar, Westfall, Mulgore, Elwynn reported over-fogged or grey. Dun Morogh and Duskwood praised. Separate critique of color grading (Elwynn amber, Darkshore pink, Mulgore orange).",
    "firstSeen": "2026-09-14",
    "fit": "compatible",
-   "lastChecked": "2026-09-23",
+   "lastChecked": "2026-10-15",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -980,12 +1356,25 @@
     {
      "label": "classicwow.gg presentation",
      "url": "https://classicwow.gg/forever/news/wow-forever-presentation-outlines-fog-lighting-and-water-rendering-changes-source-326"
+    },
+    {
+     "label": "Blizzard: Beta development notes, Oct 15 build",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2360696"
     }
    ],
    "status": "open",
    "title": "Fog too heavy and too even",
    "type": "Design",
-   "updates": []
+   "updates": [
+    {
+     "date": "2026-10-13",
+     "note": "\"Where did the fog go?\" says the heavy fog has mostly cleared, with no note. Players split between missing it and wanting a toggle."
+    },
+    {
+     "date": "2026-10-15",
+     "note": "Oct 15 build: extra-bright fog at low shadow settings fixed, which may explain part of the change."
+    }
+   ]
   },
   {
    "id": "fog-slider",
@@ -1062,20 +1451,55 @@
    ]
   },
   {
-   "id": "friend-list-privacy",
-   "title": "Friending on an alt reveals your main",
-   "category": "UI and names",
-   "type": "Design",
-   "status": "open",
-   "fit": "compatible",
-   "firstSeen": "2026-10-09",
-   "lastChecked": "2026-10-09",
-   "community": "The new friend system works like Battle.net friends, so adding someone you met on an alt lets them see when you're online on your main. That makes casual friending costlier, in a realmless game where people you meet already vanish when you zone.",
-   "blizzard": "No response.",
-   "ask": "A per-character friend option alongside the account-wide one, so meeting someone on an alt stays on the alt.",
-   "sources": [],
-   "relayed": false,
+   "id": "fps-thermal-cap",
+   "ask": "Ask for a date. A promised fix that missed launch is the clearest overdue item on the list.",
+   "blizzard": "Rommax (Oct 15): \"I see the issue, we'll get a fix into a beta build soon.\" Not fixed in beta or by Dec 10.",
+   "category": "Launch and performance",
+   "community": "Since build 70425, a false \"thermal\" state at 32°C caps the client at 60 FPS. Still reported after launch (logs dated Nov 11): \"No technical fixes to the game since launch but countless balance patches already.\" Workaround: /console gxRestart.",
+   "firstSeen": "2026-10-15",
+   "fit": "bug",
+   "lastChecked": "2026-11-11",
    "owner": "",
+   "relayed": false,
+   "sources": [
+    {
+     "label": "Forum: 60 FPS thermal cap (build 70425)",
+     "url": "https://us.forums.blizzard.com/en/wow/t/forever-beta-160170425-client-imposes-60-fps-%E2%80%9Cthermal%E2%80%9D-cap-at-32%C2%B0c-%E2%80%94-nvidia-apitriggered-status/2384121"
+    },
+    {
+     "label": "Forum: client still imposing 60 fps cap",
+     "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-client-still-imposing-60-fps-cap-still/2411579"
+    }
+   ],
+   "status": "change-coming",
+   "title": "Client caps at 60 FPS on a false thermal state",
+   "type": "Bug",
+   "updates": [
+    {
+     "date": "2026-10-15",
+     "note": "Rommax confirms the issue and promises a fix in a beta build."
+    },
+    {
+     "date": "2026-11-11",
+     "note": "Still capping after launch. \"WoW Forever client still imposing 60 fps cap STILL.\""
+    }
+   ]
+  },
+  {
+   "id": "friend-list-privacy",
+   "ask": "A per-character friend option alongside the account-wide one, so meeting someone on an alt stays on the alt.",
+   "blizzard": "No response.",
+   "category": "UI and names",
+   "community": "The new friend system works like Battle.net friends, so adding someone you met on an alt lets them see when you're online on your main. That makes casual friending costlier, in a realmless game where people you meet already vanish when you zone.",
+   "firstSeen": "2026-10-09",
+   "fit": "compatible",
+   "lastChecked": "2026-10-09",
+   "owner": "",
+   "relayed": false,
+   "sources": [],
+   "status": "open",
+   "title": "Friending on an alt reveals your main",
+   "type": "Design",
    "updates": [
     {
      "date": "2026-10-09",
@@ -1085,13 +1509,13 @@
   },
   {
    "id": "gdkp-gold-buying",
-   "ask": "Watch whether the 150 gold Gift of Galloping becomes an expected cost of leveling or raiding. The vendor price is a ceiling, not a floor, so gatherers can still undercut it.",
-   "blizzard": "GDKP banned in Forever; gold buyers face punishment up to permanent account loss. Greenfield's main reason is guild structure, then new players, laundering, and past leniency. Blizzard will adjust material and consumable supply as needed. Podcast 3: 2,100+ buyer and nearly 1,600 seller or bot accounts closed on the beta, with a gold-source warning coming to trade and mail. The GDKP ban covers NA and EU only (Stone, 4Gamers).",
+   "ask": "The ban is in place. Track the enforcement side under economy holds and the Blackmaw Hold exploit.",
+   "blizzard": "Live. GDKP is barred by Blizzard Support's in-game advertising rules for Forever (dated Nov 3 or Nov 9 by third-party sites). Temporary economy holds (Oct 13) freeze trade, mail, guild bank and auction house on accounts suspected of buying or selling gold. RMT bans began Nov 6, and Customer Support later said some were false positives, overturned on human review (secondhand).",
    "category": "Professions and economy",
    "community": "Largely welcomed. Icy Veins notes the Anniversary realm ban didn't stop botting or high consumable prices.",
    "firstSeen": "2026-09-17",
    "fit": "matches",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-11-09",
    "owner": "Josh Greenfield",
    "relayed": false,
    "sources": [
@@ -1130,9 +1554,17 @@
     {
      "label": "Wowhead: LFG playstyle selection",
      "url": "https://www.wowhead.com/forever/news/new-required-playstyle-selection-added-to-lfg-in-wow-forever-383259"
+    },
+    {
+     "label": "TechRadar: lessons from Season of Discovery",
+     "url": "https://www.techradar.com/gaming/the-wow-forever-team-says-it-learned-a-lot-from-classic-season-of-discovery-including-managing-the-in-game-economy-and-rmt-but-blizzard-will-be-more-careful-and-cautious-with-class-changes-as-it-knew-we-were-going-too-far"
+    },
+    {
+     "label": "Forever gold rules summary (third-party)",
+     "url": "https://forevermastery.com/en/guides/wow-forever-gold-rules"
     }
    ],
-   "status": "change-coming",
+   "status": "fixed",
    "title": "GDKP and gold buying",
    "type": "Design",
    "updates": [
@@ -1147,21 +1579,32 @@
     {
      "date": "2026-10-09",
      "note": "Clay Stone (4Gamers): the GDKP ban covers NA and EU only, the same split as Season of Discovery and the Anniversary realms, and players will earn \"significantly more gold\" than in 2004-05, so consumables and raid costs shouldn't need farming. Group Finder now requires a playstyle tag, and one option is \"Carry Offered,\" which Wowhead notes sits awkwardly next to the GDKP ban. In China, 50 players on NetEase's version posted a joint appeal for the same anti-bot and anti-gold-group rules they saw in the Asian beta."
+    },
+    {
+     "date": "2026-10-11",
+     "note": "TechRadar: SoD taught the team \"what levers we could create to help us manage the in-game economy,\" with \"a number of new systems\" for RMT detection. \"It's a cat and mouse game.\""
+    },
+    {
+     "date": "2026-11-06",
+     "note": "Players report \"Abuse of the Economy / RMT\" bans dated Nov 6, still under appeal Nov 11. Nov 10 to 11: Customer Support confirmed some were false positives (secondhand)."
+    },
+    {
+     "date": "2026-11-09",
+     "note": "Blizzard Support's in-game advertising rules for Forever bar GDKP."
     }
    ]
   },
   {
    "id": "gold-farmer-nerfs",
-   "title": "Class tools cut because gold farmers used them",
-   "category": "Classes",
-   "type": "Design",
-   "status": "wont-change",
-   "fit": "compatible",
-   "firstSeen": "2026-10-07",
-   "lastChecked": "2026-10-09",
-   "community": "Players pushed back on the Oct 7 deep dives (\"So they just nerf everything because a gold farmer used it?\"). Legitimate players pay for bot behavior.",
-   "blizzard": "Stated in the Oct 7 deep dives. Cone of Cold's duration is down \"to reduce the ability of gold farmers and experience boosters to kite large numbers of creatures.\" Improved Blizzard's slow drops from 65% to 40% because frost AoE farming \"was widely used by gold farmers and boosters to disrupt the economy.\" Arcane Concentration procs less from low-rank spells \"due to the abuse of this talent by gold farmers to 'fish' for procs,\" and every similar free-proc talent in every class gets the same penalty. That's the stated reason behind the downranking change.",
    "ask": "Compatible in goal. Ask for detection over design, so legitimate tools aren't the cost. Enforcement is already running at scale: about 3,700 beta accounts closed for buying, selling, or botting (podcast 3).",
+   "blizzard": "Stated in the Oct 7 deep dives. Cone of Cold's duration is down \"to reduce the ability of gold farmers and experience boosters to kite large numbers of creatures.\" Improved Blizzard's slow drops from 65% to 40% because frost AoE farming \"was widely used by gold farmers and boosters to disrupt the economy.\" Arcane Concentration procs less from low-rank spells \"due to the abuse of this talent by gold farmers to 'fish' for procs,\" and every similar free-proc talent in every class gets the same penalty. That's the stated reason behind the downranking change.",
+   "category": "Classes",
+   "community": "Players pushed back on the Oct 7 deep dives (\"So they just nerf everything because a gold farmer used it?\"). Legitimate players pay for bot behavior.",
+   "firstSeen": "2026-10-07",
+   "fit": "compatible",
+   "lastChecked": "2026-10-09",
+   "owner": "",
+   "relayed": false,
    "sources": [
     {
      "label": "Blizzard: Class deep dives, Mage and Shaman",
@@ -1172,8 +1615,9 @@
      "url": "https://worldofwarcraft.blizzard.com/en-us/news/24310968"
     }
    ],
-   "relayed": false,
-   "owner": "",
+   "status": "wont-change",
+   "title": "Class tools cut because gold farmers used them",
+   "type": "Design",
    "updates": [
     {
      "date": "2026-10-07",
@@ -1189,13 +1633,17 @@
    "community": "A request to remove ammo or give it its own slot on fairness grounds.",
    "firstSeen": "2026-09-23",
    "fit": "compatible",
-   "lastChecked": "2026-09-24",
+   "lastChecked": "2026-10-14",
    "owner": "",
    "relayed": false,
    "sources": [
     {
      "label": "Remove or rework the hunter ammo system",
      "url": "https://us.forums.blizzard.com/en/wow/t/suggestion-remove-or-rework-the-hunter-ammo-system-for-class-fairness/2357553"
+    },
+    {
+     "label": "PC Gamer: gear will stay relevant (Hazzikostas, Stone, Zierhut, Jones)",
+     "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-devs-say-gear-upgrades-will-stay-relevant-for-a-long-long-time-its-very-much-our-intention-to-try-wherever-we-can-to-not-invalidate-old-content/"
     }
    ],
    "status": "open",
@@ -1205,6 +1653,10 @@
     {
      "date": "2026-09-23",
      "note": "Logged from the working notes, revision 113."
+    },
+    {
+     "date": "2026-10-14",
+     "note": "Hunters ask for the new reagent bag slot to hold quivers, since warlocks can put soul bags there. Zierhut (PC Gamer, Oct 15) on bag space: \"We're already thinking about that.\""
     }
    ]
   },
@@ -1257,16 +1709,15 @@
   },
   {
    "id": "known-issues-oct",
-   "title": "Known issues lists, Oct 1 and 8",
-   "category": "Launch and performance",
-   "type": "Bug",
-   "status": "acknowledged",
-   "fit": "bug",
-   "firstSeen": "2026-10-01",
-   "lastChecked": "2026-10-09",
-   "community": "Blizzard's own list, not a player report. Oct 1 added enemies parrying and blocking from behind, no threat from debuffs like Faerie Fire and Demoralizing Shout, chained casts losing their precast animation, Dual Wield Specialization giving hit to both hands, Retribution Aura using the target's spell power, mages locked out of Research, Scroll of Liminal Passage not working, and \"Anduin Wrynn - and many other children - unintentionally have hats.\" Oct 8 added three: Skyborne cat form textures come later, Ferocity's pet crit doesn't show on the character sheet, and some profession icons are broken.",
-   "blizzard": "Oct 8 build: Demoralizing Shout and Demoralizing Roar now cause some threat, settling a conflict with a community tracker ruling that called zero threat intended (#64). Parry and block from behind is fixed for the Oct 15 build (#279).",
    "ask": "Nothing to send. Track each item off the list.",
+   "blizzard": "Oct 8 build: Demoralizing Shout and Demoralizing Roar now cause some threat, settling a conflict with a community tracker ruling that called zero threat intended (#64). Parry and block from behind is fixed for the Oct 15 build (#279).",
+   "category": "Launch and performance",
+   "community": "Blizzard's own list, not a player report. Oct 1 added enemies parrying and blocking from behind, no threat from debuffs like Faerie Fire and Demoralizing Shout, chained casts losing their precast animation, Dual Wield Specialization giving hit to both hands, Retribution Aura using the target's spell power, mages locked out of Research, Scroll of Liminal Passage not working, and \"Anduin Wrynn - and many other children - unintentionally have hats.\" Oct 8 added three: Skyborne cat form textures come later, Ferocity's pet crit doesn't show on the character sheet, and some profession icons are broken.",
+   "firstSeen": "2026-10-01",
+   "fit": "bug",
+   "lastChecked": "2026-11-05",
+   "owner": "Kaivax",
+   "relayed": false,
    "sources": [
     {
      "label": "Kaivax: Known issues, updated Oct 8",
@@ -1289,12 +1740,17 @@
      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/279"
     }
    ],
-   "relayed": false,
-   "owner": "Kaivax",
+   "status": "acknowledged",
+   "title": "Known issues lists, Oct 1 and 8",
+   "type": "Bug",
    "updates": [
     {
      "date": "2026-10-01",
      "note": "Logged from the working notes."
+    },
+    {
+     "date": "2026-11-05",
+     "note": "Launch: Vrakthris posted the launch information thread Nov 4 with an empty known issues section. Kaivax opened \"Known Issues - WoW Forever\" on Nov 5. The beta list was last updated Oct 8."
     }
    ]
   },
@@ -1372,7 +1828,7 @@
    "community": "Crossing a zone border forces a layer swap and exits PvP combat. The layer-now prompt can be accepted mid-fight. World PvP is concentrating on borders (Stonetalon/Barrens, Ashenvale edges, northern Duskwood).",
    "firstSeen": "2026-09-21",
    "fit": "compatible",
-   "lastChecked": "2026-09-24",
+   "lastChecked": "2026-10-13",
    "owner": "Tim Jones",
    "relayed": true,
    "sources": [
@@ -1392,6 +1848,10 @@
     {
      "date": "2026-09-24",
      "note": "Podcast: Tim Jones has seen the Duskwood and Elwynn border clips, recognizes it as an issue, doesn't want world PvP to hinge on an opponent dropping into another layer, and is working on solutions. Layer caps are set per zone, weighted by size and PvP likelihood."
+    },
+    {
+     "date": "2026-10-13",
+     "note": "A Horde player crossing into Thousand Needles appeared next to 40 Alliance who weren't visible a moment before. A reply says reporting a player moves you off their layer, which would make it a way to dodge PvP (unverified)."
     }
    ]
   },
@@ -1403,7 +1863,7 @@
    "community": "Most Legacy perks are quality of life, but three are not: Talented unlocks talent points up to 5 levels early, Thrill of Adventure restores health and mana after every non-trivial kill, and High Alert raises stealth detection outside battlegrounds. For Great Honor raises honor gains. A fifth of all points come from PvP, and one character can earn 12 of its 29 there.",
    "firstSeen": "2026-09-23",
    "fit": "compatible",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-10-13",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -1418,6 +1878,14 @@
     {
      "label": "Community bug tracker #209",
      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/209"
+    },
+    {
+     "label": "Community bug tracker #342",
+     "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/342"
+    },
+    {
+     "label": "Blizzard: Beta development notes, Oct 15 build",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2360696"
     }
    ],
    "status": "open",
@@ -1431,18 +1899,26 @@
     {
      "date": "2026-10-08",
      "note": "Oct 8 build: every beta tester got 16 Legacy Points to test the system. A new community tracker report says the Bartering legacy talent discounts class, profession and riding training (#209, not reviewed yet)."
+    },
+    {
+     "date": "2026-10-11",
+     "note": "\"Talented has to go!\" (320 likes) says paid-in talent points break world PvP between players with and without them. \"Just remove the legacy system\" (168)."
+    },
+    {
+     "date": "2026-10-13",
+     "note": "A loop let players reach 300 in professions at level 30: Dedicated Study's cooldown reset on a legacy respec (#342). Fixed in the Oct 15 build. The Oct 15 notes also stopped Bartering from discounting training and repairs."
     }
    ]
   },
   {
    "id": "leveling-too-easy",
-   "ask": "Ask for the distribution, not the mean: how fast the fastest quartile reaches 20 and 30, and how much of it is dungeon quests.",
-   "blizzard": "Pace answered with data (podcast, Sept 24): 1 to 20 takes 20.5 hours in Forever against 20.4 in Classic Era. No answer yet on mob difficulty against the stated 10 to 15 second kill. Kill XP was lowered on purpose to make room for XP buffs like food (community tracker ruling, #138).",
+   "ask": "Retest kill times and deaths per hour after Dec 1. The ask was difficulty, and the change targets it directly.",
+   "blizzard": "Dec 1 hotfix: outdoor enemies deal 20% more damage, level 50+ dungeon enemies 10% more, and Stamina gives 15 health per point (was 10), with food, potions and bandages healing 25% more. Before launch: pace was answered with data (podcast, Sept 24).",
    "category": "Leveling and difficulty",
    "community": "Valley of Trials at level 4-5: enemies barely do damage, no food needed. Worry that 1,000+ new quests will have players outleveling zones a quarter of the way through. Warrior may be the one class leveling at the described pace.",
    "firstSeen": "2026-09-17",
    "fit": "compatible",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-12-08",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -1489,9 +1965,17 @@
     {
      "label": "WoW Forever Podcast, episode 3 (dungeons)",
      "url": "https://www.youtube.com/watch?v=LwOWAf06YPg"
+    },
+    {
+     "label": "Blizzard: WoW Forever hotfixes (living thread)",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2403040"
+    },
+    {
+     "label": "Icy Veins: weekly hotfix summary, Dec 1 to 7",
+     "url": "https://www.icy-veins.com/wow-forever/news/wow-forever-weekly-hotfix-summary-december-1-7/"
     }
    ],
-   "status": "open",
+   "status": "fixed",
    "title": "Mobs and leveling too easy",
    "type": "Design",
    "updates": [
@@ -1526,6 +2010,18 @@
     {
      "date": "2026-10-08",
      "note": "Season of Discovery's Student Fodder sleeping bag no longer grants rested XP; campfires, food and other buffs already cover it. Podcast 3: over 1,000 new quests is \"the very conservative estimate,\" with most new questing past 20, especially around the Riverglades near 40."
+    },
+    {
+     "date": "2026-10-16",
+     "note": "Threads citing a Bellular video (\"Blizzard Has 3 Weeks to Save WoW Forever,\" 225 likes) say the added quests push players into zones a few levels high (Westfall at 12 to 13), making 1 to 30 trivial."
+    },
+    {
+     "date": "2026-12-01",
+     "note": "Hotfix: \"Damage done by all outdoor world enemies increased by 20%.\" Level 50+ dungeon enemies +10%. Stamina 15 health per point. Healing from potions, food and bandages +25%. A Dec 4 forum post claiming to revert it was satire."
+    },
+    {
+     "date": "2026-12-08",
+     "note": "Hotfix: Healthstones, several consumables and absorbs heal 25% more; Lesser Arcanum of Constitution health +50%."
     }
    ]
   },
@@ -1564,7 +2060,7 @@
    "community": "A 5090 with 9950X3D at 25-30 fps. 40-50 fps on both low and ultra. A possible memory leak (140 to 35-40 fps over an hour). FPS thread past 19,000 views.",
    "firstSeen": "2026-09-17",
    "fit": "bug",
-   "lastChecked": "2026-09-24",
+   "lastChecked": "2026-10-15",
    "owner": "Josh Greenfield",
    "relayed": false,
    "sources": [
@@ -1592,6 +2088,41 @@
     {
      "date": "2026-09-24",
      "note": "Sept 24 build: a memory leak causing gradual performance loss is fixed, which fits the day-one report of 140 fps sliding to 35 within an hour. Linux stutter and AMD crashes aren't mentioned."
+    },
+    {
+     "date": "2026-10-15",
+     "note": "The Oct 15 build added a separate frame cap: a false \"thermal\" state caps the client at 60 FPS. Tracked as its own issue."
+    }
+   ]
+  },
+  {
+   "id": "lowbie-ganking",
+   "ask": "Reversal ask. The compatible version is the one Blizzard named: protections tied to specific events or quest hubs, not a level rule.",
+   "blizzard": "Podcast 4: \"The short answer is no. PvP occurs on a PvP server.\" Drawing a line between camping and too much camping is \"onerous.\" World events that funnel players together can get protections, as Blood Moon had.",
+   "category": "PvP and layering",
+   "community": "After podcast 4, threads ask for protection against high-level players camping low-level zones, with dishonorable kills as the most common proposed fix.",
+   "firstSeen": "2026-10-15",
+   "fit": "reversal",
+   "lastChecked": "2026-10-15",
+   "owner": "",
+   "relayed": false,
+   "sources": [
+    {
+     "label": "WoW Forever Podcast, episode 4 (PvP)",
+     "url": "https://www.youtube.com/watch?v=bzaMA5fZ1tE"
+    },
+    {
+     "label": "Forum: lowbie ganking and dishonor",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2383290"
+    }
+   ],
+   "status": "wont-change",
+   "title": "No protection for low-level players on PvP rulesets",
+   "type": "Design",
+   "updates": [
+    {
+     "date": "2026-10-15",
+     "note": "Podcast 4 answer; forum replies propose dishonorable kills."
     }
    ]
   },
@@ -1673,7 +2204,7 @@
    "community": "Two opposite reports. Forums: mobs attacking bystanders, packs turning on people when a trained mob leashes, neutral kodos joining unrelated fights. Reddit: skull-level aggro radius far too small, a level 8 walked through Silithus and pulled nothing.",
    "firstSeen": "2026-09-21",
    "fit": "compatible",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-10-15",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -1700,6 +2231,10 @@
     {
      "label": "Community bug tracker #279",
      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/279"
+    },
+    {
+     "label": "Blizzard: Beta development notes, Oct 15 build",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2360696"
     }
    ],
    "status": "open",
@@ -1713,6 +2248,10 @@
     {
      "date": "2026-10-09",
      "note": "Community tracker, known and not fixed: aggro range against much higher-level mobs is far too short (#87), and mobs two levels up parry too often (#192). Parry and block from behind is fixed for the Oct 15 build (#279). The first matches the Reddit report of a level 8 walking through Silithus."
+    },
+    {
+     "date": "2026-10-15",
+     "note": "Oct 15 build: creatures regenerate health out of combat again."
     }
    ]
   },
@@ -1824,12 +2363,12 @@
   {
    "id": "no-arenas",
    "ask": "Arena is a reversal ask. The version that could land: open-world arenas built like Gurubashi, competitive play inside the world.",
-   "blizzard": "No arenas announced, no rated PvP per the Sept 17 Q&A (secondhand). Seasonal Rank 14 ladder, Darkspear Islands 15v15, more battlegrounds later.",
+   "blizzard": "No arenas or rated battlegrounds for now (podcast 4). Jones doesn't want a PvP-only currency with gear \"only relevant in this one version\"; Greenfield says rated play \"has a tendency to kind of warp the playing field.\" Battleground honor rebalanced away from Alterac Valley, premades queue against premades, war games planned with no honor. Podcast 8: PvP damage targets raised 10%, more Stamina gear before any damage cut, and losing-team honor for close games under consideration.",
    "category": "PvP and layering",
    "community": "Arena players organized and unhappy, asking for 2v2 and 3v3 or a rated battleground. A counter-thread doesn't want arenas as the main PvP.",
    "firstSeen": "2026-09-14",
    "fit": "reversal",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-12-01",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -1856,6 +2395,18 @@
     {
      "label": "Blizzard: Battle for the Darkspear Islands",
      "url": "https://worldofwarcraft.blizzard.com/en-us/news/24307308"
+    },
+    {
+     "label": "WoW Forever Podcast, episode 4 (PvP)",
+     "url": "https://www.youtube.com/watch?v=bzaMA5fZ1tE"
+    },
+    {
+     "label": "Forum: Podcast 8 summary",
+     "url": "https://us.forums.blizzard.com/en/wow/t/podcast-8-summary/2422612"
+    },
+    {
+     "label": "Blizzard: WoW Forever hotfixes (living thread)",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2403040"
     }
    ],
    "status": "wont-change",
@@ -1869,6 +2420,18 @@
     {
      "date": "2026-10-07",
      "note": "Oct 7 PvP posts: Honor becomes a gear currency, separate from Rank Points, which move you through the original ranks to High Warlord and Grand Marshal with a weekly cap. Battleground honor rates were evened out. PvP seasons add weekly tasks, three of which earn a Legacy Point. Darkspear Islands is 15 versus 15 for levels 30 to 60. Still no arenas or rated play."
+    },
+    {
+     "date": "2026-10-15",
+     "note": "Podcast 4: no arenas or rated battlegrounds. Hyjal Crater, built for the Forever Open, is kept for a planned dueling feature; a duel arena during Darkmoon Faire week is an idea."
+    },
+    {
+     "date": "2026-11-19",
+     "note": "Podcast 8: PvP damage targets were raised 10%; more Stamina gear comes before any PvP damage cut. A Season of Discovery-style honor award for the losing team in close games is under consideration."
+    },
+    {
+     "date": "2026-12-01",
+     "note": "Hotfix: Stamina gives 15 health per point (was 10), partly answering PvP burst."
     }
    ]
   },
@@ -1905,13 +2468,13 @@
   },
   {
    "id": "paladin-leveling",
-   "ask": "Testable at level 20. Needs numbers before it's worth sending.",
-   "blizzard": "No response.",
+   "ask": "Done for leveling. Retest tanking threat after the December pass.",
+   "blizzard": "Oct 15 build: Seal of Righteousness was getting almost twice its intended spell damage and is fixed; Consecration coefficient 0.042 (was 0.095); Champion of the Light 30% of Intellect (was 60%). The deep dive calls paladins \"the strongest single-target healers in the game,\" with no interrupt and no slow. Dec 4 to 7: Righteous Fury threat up, Fury seal and Holy Shield damage down about 18%, Holy Shock healing up.",
    "category": "Classes",
    "community": "Paladin reported as leveling faster and safer than others. Thin sourcing so far.",
    "firstSeen": "2026-09-18",
    "fit": "compatible",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-12-07",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -1922,9 +2485,21 @@
     {
      "label": "Community bug tracker #240",
      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/240"
+    },
+    {
+     "label": "Blizzard: Beta development notes, Oct 15 build",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2360696"
+    },
+    {
+     "label": "Wowhead: Paladin class deep dive",
+     "url": "https://www.wowhead.com/forever/news/paladin-class-deep-dive-in-wow-forever-383440"
+    },
+    {
+     "label": "Kaivax: Class tuning incoming, Dec 4 and 7",
+     "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971"
     }
    ],
-   "status": "open",
+   "status": "fixed",
    "title": "Paladin too strong while leveling",
    "type": "Design",
    "updates": [
@@ -1935,21 +2510,28 @@
     {
      "date": "2026-10-09",
      "note": "A community tracker report that paladin tanks can solo same-level dungeons, flagged as an RMT risk, was closed and sent to the forums (#240)."
+    },
+    {
+     "date": "2026-10-15",
+     "note": "Oct 15 build: Seal of Righteousness bug fixed, Consecration and Champion of the Light cut. Thread on the paladin nerf (197 likes). Deep dive: Consecration hits only its first 4 targets for full damage, \"keeping them at parity with Warriors' Thunderclap.\""
+    },
+    {
+     "date": "2026-12-07",
+     "note": "Class tuning: Righteous Fury threat 80% (was 33%), Seal of Fury, Judgement of Fury and Holy Shield about 18% less damage, Holy Shock healing +20%."
     }
    ]
   },
   {
    "id": "penance-tuning",
-   "title": "Penance overtuned",
-   "category": "Classes",
-   "type": "Design",
-   "status": "fixed",
-   "fit": "compatible",
-   "firstSeen": "2026-10-08",
-   "lastChecked": "2026-10-09",
-   "community": "\"Penance must go\" was one of the week's busier class threads.",
-   "blizzard": "Oct 8 build: reduced damage and healing, since it was being treated as a 3-second channel, and a higher rank 1 mana cost. Separate and not reviewed yet: Penance procs Renewed Hope per cast instead of per hit (#288).",
    "ask": "Retest after the Oct 8 changes. If the thread wants it gone rather than tuned, that's a reversal ask.",
+   "blizzard": "Oct 8 build: reduced damage and healing, since it was being treated as a 3-second channel, and a higher rank 1 mana cost. Separate and not reviewed yet: Penance procs Renewed Hope per cast instead of per hit (#288).",
+   "category": "Classes",
+   "community": "\"Penance must go\" was one of the week's busier class threads.",
+   "firstSeen": "2026-10-08",
+   "fit": "compatible",
+   "lastChecked": "2026-10-18",
+   "owner": "",
+   "relayed": false,
    "sources": [
     {
      "label": "Blizzard: Beta development notes, Oct 8 build",
@@ -1958,14 +2540,35 @@
     {
      "label": "Community bug tracker #288",
      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/288"
+    },
+    {
+     "label": "WoW Forever Podcast, episode 4 (PvP)",
+     "url": "https://www.youtube.com/watch?v=bzaMA5fZ1tE"
+    },
+    {
+     "label": "Forever Open results (third-party)",
+     "url": "https://roadto60forever.com/news/wow-forever-open-tournament-results/"
     }
    ],
-   "relayed": false,
-   "owner": "",
+   "status": "fixed",
+   "title": "Penance overtuned",
+   "type": "Design",
    "updates": [
     {
      "date": "2026-10-08",
      "note": "Logged from the working notes."
+    },
+    {
+     "date": "2026-10-11",
+     "note": "\"WoW forever is already ruined\" (423 likes) and \"Tournament has ruined Beta validity\" say balance is being tuned for the Forever Open's level 30 duels."
+    },
+    {
+     "date": "2026-10-15",
+     "note": "Podcast 4: Greenfield said Zierhut doesn't care about level 30 duels, \"It is 100% not a thing\"; on priests, \"it turns out Penance is just good.\""
+    },
+    {
+     "date": "2026-10-18",
+     "note": "Forever Open final: Warlockguy beat Neepzen 3-1, both Undead warlocks. Shamans took third and fourth. Priests didn't dominate the result."
     }
    ]
   },
@@ -2118,7 +2721,7 @@
    "community": "Three full queues, disconnects at zero. Paying players couldn't install from the launcher. \"Unable to launch\" thread passed 14,000 views.",
    "firstSeen": "2026-09-17",
    "fit": "bug",
-   "lastChecked": "2026-09-23",
+   "lastChecked": "2026-11-12",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -2129,6 +2732,18 @@
     {
      "label": "PC Gamer",
      "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-beta-launch-times-how-to-sign-up-and-play-blizzards-twist-on-wow-classic/"
+    },
+    {
+     "label": "Kaivax: Heads up, stress test on Oct 21",
+     "url": "https://us.forums.blizzard.com/en/wow/t/heads-up-wow-forever-stress-test-on-october-21/2387920"
+    },
+    {
+     "label": "Blizzard: Forever goes live globally Nov 4",
+     "url": "https://news.blizzard.com/en-us/article/24315820/world-of-warcraft-forever-goes-live-globally-november-4"
+    },
+    {
+     "label": "GamesRadar: biggest launch by peak concurrent players",
+     "url": "https://www.gamesradar.com/games/world-of-warcraft/world-of-warcraft-forever-brought-back-a-record-number-of-lapsed-players-and-has-the-biggest-concurrent-player-launch-in-the-mmos-history/"
     }
    ],
    "status": "fixed",
@@ -2138,18 +2753,77 @@
     {
      "date": "2026-09-18",
      "note": "Queues and logins stop being the main topic."
+    },
+    {
+     "date": "2026-10-21",
+     "note": "Stress test on production regional hardware, any account, no subscription. Early on, players saw the ruleset screen with every option disabled and short outages. Third-party write-ups say the queues cleared and the servers held. No Blizzard post-mortem. The beta closed for good Oct 23 at 10 a.m. PDT."
+    },
+    {
+     "date": "2026-11-04",
+     "note": "Launch at 3:00 p.m. PST worldwide. Wowhead at 4:15 p.m.: \"Queues are holding steady around 10 minutes, and servers are very stable.\" No rollback or extended outage. Blizzard claims the biggest WoW launch by peak concurrent players and the most returning players, with no figures given."
+    },
+    {
+     "date": "2026-11-12",
+     "note": "A US disconnect wave from 21:15 UTC (third-party)."
+    }
+   ]
+  },
+  {
+   "id": "racial-overhaul",
+   "ask": "Done. Players got identity back on the stated grounds. Watch Undead after the Dec 8 Touch of the Grave change.",
+   "blizzard": "Final pass Oct 26 to 27: \"we've prioritized racial identity, which means that some races will naturally be slightly more effective than others at certain combat roles.\" Human Ruthless 1% crit, Orc Command returns (+5% pet damage), Dwarf gets +1% hit, Tauren Plainsrunning up to 60%, Skyborne haste 2%, Touch of the Grave on a 15-second cooldown. Weapon specializations don't return.",
+   "category": "Classes",
+   "community": "The Oct 15 build replaced weapon specializations with crit: Human 2%, Orc 1%, Dwarf and Tauren 2% crit damage and healing. \"RIP Undead\" (467 likes), \"Blizzard has killed Taurens\" (261) and \"Why human racial is 2% crit and Orc racial is 1%?\" (165). The common point: 2% crit damage is worth far less than 2% crit chance, and the races lost their identity.",
+   "firstSeen": "2026-10-15",
+   "fit": "compatible",
+   "lastChecked": "2026-12-08",
+   "owner": "",
+   "relayed": false,
+   "sources": [
+    {
+     "label": "Blizzard: Beta development notes, Oct 15 build",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2360696"
+    },
+    {
+     "label": "Blizzard: Beta development notes, final racial pass (Oct 26 to 27)",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2360696"
+    },
+    {
+     "label": "GameSpot: another racial shakeup before launch",
+     "url": "https://www.gamespot.com/articles/wow-forever-just-got-a-major-racial-ability-shakeup-just-before-launch/"
+    }
+   ],
+   "status": "fixed",
+   "title": "Racials rebuilt as generic crit, then partly restored",
+   "type": "Design",
+   "updates": [
+    {
+     "date": "2026-10-15",
+     "note": "Oct 15 build: weapon specializations become crit; Touch of the Grave reworked to 30%/20% with a 25-second cooldown; Plainsrunning needs a minimum movement rate (\"Stutter-stepping is no longer sufficient\")."
+    },
+    {
+     "date": "2026-10-26",
+     "note": "Final racial pass, posted the day before name reservation: Human Ruthless 2% to 1% and Human Spirit 10%; Orc Savage removed and Command back; Dwarf Earth Fury replaced by Artisan's Precision (+1% hit); Tauren Plainsrunning up to 60%; Skyborne haste 3% to 2%."
+    },
+    {
+     "date": "2026-10-27",
+     "note": "Added: Blood Fury 2 minutes, Berserking 15 seconds, Touch of the Grave 15-second cooldown, Skyborne Attuned and Charged removed on raid entry."
+    },
+    {
+     "date": "2026-12-08",
+     "note": "Touch of the Grave damage 4% of max health (was 5%), healing +25%."
     }
    ]
   },
   {
    "id": "raid-auras",
-   "ask": "Raid-wide auras for the party-only buffs, so composition follows roles rather than aura coverage.",
-   "blizzard": "Making Leader of the Pack and the Moonkin aura raid-wide is under discussion (podcast 2). Oct 7: resistance totems go raid-wide and the class debuffs become personal, so composition leans on roles.",
+   "ask": "Watch the first raid compositions. The risk flips from four shamans per raid to one of each buff class and the rest stacked on the strongest DPS.",
+   "blizzard": "Oct 15 build: Battle Shout, Trueshot Aura, Leader of the Pack, Moonkin Aura and the Grace of Air, Strength of Earth, Windfury and Flametongue totems reach the whole raid. Leader of the Pack becomes melee and ranged crit only, Moonkin Aura spell crit only, and Grace of Air no longer excludes Windfury and Flametongue. Salvation gets a Mass Salvation version and a Revoke spell.",
    "category": "Classes",
    "community": "Players building 20-player raids find they need four shamans and four druids to cover party-wide auras.",
    "firstSeen": "2026-10-01",
    "fit": "compatible",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-12-10",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -2168,9 +2842,17 @@
     {
      "label": "Community bug tracker #275",
      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/275"
+    },
+    {
+     "label": "Blizzard: Beta development notes, Oct 15 build",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2360696"
+    },
+    {
+     "label": "World-first raid tracker (third-party)",
+     "url": "https://armorywowforever.com/world-first/raids"
     }
    ],
-   "status": "acknowledged",
+   "status": "fixed",
    "title": "Raids need four shamans and four druids for buffs",
    "type": "Design",
    "updates": [
@@ -2185,21 +2867,28 @@
     {
      "date": "2026-10-09",
      "note": "Leader of the Pack now stays on through shapeshifts, fixed for the Oct 15 build (#275)."
+    },
+    {
+     "date": "2026-10-15",
+     "note": "Oct 15 build: the party buffs and totems go raid-wide. Backlash: \"Raid Wide Buffs\" (170 likes) and \"Well Blizzard breaking promises didn't take long\" (217) say raids will bring one of each buff class. Replies counter that it ends raids needing five or more shamans."
+    },
+    {
+     "date": "2026-12-10",
+     "note": "First raid clears: Vexillum's Hyjal Summit world first ran 2 tanks, 8 healers and 10 DPS (aotc.gg, third-party)."
     }
    ]
   },
   {
    "id": "raid-date",
-   "title": "Raids on Dec 9 are too soon",
+   "ask": "Date is settled. The live question is tuning: Blizzard says it wants raids \"approachable\" with \"aspirational goals, particularly in the final few bosses.\" Feedback that names specific bosses and the healing load lands better than general difficulty complaints.",
+   "blizzard": "The date held. Raids opened Dec 9 at 3:00 p.m. PST in all regions: Barrow Deeps (10 players, 8 bosses), Hyjal Summit (20 players, 13 bosses) and Onyxia's Lair (40 players). Barrow Deeps' last three bosses sit behind a reputation-gated door, so it can't be cleared in week one. Greenfield after night one: the raids were \"a harder than we expected,\" and \"this likely overshot a bit.\" Dec 10: enemy melee damage cut 25% in both new raids, with 10 to 20% health cuts on ten bosses.",
    "category": "Leveling and difficulty",
-   "type": "Design",
-   "status": "open",
-   "fit": "compatible",
-   "firstSeen": "2026-10-09",
-   "lastChecked": "2026-10-09",
    "community": "\"Please delay the raids. Dec 9th is way too soon\" (182 replies). The roadmap puts Barrow Deeps, Hyjal Summit, and Onyxia five weeks after launch. A slower leveling journey and a December raid date pull against each other; being ready means roughly six hours a day.",
-   "blizzard": "No response on the date. Greenfield (podcast 3): vanilla \"is kind of an easy game that you can overprepare for,\" and preparing shouldn't take \"40 hours a week to be able to do your three-hour a week raid.\" All Classic consumables stay, world buffs won't work in raids, and Onyxia's attunement stays, per character at launch.",
-   "ask": "Compatible. The ask is timing, not design. \"The journey matters as much as the destination\" is Blizzard's own pillar, and a raid five weeks in pulls against it.",
+   "firstSeen": "2026-10-09",
+   "fit": "compatible",
+   "lastChecked": "2026-12-10",
+   "owner": "",
+   "relayed": false,
    "sources": [
     {
      "label": "Forum: Please delay the raids",
@@ -2208,26 +2897,62 @@
     {
      "label": "WoW Forever Podcast, episode 3 (dungeons)",
      "url": "https://www.youtube.com/watch?v=LwOWAf06YPg"
+    },
+    {
+     "label": "Blizzard: Forever raids go live Dec 9",
+     "url": "https://news.blizzard.com/en-us/article/24320506"
+    },
+    {
+     "label": "Wowhead: Greenfield responds to raid difficulty",
+     "url": "https://www.wowhead.com/forever/news/josh-aggrend-greenfield-responds-to-wow-forevers-raid-difficulty-384181"
+    },
+    {
+     "label": "Kaivax: WoW Forever raid adjustments, Dec 10 (forum post; link not found)"
+    },
+    {
+     "label": "World-first raid tracker (third-party)",
+     "url": "https://armorywowforever.com/world-first/raids"
+    },
+    {
+     "label": "Warcraft Tavern: Barrow Deeps reputation-gated bosses",
+     "url": "https://www.warcrafttavern.com/forever/news/the-barrow-deeps-raid-will-have-reputation-gated-bosses-in-wow-forever/"
     }
    ],
-   "relayed": false,
-   "owner": "",
+   "status": "wont-change",
+   "title": "Raids on Dec 9 are too soon",
+   "type": "Design",
    "updates": [
     {
      "date": "2026-10-09",
      "note": "Logged from the working notes."
+    },
+    {
+     "date": "2026-12-03",
+     "note": "Blizzard confirms Dec 9 at 3:00 p.m. PST globally. Podcast 9: Barrow Deeps' last three bosses sit behind the Vord'anaar Prison door, which needs the Brooch of the Wardens (5 shards from the first five bosses) plus Watchers reputation. Nuthals said opening it takes \"probably more than a week\" (as reported)."
+    },
+    {
+     "date": "2026-12-09",
+     "note": "Raids open at 23:00 UTC. Onyxia's first kill came about 9 minutes in, by Hanterbart (EU), per community trackers."
+    },
+    {
+     "date": "2026-12-10",
+     "note": "Vexillum (EU PvP, Horde) takes the Hyjal Summit world first with The Wild King at 03:23 UTC, about 4h23m after opening; Numen and Progress followed within two hours (aotc.gg, third-party). Barrow Deeps is capped at 5/8 for everyone."
+    },
+    {
+     "date": "2026-12-10",
+     "note": "Raid adjustments (Kaivax, 3:20 p.m. PST): \"a lot of the early bosses in the raids simply do too much damage or have too much health, and the healing requirements are higher than we'd like.\" All enemy melee damage down 25% in Barrow Deeps and Hyjal Summit. Health down 20% on Chillhowl, Elder Tangleclaw, Well of Sorrow, Bandalar, Ancient of Decay and Anara Chillwind, and 10% on Khalith the Dreadspinner, Broodweaver Arrax, Elder Minderel and Ala'ro. Known issue: \"The Wild King Must Die\" gives no rewards; fix next week, granted retroactively. A forum claim that this reverses a raid damage increase is wrong: the Dec 1 increase hit outdoor enemies and level 50+ dungeons."
     }
    ]
   },
   {
    "id": "raid-power-vertical",
    "ask": "A hard ceiling contradicts the stated tier plan. The compatible ask is how small the steps are and how many chase items keep old tiers useful.",
-   "blizzard": "Tim Jones and Mike Nuthals (IGN Nordic, as quoted in the thread): each raid tier has better loot, \"increasing player power in a responsible way.\" Season of Discovery went too far, and earlier-tier gear should stay useful. \"Horizontal\" in Blizzard's usage describes Legacy and the world, not raid gear.",
+   "blizzard": "Each tier raises power, with old content kept useful. Hazzikostas (PC Gamer, Oct 15): Blackwing Lair and Ahn'Qiraj gear \"largely coexist\"; \"This is a system that can last for a long, long time.\" Stone: \"It's very much our intention to try wherever we can to not invalidate old content.\" Zierhut: every boss has \"very low percentage drop chase items,\" and \"None of the gear is perfect.\" Stone (GameSpot): raid power kept \"as compact as possible.\"",
    "category": "Items and power",
    "community": "A thread reads Forever as vertical progression despite the horizontal framing at BlizzCon, and asks for a hard power ceiling in the style of Guild Wars 2 or Elder Scrolls Online. Replies say BlizzCon promised chase items keeping old tiers relevant, not full horizontal progression, and that a subscription game needs numbers to go up.",
    "firstSeen": "2026-09-26",
    "fit": "reversal",
-   "lastChecked": "2026-10-01",
+   "lastChecked": "2026-10-15",
    "owner": "Tim Jones",
    "relayed": false,
    "sources": [
@@ -2238,6 +2963,14 @@
     {
      "label": "WoW Forever Podcast, episode 2 (classes)",
      "url": "https://www.youtube.com/watch?v=uDRcv_w85j8"
+    },
+    {
+     "label": "PC Gamer: gear will stay relevant (Hazzikostas, Stone, Zierhut, Jones)",
+     "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-devs-say-gear-upgrades-will-stay-relevant-for-a-long-long-time-its-very-much-our-intention-to-try-wherever-we-can-to-not-invalidate-old-content/"
+    },
+    {
+     "label": "GameSpot: Stone and Longdale on what comes after launch",
+     "url": "https://www.gamespot.com/articles/how-wow-forever-is-pushing-the-envelope-and-what-comes-after-launch/"
     }
    ],
    "status": "wont-change",
@@ -2251,18 +2984,26 @@
     {
      "date": "2026-10-01",
      "note": "Podcast 2: Zierhut says tier sets were designed about eight months ago, classes have changed since, the Hyjal NPC selling them was removed on purpose, and rechecking them is one of the last jobs of the beta. Current set bonuses aren't final."
+    },
+    {
+     "date": "2026-10-13",
+     "note": "\"I'm Not Getting Back on the Gear Treadmill\" (370 likes) says the interviews confirming raid tiers broke the horizontal promise. \"WoW Forever does NOT have horizontal progression\" (372 likes)."
+    },
+    {
+     "date": "2026-10-15",
+     "note": "PC Gamer and GameSpot interviews: gear across tiers \"largely coexist,\" low-percentage chase items on every boss, and power steps kept compact. Hazzikostas: item stats and tooltips stay hidden from the client until someone on the server obtains the item."
     }
    ]
   },
   {
    "id": "realmless-layering",
    "ask": "Reversal ask. Layer size and group-invite phasing are the compatible versions, and the newest one is a visible layer list with a cooldown.",
-   "blizzard": "Deliberate, to remove the launch realm choice. Party leaders no longer transfer on group changes (Oct 1). Stone (4Gamers): layers group players by chosen language; no cross-region play at launch.",
+   "blizzard": "Deliberate, to remove the launch realm choice. Losing cross-zone kiting was \"a known tradeoff\" of the large realm tech (#336). Podcast 4: raid groups still get split across layers; fixes are \"incremental steps,\" hopefully for launch, limited by engineering. Launch over-split layers and left capitals near empty; a Nov 10 hotfix lowered player population in congested zones.",
    "category": "PvP and layering",
    "community": "Complaints about realmless design and layering. Also the source of the mail bug and border swaps.",
    "firstSeen": "2026-09-17",
    "fit": "reversal",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-11-10",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -2289,6 +3030,18 @@
     {
      "label": "4Gamers: Stone and Longdale interview (Chinese)",
      "url": "https://www.4gamers.com.tw/news/detail/82510/wow-forever-gdkp-ban-europe-america-sd-high-elf"
+    },
+    {
+     "label": "Community bug tracker #336",
+     "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/336"
+    },
+    {
+     "label": "WoW Forever Podcast, episode 4 (PvP)",
+     "url": "https://www.youtube.com/watch?v=bzaMA5fZ1tE"
+    },
+    {
+     "label": "Warcraft Tavern: PvP faction balance and zone population",
+     "url": "https://www.warcrafttavern.com/forever/news/blizzard-addresses-pvp-faction-balance-concerns-in-wow-forever/"
     }
    ],
    "status": "open",
@@ -2314,6 +3067,22 @@
     {
      "date": "2026-10-09",
      "note": "\"Layering is Killing Community\" (196 replies, 625 likes) and \"The megaserver technology incentivizes NOT grouping up\" make the same case from two directions: people you talk to on a boat vanish when you zone, and grouping with a stranger can move you to their layer. The first asks for a visible layer list with a cooldown. Clay Stone (4Gamers): layers group players by chosen language, and cross-region play isn't possible at launch because of latency."
+    },
+    {
+     "date": "2026-10-13",
+     "note": "Mobs reset when pulled past their zone border, and that's not a bug: \"By adopting the large realm tech the loss of allowing cross zone kiting was a known tradeoff\" (#336). That ends a whole category of Classic world PvP and griefing."
+    },
+    {
+     "date": "2026-10-15",
+     "note": "Podcast 4: raid groups in world PvP still get split. Tim Jones: \"incremental steps,\" including letting players control groups larger than a raid, \"hopefully\" for launch."
+    },
+    {
+     "date": "2026-11-04",
+     "note": "Launch night: layers over-split, capitals near empty (\"English - 46\" in Trade), threads titled \"Dead layers\" and \"Less Layers!\" (secondhand)."
+    },
+    {
+     "date": "2026-11-10",
+     "note": "Hotfix: \"Lowered the population of players in various zones where there was significant congestion,\" with a larger change on PvP rulesets."
     }
    ]
   },
@@ -2421,13 +3190,13 @@
   },
   {
    "id": "rp-pvp-ruleset",
-   "ask": "An RP preference on the PvP ruleset, working like the existing language preference, so RP-PvP players find each other through layering without a fifth population.",
-   "blizzard": "Blizzard's Sept 21 ruleset post confirms the three launch rulesets. No response on RP-PvP through Oct 9. Every added ruleset is another separate population, which cuts against the realmless goal.",
+   "ask": "Settled. The follow-on is faction balance: EU Roleplay-PvP is one of the two rulesets now restricting new characters on one faction.",
+   "blizzard": "Reversed by launch. Podcast 4 (Oct 15): \"We don't have any plans right now... never say never,\" citing Crusader Strike losing its RP tag about three months into Season of Discovery and the risk of splitting a small community. By Nov 9, Kaivax's faction balance post names an \"EU Roleplay-PvP\" ruleset, so it exists at launch. When and why it was reversed isn't pinned down.",
    "category": "PvP and layering",
    "community": "A large ask across many threads. Launch has Normal, PvP, and Roleplaying, with Hardcore later; Roleplaying runs on Normal rules. RP isn't selectable in the beta at all. With no transfers between rulesets and the PvP ruleset locking the account to one faction, an RP player who wants world PvP gives up either the community or the danger on every character.",
    "firstSeen": "2026-09-23",
    "fit": "compatible",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-11-09",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -2438,9 +3207,21 @@
     {
      "label": "RP ruleset in Forever",
      "url": "https://us.forums.blizzard.com/en/wow/t/rp-ruleset-in-forever/2353565"
+    },
+    {
+     "label": "WoW Forever Podcast, episode 4 (PvP)",
+     "url": "https://www.youtube.com/watch?v=bzaMA5fZ1tE"
+    },
+    {
+     "label": "Forum: RP-PVP is a must! (Part 2)",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2383395"
+    },
+    {
+     "label": "Kaivax: PvP faction balance updates, Nov 10",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2408781"
     }
    ],
-   "status": "open",
+   "status": "fixed",
    "title": "No RP-PvP ruleset",
    "type": "Request",
    "updates": [
@@ -2451,6 +3232,18 @@
     {
      "date": "2026-10-09",
      "note": "Still no answer. Three more threads in the weekly top list: \"RP-PvP silence is blizzard griefing itself\" (382 likes), \"The data on RP-PVP\", and \"RP-PvP is my Forever home.\" No developer reply. The ask has become partly about the silence itself."
+    },
+    {
+     "date": "2026-10-11",
+     "note": "RP-PvP is again the most-liked thread of the week (529), with an RP-PvP \"Final Stand\" event organized in protest."
+    },
+    {
+     "date": "2026-10-15",
+     "note": "Podcast 4: no plans for RP-PvP. Grobbulus was \"lightning in a bottle\"; Crusader Strike lost its RP tag because \"it was essentially just a PVP realm.\" No transfers between rulesets either. \"RP-PVP is a must! (Part 2)\" drew 6,442 likes and 1,160 replies in two days, the most-liked thread of the beta, and several posters said they were refunding the Skyborne pack."
+    },
+    {
+     "date": "2026-11-09",
+     "note": "Kaivax's PvP faction balance post names \"EU Roleplay-PvP\" alongside the PvP rulesets, so an RP-PvP ruleset shipped. The reversal itself wasn't found in an official post."
     }
    ]
   },
@@ -2813,12 +3606,12 @@
   {
    "id": "skyborne-paywall",
    "ask": "Keep separate from design complaints about the Skyborne.",
-   "blizzard": "No change. No plans for WoW Tokens.",
+   "blizzard": "Unchanged at launch: the $29.99 Skyborne Heroic Pack. Longdale (GameSpot, Oct 15): \"testing things out,\" \"something we're trying right now,\" to be judged on whether players accept it. Early name reservation (Oct 27 to Nov 3) was limited to pack buyers.",
    "category": "Skyborne",
    "community": "Race and starting zone only in the $30, $60, and $80 bundles, not the subscription. \"Cash elves.\" Against: dangerous precedent. For: it funds Forever, don't buy it.",
    "firstSeen": "2026-09-13",
    "fit": "reversal",
-   "lastChecked": "2026-09-30",
+   "lastChecked": "2026-11-04",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -2833,15 +3626,35 @@
     {
      "label": "Icy Veins: job listing",
      "url": "https://www.icy-veins.com/wow-forever/news/the-wow-forever-team-is-expanding-with-a-senior-game-designer/"
+    },
+    {
+     "label": "GameSpot: Stone and Longdale on what comes after launch",
+     "url": "https://www.gamespot.com/articles/how-wow-forever-is-pushing-the-envelope-and-what-comes-after-launch/"
+    },
+    {
+     "label": "PC Gamer review",
+     "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-review/"
     }
    ],
-   "status": "open",
+   "status": "acknowledged",
    "title": "Skyborne locked behind paid bundles",
    "type": "Design",
    "updates": [
     {
      "date": "2026-09-30",
      "note": "Datamining (Sept 28): six encrypted keys hold three mounts, a pet, and two cosmetics, resembling Midnight's shop and promotion keys; one mount has two seats. A Sept 29 Classic team job listing names in-game store experience as a plus. Speculation, but the first sign of how a cosmetic store gets stocked."
+    },
+    {
+     "date": "2026-10-15",
+     "note": "Longdale to GameSpot: the pricing is \"something we're trying right now.\" After the RP-PvP answer, several forum posters said they were refunding the pack."
+    },
+    {
+     "date": "2026-10-27",
+     "note": "Name reservation opens, three characters per account, only for Skyborne Heroic, Epic or Collection buyers."
+    },
+    {
+     "date": "2026-11-04",
+     "note": "Launch at the same price. PC Gamer's review (90) still flags the \"£25.99/$30 paywall.\""
     }
    ]
   },
@@ -2924,28 +3737,71 @@
   },
   {
    "id": "sm-rogue-exploit",
-   "title": "Rogue class quest exploit in Scarlet Monastery",
-   "category": "Professions and economy",
-   "type": "Bug",
-   "status": "open",
-   "fit": "bug",
-   "firstSeen": "2026-10-06",
-   "lastChecked": "2026-10-09",
-   "community": "The level 30 rogue quest's disguise makes Scarlet Monastery mobs friendly, so rogues farm chests freely, and banking the disguise before turn-in keeps it (60 likes). A guide is already on YouTube.",
-   "blizzard": "Reported in game. No response yet.",
    "ask": "Fix before launch. It's a gold source of exactly the kind Blizzard has been changing class tools to stop.",
+   "blizzard": "Reported in game. No response yet.",
+   "category": "Professions and economy",
+   "community": "The level 30 rogue quest's disguise makes Scarlet Monastery mobs friendly, so rogues farm chests freely, and banking the disguise before turn-in keeps it (60 likes). A guide is already on YouTube.",
+   "firstSeen": "2026-10-06",
+   "fit": "bug",
+   "lastChecked": "2026-10-14",
+   "owner": "",
+   "relayed": false,
    "sources": [
     {
      "label": "Forum: Rogues abusing SM class quest",
      "url": "https://us.forums.blizzard.com/en/wow/t/2374189"
+    },
+    {
+     "label": "Community bug tracker #343",
+     "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/343"
     }
    ],
-   "relayed": false,
-   "owner": "",
+   "status": "open",
+   "title": "Rogue class quest exploit in Scarlet Monastery",
+   "type": "Bug",
    "updates": [
     {
      "date": "2026-10-06",
      "note": "Logged from the working notes."
+    },
+    {
+     "date": "2026-10-14",
+     "note": "Now filed on the community tracker (#343)."
+    }
+   ]
+  },
+  {
+   "id": "small-guild-raids",
+   "ask": "Ask whether each tier's 10-player raid gets the same item level and chase items as the 20-player one. That's what decides whether small guilds keep up.",
+   "blizzard": "The first tier keeps the promise at the tier level: Barrow Deeps for 10, Hyjal Summit for 20, Onyxia for 40. Dec 3: a pirate-themed 10-player raid teased by Jay Hartman and Rowan Ryder (\"It's a 10-person raid, and that's all I can say\"). Wowhead's roadmap lists two raids in spring 2027 and a revamped raid plus a new one in summer.",
+   "category": "Raids and endgame",
+   "community": "\"Stop Leaving Small Guilds Behind\" (366 likes) quotes Tim Jones at the Sept 17 Q&A, \"Every single tier that we will ever do will have both a 10-player raid and a 20-player raid,\" and asks for a 10-player version of every raid.",
+   "firstSeen": "2026-10-16",
+   "fit": "compatible",
+   "lastChecked": "2026-12-03",
+   "owner": "",
+   "relayed": false,
+   "sources": [
+    {
+     "label": "Forum: Stop Leaving Small Guilds Behind",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2384620"
+    },
+    {
+     "label": "Wowhead: content release roadmap",
+     "url": "https://www.wowhead.com/forever/guide/content-release-roadmap"
+    }
+   ],
+   "status": "open",
+   "title": "A 10-player version of every raid",
+   "type": "Request",
+   "updates": [
+    {
+     "date": "2026-10-16",
+     "note": "Logged from the source doc."
+    },
+    {
+     "date": "2026-12-03",
+     "note": "Pirate 10-player raid teased on podcast 9; no name or date."
     }
    ]
   },
@@ -2988,7 +3844,7 @@
    "community": "The largest thread in the beta forum (226 replies). Base damage cuts (about 50% on most damage over time, 25% on most direct damage, 10% on most heals) make gear a requirement rather than a bonus. Elemental, Balance, holy-damage Priest, and Warlock direct damage reportedly need 300 or more spell power to match a naked Classic Era character. Side effects: hybrids do little off-role, higher ranks stop feeling like upgrades so players downrank, and nothing shows each spell's coefficient. Priest leveling (71 replies) and casters out of mana after every pull (62) feed it. The other side: spell power weapons are easy to get and making caster gear matter was the point.",
    "firstSeen": "2026-09-22",
    "fit": "compatible",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-10-15",
    "owner": "Kris Zierhut",
    "relayed": false,
    "sources": [
@@ -3019,6 +3875,14 @@
     {
      "label": "Community bug tracker #54",
      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/54"
+    },
+    {
+     "label": "Blizzard: Beta development notes, Oct 15 build",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2360696"
+    },
+    {
+     "label": "Forum: Frost Blast and downranking",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2384183"
     }
    ],
    "status": "acknowledged",
@@ -3044,6 +3908,10 @@
     {
      "date": "2026-10-08",
      "note": "Oct 8 build: early ranks of Wrath, Frostbolt, Fireball, Arcane Missiles, Smite, Heal, Lightning Bolt and Shadow Bolt adjusted so each new rank is always an upgrade. With the downranking change, every rank should now be worth training. Mp5 on gear restoring per second instead of per five is a known bug that \"may be multiple builds\" (#54)."
+    },
+    {
+     "date": "2026-10-15",
+     "note": "Oct 15 build: new baseline Frost Blast at 24, \"to provide the functionality formerly granted by Rank 1 Frostbolt despite the penalization of 'down-ranking'.\" Players ask why only mages get a way around the penalty. Touch of the Grave no longer takes the downranking penalty: \"This shouldn't have been in place because it's a racial.\""
     }
    ]
   },
@@ -3129,17 +3997,51 @@
    ]
   },
   {
+   "id": "tournament-balance",
+   "ask": "Nothing to send.",
+   "blizzard": "Greenfield on podcast 4: Zierhut doesn't care about level 30 duels, \"It is 100% not a thing.\" The final was a warlock mirror, not the priest dominance the threads predicted.",
+   "category": "Classes",
+   "community": "\"WoW forever is already ruined\" (423 likes) and \"Tournament has ruined Beta validity\" say balance is being tuned around the Forever Open's level 30 duels.",
+   "firstSeen": "2026-10-11",
+   "fit": "matches",
+   "lastChecked": "2026-10-18",
+   "owner": "",
+   "relayed": false,
+   "sources": [
+    {
+     "label": "WoW Forever Podcast, episode 4 (PvP)",
+     "url": "https://www.youtube.com/watch?v=bzaMA5fZ1tE"
+    },
+    {
+     "label": "Forever Open results (third-party)",
+     "url": "https://roadto60forever.com/news/wow-forever-open-tournament-results/"
+    }
+   ],
+   "status": "not-an-issue",
+   "title": "Balance tuned for the Forever Open",
+   "type": "Design",
+   "updates": [
+    {
+     "date": "2026-10-15",
+     "note": "Greenfield's answer on podcast 4."
+    },
+    {
+     "date": "2026-10-18",
+     "note": "Warlockguy wins 3-1 over Neepzen, $50,000 and the \"Death's Duelist\" title."
+    }
+   ]
+  },
+  {
    "id": "tram-lockout",
-   "title": "Locked out after the tram or a flight path",
-   "category": "Launch and performance",
-   "type": "Bug",
-   "status": "open",
-   "fit": "bug",
-   "firstSeen": "2026-10-08",
-   "lastChecked": "2026-10-09",
-   "community": "After the Oct 8 build, players who zone into the Deeprun Tram or disconnect on a flight path get an endless loading screen, then \"a character with this name already exists,\" and the character shows no location. Over 20 threads in a day. Some got back in after about an hour.",
-   "blizzard": "No blue reply yet. The Oct 6 restart had already fixed \"a bug that could occasionally disconnect you when riding an elevator or transport.\"",
    "ask": "Confirm a fix ships and stuck characters come back where they were.",
+   "blizzard": "No blue reply yet. The Oct 6 restart had already fixed \"a bug that could occasionally disconnect you when riding an elevator or transport.\"",
+   "category": "Launch and performance",
+   "community": "After the Oct 8 build, players who zone into the Deeprun Tram or disconnect on a flight path get an endless loading screen, then \"a character with this name already exists,\" and the character shows no location. Over 20 threads in a day. Some got back in after about an hour.",
+   "firstSeen": "2026-10-08",
+   "fit": "bug",
+   "lastChecked": "2026-10-09",
+   "owner": "",
+   "relayed": false,
    "sources": [
     {
      "label": "Forum: Cannot log into character, infinite loading screen",
@@ -3154,8 +4056,9 @@
      "url": "https://us.forums.blizzard.com/en/wow/t/2374348"
     }
    ],
-   "relayed": false,
-   "owner": "",
+   "status": "open",
+   "title": "Locked out after the tram or a flight path",
+   "type": "Bug",
    "updates": [
     {
      "date": "2026-10-08",
@@ -3171,7 +4074,7 @@
    "community": "Complaints about mandatory surnames and immersion-breaking combinations.",
    "firstSeen": "2026-09-17",
    "fit": "reversal",
-   "lastChecked": "2026-09-30",
+   "lastChecked": "2026-10-27",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -3182,6 +4085,14 @@
     {
      "label": "Clay Stone on X",
      "url": "https://x.com/ClaytonStone"
+    },
+    {
+     "label": "Community bug tracker #314",
+     "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/314"
+    },
+    {
+     "label": "Community bug tracker #349",
+     "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/349"
     }
    ],
    "status": "acknowledged",
@@ -3195,6 +4106,14 @@
     {
      "date": "2026-09-30",
      "note": "The name enforcement wave traces to this system: the filter wasn't ready for two-part names (Tom Ellis). Early reservation Oct 27 to Nov 3, three characters per account, full name unique per region."
+    },
+    {
+     "date": "2026-10-12",
+     "note": "Side effects on the tracker: mail and /invite to \"First Last\" can reach a random player who shares the first name (#24, #314), and the combat log sometimes shows NPC attacks under random player surnames (#349)."
+    },
+    {
+     "date": "2026-10-27",
+     "note": "Name reservation opened with login queues and two name bugs Blizzard confirmed (secondhand)."
     }
    ]
   },
@@ -3269,20 +4188,63 @@
    ]
   },
   {
-   "id": "warrior-charge-pvp",
-   "title": "Warriors can't Charge in combat for PvP",
+   "id": "warlock-pet-health",
+   "ask": "Retest pet health at 60 after Dec 8 against the pre-Oct 15 numbers.",
+   "blizzard": "No word on the Oct 15 drop. Pet crit (Oct 13): pets have a baseline crit and take only the master's crit stat; scaling stays off until the baseline is removed (#331). Dec 8: hunter and warlock pet base health and health scaling +25%, auto attack -20%, called a bug fix; Health Funnel +25%.",
    "category": "Classes",
-   "type": "Request",
-   "status": "open",
-   "fit": "compatible",
-   "firstSeen": "2026-10-09",
-   "lastChecked": "2026-10-09",
-   "community": "\"Warrior need be able to charge in combat for pvp\" (200 replies). Ranged classes now have more ways to keep warriors out of melee, so with rage fixed the warrior complaint moved to reaching targets.",
-   "blizzard": "No response.",
-   "ask": "Ask the class team how warriors are meant to close distance on ranged classes in PvP, now that those classes have more ways to stay away.",
-   "sources": [],
-   "relayed": false,
+   "community": "After the Oct 15 build, warlocks measured about 1,000 less health on a Voidwalker, with nothing in the notes (316 likes). Separately, pet melee crit sat far below its tooltip: about 0.7% against 4.58% (#331).",
+   "firstSeen": "2026-10-15",
+   "fit": "bug",
+   "lastChecked": "2026-12-08",
    "owner": "",
+   "relayed": false,
+   "sources": [
+    {
+     "label": "Forum: warlock pets nerfed",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2384437"
+    },
+    {
+     "label": "Community bug tracker #331",
+     "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/331"
+    },
+    {
+     "label": "Gamerfuzion: Dec 8 hotfixes",
+     "url": "https://www.gamerfuzion.com/world-of-warcraft-forever-december-8-hotfixes-pet-health-consumables-craftsmans-writs-raids-tonight/"
+    }
+   ],
+   "status": "fixed",
+   "title": "Warlock pets lost health with no note",
+   "type": "Bug",
+   "updates": [
+    {
+     "date": "2026-10-13",
+     "note": "#331 ruling on pet crit: baseline crit, scaling off until it's removed, \"otherwise they're getting a large bonus to crit.\""
+    },
+    {
+     "date": "2026-10-15",
+     "note": "Unlisted pet health drop reported after the Oct 15 build."
+    },
+    {
+     "date": "2026-12-08",
+     "note": "Hotfix: pet base health and scaling +25%, auto attack -20%, called a bug fix."
+    }
+   ]
+  },
+  {
+   "id": "warrior-charge-pvp",
+   "ask": "Ask the class team how warriors are meant to close distance on ranged classes in PvP, now that those classes have more ways to stay away.",
+   "blizzard": "No response.",
+   "category": "Classes",
+   "community": "\"Warrior need be able to charge in combat for pvp\" (200 replies). Ranged classes now have more ways to keep warriors out of melee, so with rage fixed the warrior complaint moved to reaching targets.",
+   "firstSeen": "2026-10-09",
+   "fit": "compatible",
+   "lastChecked": "2026-10-09",
+   "owner": "",
+   "relayed": false,
+   "sources": [],
+   "status": "open",
+   "title": "Warriors can't Charge in combat for PvP",
+   "type": "Request",
    "updates": [
     {
      "date": "2026-10-09",
@@ -3298,7 +4260,7 @@
    "community": "Defense spec threat and damage don't scale with itemization, so it falls off after the first tier and fury tanking returns. Split between agreement and \"too early at 20.\"",
    "firstSeen": "2026-09-18",
    "fit": "compatible",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-11-19",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -3325,6 +4287,10 @@
     {
      "label": "Blizzard: Beta development notes, Oct 8 build",
      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-8/2360696/5"
+    },
+    {
+     "label": "Forum: Podcast 8 summary",
+     "url": "https://us.forums.blizzard.com/en/wow/t/podcast-8-summary/2422612"
     }
    ],
    "status": "acknowledged",
@@ -3346,6 +4312,10 @@
     {
      "date": "2026-10-08",
      "note": "Oct 8 build: rage now assumes 20% to 40% armor by level instead of a tank's 50%, which helps questing warriors more than tanks. Demoralizing Shout now causes some threat."
+    },
+    {
+     "date": "2026-11-19",
+     "note": "Podcast 8: Protection paladin and warrior \"feel so good\" that tanks are plentiful. Untested in raids until Dec 9."
     }
    ]
   },
@@ -3518,7 +4488,7 @@
    "community": "Requests for weather ambiance: lightning, dust devils. A second thread proposes heat stroke and frostbite.",
    "firstSeen": "2026-09-22",
    "fit": "compatible",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-10-15",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -3541,6 +4511,10 @@
     {
      "label": "Blizzard: Beta development notes, Oct 1 build",
      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-1/2360696/4"
+    },
+    {
+     "label": "Johnny Cash on X: storm weather",
+     "url": "https://x.com/QuestTheLine/status/2111279474235023673"
     }
    ],
    "status": "fixed",
@@ -3562,6 +4536,10 @@
     {
      "date": "2026-10-01",
      "note": "Oct 1 build: rain visibility improved, so weather is live in some form. Zones aren't listed."
+    },
+    {
+     "date": "2026-10-15",
+     "note": "Johnny Cash: pre-storm weather and lightning strikes are now live."
     }
    ]
   },
@@ -3600,7 +4578,7 @@
    "community": "One side wants more in zones. The other says open space is what makes the world large.",
    "firstSeen": "2026-09-20",
    "fit": "compatible",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-11-10",
    "owner": "",
    "relayed": true,
    "sources": [
@@ -3615,9 +4593,13 @@
     {
      "label": "WoW Forever Podcast, episode 3 (dungeons)",
      "url": "https://www.youtube.com/watch?v=LwOWAf06YPg"
+    },
+    {
+     "label": "Wowhead: Forever is now live",
+     "url": "https://www.wowhead.com/forever/news/everything-you-need-to-know-for-wow-forevers-global-launch-383656"
     }
    ],
-   "status": "open",
+   "status": "acknowledged",
    "title": "Zones feel empty (or should stay open)",
    "type": "Design",
    "updates": [
@@ -3628,6 +4610,14 @@
     {
      "date": "2026-10-08",
      "note": "Podcast 3: open-world elite areas like Jintha'Alor and Stromgarde are on the idea board for later, with no specifics. Most new questing lands past 20, especially around the Riverglades near 40."
+    },
+    {
+     "date": "2026-11-05",
+     "note": "Launch: Blizzard said it was \"aware of population issues in certain areas\" (Wowhead). Capitals read empty on over-split layers."
+    },
+    {
+     "date": "2026-11-10",
+     "note": "Hotfix lowered player population in congested zones."
     }
    ]
   },
@@ -3717,7 +4707,8 @@
     "leveling-too-easy",
     "dungeon-xp",
     "zone-scaling",
-    "xp-curve-datamine"
+    "xp-curve-datamine",
+    "raid-date"
    ],
    "role": "What's Next panel recap",
    "sourceLabel": "What's Next panel recap",
@@ -3737,7 +4728,9 @@
     "shared-tagging",
     "layer-swap-pvp",
     "realmless-layering",
-    "gdkp-gold-buying"
+    "gdkp-gold-buying",
+    "economy-holds",
+    "dungeon-maps-stones"
    ],
    "role": "Senior Game Designer",
    "sourceLabel": "PC Gamer, quoting his post",
@@ -3793,7 +4786,8 @@
     "caster-weak-early",
     "warrior-prot",
     "paladin-leveling",
-    "thorns-scaling"
+    "thorns-scaling",
+    "racial-overhaul"
    ],
    "role": "Lead Game Designer",
    "sourceLabel": "Windows Central",
@@ -3813,7 +4807,8 @@
     "power-creep",
     "spell-power-on-gear",
     "crafted-bop-boe",
-    "thorns-scaling"
+    "thorns-scaling",
+    "raid-power-vertical"
    ],
    "role": "Deep Dive panel recap",
    "sourceLabel": "Deep Dive panel recap",
@@ -3874,7 +4869,8 @@
     "realmless-layering",
     "two-part-names",
     "mail-routing",
-    "layer-swap-pvp"
+    "layer-swap-pvp",
+    "faction-locks"
    ],
    "role": "Deep Dive panel recap",
    "sourceLabel": "Deep Dive panel recap",
@@ -3941,13 +4937,13 @@
     },
     {
      "id": "skyborne-paywall",
-     "strength": "possible",
-     "why": "Selling the race only in paid bundles is a business call at the executive producer level, although she has not spoken to it."
+     "strength": "direct",
+     "why": "She spoke to the Skyborne pricing on Oct 15 and called it a test."
     }
    ],
    "name": "Holly Longdale",
    "notes": "Speaks for the whole franchise. Forever's design calls sit with the Classic team.",
-   "onRecord": "Announced Forever at BlizzCon as the Classic+ players had asked for. Told Warcraft Tavern that nurturing the community is one of Forever's pillars. Named SD versus HD models, and how close new zones get to modern fidelity, as two of the hardest calls in development. Sept 27: said Blizzard had to raise the beta population cap again. Keynotes PAX Australia with Clay Stone, Oct 9 to 11. The PAX Australia keynote with Clay Stone (Oct 8 PDT) showed Krol'dok Stronghold and restated the four pillars, per a secondhand Spanish summary.",
+   "onRecord": "Announced Forever at BlizzCon as the Classic+ players had asked for. Told Warcraft Tavern that nurturing the community is one of Forever's pillars. Named SD versus HD models, and how close new zones get to modern fidelity, as two of the hardest calls in development. Sept 27: said Blizzard had to raise the beta population cap again. Keynotes PAX Australia with Clay Stone, Oct 9 to 11. The PAX Australia keynote with Clay Stone (Oct 8 PDT) showed Krol'dok Stronghold and restated the four pillars, per a secondhand Spanish summary. GameSpot (Oct 15): the $30 Skyborne price is \"testing things out,\" \"something we're trying right now.\" Nov 6 on X: \"we are seeing the most new players for a WoW launch in 15 years!\" Nov 18: Forever has \"more people playing weekly than we've seen in World of Warcraft in 15 years.\"",
    "order": 1,
    "role": "VP and Executive Producer, World of Warcraft",
    "scope": "WoW-wide",
@@ -3967,6 +4963,14 @@
     {
      "label": "4Gamers: Stone and Longdale interview (Chinese)",
      "url": "https://www.4gamers.com.tw/news/detail/82510/wow-forever-gdkp-ban-europe-america-sd-high-elf"
+    },
+    {
+     "label": "GameSpot: Stone and Longdale on what comes after launch",
+     "url": "https://www.gamespot.com/articles/how-wow-forever-is-pushing-the-envelope-and-what-comes-after-launch/"
+    },
+    {
+     "label": "GamesRadar: more weekly players than in 15 years",
+     "url": "https://www.gamesradar.com/games/world-of-warcraft/world-of-warcraft-forever-has-more-people-playing-weekly-than-blizzard-has-seen-in-15-years-lead-says-as-the-new-mmo-reaches-15-million-players/"
     }
    ]
   },
@@ -3985,11 +4989,16 @@
      "id": "offensive-names",
      "strength": "possible",
      "why": "The abuse comes from the two-part name system whose reception he said is being watched for retail."
+    },
+    {
+     "id": "raid-power-vertical",
+     "strength": "direct",
+     "why": "He described tiers that coexist rather than replace each other."
     }
    ],
    "name": "Ion Hazzikostas",
    "notes": "The \"third pillar\" line often quoted from Windows Central appears to be the writer's paraphrase, not his words. He does not run Forever day to day.",
-   "onRecord": "Sat on the What's Next panel. Told Windows Central that Forever stands beside retail and Classic as its own game. Said asking what Classic+ means would produce a thousand answers, and that Season of Discovery showed where the boundary of change sits. Said surnames could come to retail depending on how Forever players take them.",
+   "onRecord": "Sat on the What's Next panel. Told Windows Central that Forever stands beside retail and Classic as its own game. Said asking what Classic+ means would produce a thousand answers, and that Season of Discovery showed where the boundary of change sits. Said surnames could come to retail depending on how Forever players take them. PC Gamer (Oct 15): \"We resurrected some old tech that keeps item stats and properties and tooltips secret, unknown to the client, until the item has actually been obtained by someone on the server.\" Blackwing Lair and Ahn'Qiraj gear \"largely coexist.\"",
    "order": 2,
    "role": "Senior Game Director, World of Warcraft",
    "scope": "WoW-wide",
@@ -4005,6 +5014,10 @@
     {
      "label": "What's Next panel recap",
      "url": "https://news.blizzard.com/en-us/article/24303862/world-of-warcraft-forever-whats-next-panel-recap"
+    },
+    {
+     "label": "PC Gamer: gear will stay relevant",
+     "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-devs-say-gear-upgrades-will-stay-relevant-for-a-long-long-time-its-very-much-our-intention-to-try-wherever-we-can-to-not-invalidate-old-content/"
     }
    ]
   },
@@ -4068,11 +5081,16 @@
      "id": "illidari-quelthalas",
      "strength": "possible",
      "why": "Told 4Gamers Arthas still becomes the Lich King."
+    },
+    {
+     "id": "raid-power-vertical",
+     "strength": "direct",
+     "why": "He described compact raid power and keeping old content useful."
     }
    ],
    "name": "Clay Stone",
    "notes": "PC Gamer renders the name Clayton Stone.",
-   "onRecord": "Opened the Deep Dive and sat on the What's Next panel. Told But Why Tho the team is starting more conservatively than Season of Discovery. Called the beta turnout insane and said they were scaling up. Said on X that content will be added to the 1 to 60 journey over time. Confirmed the serpent form was intended. Credited the Environment Artists, Rendering Engineers, and Audio Team for the weather short. Agreed with Johanna Faries that last names rule. To 4Gamers Taiwan: the GDKP ban covers NA and EU only; players will earn \"significantly more gold\" than in 2004-05; SD Skyborne after launch, credited to player feedback; layers group by chosen language, with no cross-region play at launch; Arthas still becomes the Lich King. To PC Gamer (via Roadtipper): the pitch grew from four new dungeons to six, then nine. Keynoted PAX Australia with Holly Longdale (Oct 8 PDT), showing Krol'dok Stronghold.",
+   "onRecord": "Opened the Deep Dive and sat on the What's Next panel. Told But Why Tho the team is starting more conservatively than Season of Discovery. Called the beta turnout insane and said they were scaling up. Said on X that content will be added to the 1 to 60 journey over time. Confirmed the serpent form was intended. Credited the Environment Artists, Rendering Engineers, and Audio Team for the weather short. Agreed with Johanna Faries that last names rule. To 4Gamers Taiwan: the GDKP ban covers NA and EU only; players will earn \"significantly more gold\" than in 2004-05; SD Skyborne after launch, credited to player feedback; layers group by chosen language, with no cross-region play at launch; Arthas still becomes the Lich King. To PC Gamer (via Roadtipper): the pitch grew from four new dungeons to six, then nine. Keynoted PAX Australia with Holly Longdale (Oct 8 PDT), showing Krol'dok Stronghold. GameSpot (Oct 15): the team is \"deliberately holding back just a little\"; raid power kept \"as compact as possible\"; Forever stays on Azeroth, with \"other locations on Azeroth that are not necessarily Eastern Kingdoms or Kalimdor.\" PC Gamer: \"It's very much our intention to try wherever we can to not invalidate old content.\"",
    "order": 3,
    "role": "Associate Production Director, WoW Classic",
    "scope": "Classic team",
@@ -4108,6 +5126,14 @@
     {
      "label": "AlterTime: PAX Australia panel summary (Spanish)",
      "url": "https://altertime.es/article/resumen-del-panel-de-world-of-warcraft-en-la-pax-australia-2026/"
+    },
+    {
+     "label": "GameSpot: Stone and Longdale on what comes after launch",
+     "url": "https://www.gamespot.com/articles/how-wow-forever-is-pushing-the-envelope-and-what-comes-after-launch/"
+    },
+    {
+     "label": "PC Gamer: gear will stay relevant",
+     "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-devs-say-gear-upgrades-will-stay-relevant-for-a-long-long-time-its-very-much-our-intention-to-try-wherever-we-can-to-not-invalidate-old-content/"
     }
    ]
   },
@@ -4260,11 +5286,31 @@
      "id": "raid-power-vertical",
      "strength": "direct",
      "why": "Described raid tiers raising power in a responsible way (IGN Nordic)."
+    },
+    {
+     "id": "small-guild-raids",
+     "strength": "direct",
+     "why": "The 10 and 20 player promise players quote back is his."
+    },
+    {
+     "id": "lowbie-ganking",
+     "strength": "direct",
+     "why": "He gave the podcast 4 answer on PvP rulesets."
+    },
+    {
+     "id": "realmless-layering",
+     "strength": "direct",
+     "why": "He described the incremental layering fixes for world PvP on podcast 4."
+    },
+    {
+     "id": "faction-locks",
+     "strength": "possible",
+     "why": "PvP ruleset health sits in his design remit, though Kaivax and Greenfield spoke to it."
     }
    ],
    "name": "Tim Jones",
    "notes": "Also on the Sept 17 live Q&A.",
-   "onRecord": "\"Every single one of our 27 talent trees is now viable for all content in WoW: Forever.\" Described a seasonal Rank 14 ladder in place of rated PvP, new 10 and 20 player content every patch with no flex raiding, and long-unfinished map areas as opportunities. Explained the Skyborne as a response to how popular elves are. On the first WoW Forever Podcast (Sept 24): quest blues are being pulled back, the bronze UI stays as Forever's identity, and layer swaps at zone borders are a known problem being worked on. With Mike Nuthals to IGN Nordic: each raid tier has better loot, increasing power \"in a responsible way,\" with earlier gear kept useful.",
+   "onRecord": "\"Every single one of our 27 talent trees is now viable for all content in WoW: Forever.\" Described a seasonal Rank 14 ladder in place of rated PvP, new 10 and 20 player content every patch with no flex raiding, and long-unfinished map areas as opportunities. Explained the Skyborne as a response to how popular elves are. On the first WoW Forever Podcast (Sept 24): quest blues are being pulled back, the bronze UI stays as Forever's identity, and layer swaps at zone borders are a known problem being worked on. With Mike Nuthals to IGN Nordic: each raid tier has better loot, increasing power \"in a responsible way,\" with earlier gear kept useful. Podcast 4 (Oct 15): no PvP-only currency with gear \"only relevant in this one version\"; layering fixes for world PvP come in \"incremental steps\"; death heat maps show PvP is the most common outdoor death. At the Sept 17 Q&A, as quoted in the forums: \"Every single tier that we will ever do will have both a 10-player raid and a 20-player raid.\" To Shacknews, the pillars: \"Journey before destination, protect and nurture social experiences, and world as the main character.\"",
    "order": 5,
    "role": "Lead Game Designer (Windows Central); Lead Classic Designer (What's Next recap)",
    "scope": "Classic team",
@@ -4288,6 +5334,10 @@
     {
      "label": "WoW Forever Podcast, episode 1",
      "url": "https://youtu.be/m49-jvGPCkA"
+    },
+    {
+     "label": "WoW Forever Podcast, episode 4 (PvP)",
+     "url": "https://www.youtube.com/watch?v=bzaMA5fZ1tE"
     }
    ]
   },
@@ -4414,13 +5464,33 @@
     },
     {
      "id": "raid-date",
+     "strength": "direct",
+     "why": "He answered the raid difficulty after night one and set the expectation of nerfs."
+    },
+    {
+     "id": "faction-locks",
+     "strength": "direct",
+     "why": "He spoke to the lock on podcast 7 and said the team had tightened it."
+    },
+    {
+     "id": "tournament-balance",
+     "strength": "direct",
+     "why": "He gave the answer on podcast 4."
+    },
+    {
+     "id": "lowbie-ganking",
      "strength": "likely",
-     "why": "Set out the raid prep goals on podcast 3."
+     "why": "He co-hosted the PvP episode where the answer was given."
+    },
+    {
+     "id": "rp-pvp-ruleset",
+     "strength": "likely",
+     "why": "He gave the RP-PvP reasoning on podcast 4."
     }
    ],
    "name": "Josh Greenfield",
    "notes": "Answers on X, not the forums. Says plainly when a question belongs to someone else; he sent item drop quality to the systems designers. The podcast is the most direct route for feedback that isn't a bug.",
-   "onRecord": "The only developer who has answered beta feedback in public. On shared tagging: \"This is one of those things that we simply must hold the line on.\" Explained that base spell damage moved onto gear, with throughput meant to hold. Gave guild structure as the main reason for the GDKP ban. Co-presented the Found Photos panel. Starting a weekly podcast following Forever through beta and launch, covering player reception with developer guests. Posted Sept 21 that he had been fixing content held back from the beta. Launched the weekly WoW Forever Podcast on Sept 24 with Tim Jones. Said recent allies is working, the group-invite layer swap is a bug, and the team meets at 9am daily to triage beta reports. During Season of Discovery he wrote that if they did it over, they'd normalize rage and make major changes to warrior gameplay to compensate. Sept 26: grouped players get round-robin quest drops. Sept 27: updates coming soon on some big feedback items, unnamed; teased a mega dungeon (\"Hold our beer(s)\"). Podcast 2 (Oct 1): Skyborne models and druid forms are being discussed \"a lot internally,\" with something more substantive hoped soon. On X: announced the 20% dungeon kill XP increase and the party XP bug fix, and said that with perfect play dungeon leveling should now be close to optimal questing. Podcast 3: the RMT ban numbers, and raid prep that shouldn't take \"40 hours a week to be able to do your three-hour a week raid.\" Called SD Skyborne the \"first kind of major update.\" Oct 8 to 9 on X: full Horde access to Dalaran \"isn't really intended.\"",
+   "onRecord": "The only developer who has answered beta feedback in public. On shared tagging: \"This is one of those things that we simply must hold the line on.\" Explained that base spell damage moved onto gear, with throughput meant to hold. Gave guild structure as the main reason for the GDKP ban. Co-presented the Found Photos panel. Starting a weekly podcast following Forever through beta and launch, covering player reception with developer guests. Posted Sept 21 that he had been fixing content held back from the beta. Launched the weekly WoW Forever Podcast on Sept 24 with Tim Jones. Said recent allies is working, the group-invite layer swap is a bug, and the team meets at 9am daily to triage beta reports. During Season of Discovery he wrote that if they did it over, they'd normalize rage and make major changes to warrior gameplay to compensate. Sept 26: grouped players get round-robin quest drops. Sept 27: updates coming soon on some big feedback items, unnamed; teased a mega dungeon (\"Hold our beer(s)\"). Podcast 2 (Oct 1): Skyborne models and druid forms are being discussed \"a lot internally,\" with something more substantive hoped soon. On X: announced the 20% dungeon kill XP increase and the party XP bug fix, and said that with perfect play dungeon leveling should now be close to optimal questing. Podcast 3: the RMT ban numbers, and raid prep that shouldn't take \"40 hours a week to be able to do your three-hour a week raid.\" Called SD Skyborne the \"first kind of major update.\" Oct 8 to 9 on X: full Horde access to Dalaran \"isn't really intended.\" Podcast 4 (Oct 15): no RP-PvP plans, no transfers between rulesets, no rated PvP because it warps \"the perception around abilities and classes,\" and on tournament balance, \"It is 100% not a thing.\" Podcast 7 (Nov 12, as reported): on the faction lock, the team has \"tightened it up.\" After raid night one (Dec 10): the raids were harder than expected and \"this likely overshot a bit\"; it's \"a lot safer to nerf something that is too hard.\"",
    "order": 6,
    "role": "Senior Game Designer, WoW Classic; Forever's narrative point at the Deep Dive",
    "scope": "Classic team",
@@ -4472,6 +5542,14 @@
     {
      "label": "Greenfield on X: Horde access to Dalaran",
      "url": "https://x.com/AggrendWoW/status/2108378470598455556"
+    },
+    {
+     "label": "WoW Forever Podcast, episode 4 (PvP)",
+     "url": "https://www.youtube.com/watch?v=bzaMA5fZ1tE"
+    },
+    {
+     "label": "Wowhead: Greenfield responds to raid difficulty",
+     "url": "https://www.wowhead.com/forever/news/josh-aggrend-greenfield-responds-to-wow-forevers-raid-difficulty-384181"
     }
    ]
   },
@@ -4625,8 +5703,8 @@
     },
     {
      "id": "caster-weak-early",
-     "strength": "possible",
-     "why": "The weak window before a caster's first spell power weapon depends on when itemization hands those weapons out."
+     "strength": "direct",
+     "why": "He said on podcast 8 that spell power gear for 15 to 40 is short and more is coming."
     },
     {
      "id": "profession-qol",
@@ -4655,18 +5733,28 @@
     },
     {
      "id": "raid-power-vertical",
-     "strength": "likely",
-     "why": "Owns rechecking tier sets before launch."
+     "strength": "direct",
+     "why": "He described the chase items that keep old tiers useful."
     },
     {
      "id": "raid-auras",
      "strength": "likely",
      "why": "Raid-wide auras are under discussion on the class team."
+    },
+    {
+     "id": "tournament-balance",
+     "strength": "likely",
+     "why": "Greenfield answered for him: he doesn't tune for level 30 duels."
+    },
+    {
+     "id": "racial-overhaul",
+     "strength": "possible",
+     "why": "Racials touch class tuning, which he runs with Zirene."
     }
    ],
    "name": "Kris Zierhut",
-   "notes": "\"Unsolve the solved content\" reaches coverage through Method's summary, not a transcript, so it is not quoted here.",
-   "onRecord": "\"So your first run through a dungeon is amazing.\" Presented the itemization pass at the Deep Dive, including removing disappointing epics and making rare spawns worth killing. With Mike Nuthals, argued Forever makes a separate WoW sequel unnecessary. Slated to appear on a later episode of the WoW Forever Podcast. Podcast 2 (Oct 1), with Zirene: classes are built to a fixed damage budget tied to 2004-05 fight lengths, about 1% per talent point, three to four buttons under 10 seconds. Base spell damage was cut against a modeled gear curve. Hybrid DPS about 5% below pure DPS. \"If Rogues don't do the highest single-target damage, then why are there Rogues?\"",
+   "notes": "\"Unsolve the solved content\" first reached coverage through Method's summary. PC Gamer quoted it directly on Oct 15: \"The goal is to un-solve the game.\"",
+   "onRecord": "\"So your first run through a dungeon is amazing.\" Presented the itemization pass at the Deep Dive, including removing disappointing epics and making rare spawns worth killing. With Mike Nuthals, argued Forever makes a separate WoW sequel unnecessary. Slated to appear on a later episode of the WoW Forever Podcast. Podcast 2 (Oct 1), with Zirene: classes are built to a fixed damage budget tied to 2004-05 fight lengths, about 1% per talent point, three to four buttons under 10 seconds. Base spell damage was cut against a modeled gear curve. Hybrid DPS about 5% below pure DPS. \"If Rogues don't do the highest single-target damage, then why are there Rogues?\" PC Gamer (Oct 15): \"Every single boss in our raids has some items that are very low percentage drop chase items.\" \"The goal is to un-solve the game.\" \"None of the gear is perfect.\" On bag space: \"We're already thinking about that.\" Podcast 8 (Nov 19): not enough spell power gear for levels 15 to 40, with more coming; PvP damage targets raised 10%.",
    "order": 9,
    "role": "Principal Game Designer; runs class tuning with Zirene",
    "scope": "Classic team",
@@ -4694,6 +5782,14 @@
     {
      "label": "WoW Forever Podcast, episode 2 (classes)",
      "url": "https://www.youtube.com/watch?v=uDRcv_w85j8"
+    },
+    {
+     "label": "PC Gamer: gear will stay relevant",
+     "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-devs-say-gear-upgrades-will-stay-relevant-for-a-long-long-time-its-very-much-our-intention-to-try-wherever-we-can-to-not-invalidate-old-content/"
+    },
+    {
+     "label": "Forum: Podcast 8 summary",
+     "url": "https://us.forums.blizzard.com/en/wow/t/podcast-8-summary/2422612"
     }
    ]
   },
@@ -4721,7 +5817,7 @@
     {
      "id": "auto-shot-timing",
      "strength": "likely",
-     "why": "His likely tracker account says the ranged code needs a rework and it's underway."
+     "why": "The AidanZMoon account closed the follow-up report as feedback."
     },
     {
      "id": "class-bugs",
@@ -4802,11 +5898,21 @@
      "id": "power-creep",
      "strength": "possible",
      "why": "Said no AI is used for item rarity or stats."
+    },
+    {
+     "id": "warlock-pet-health",
+     "strength": "likely",
+     "why": "Pet scaling rulings on the tracker came from the AidanZMoon account."
+    },
+    {
+     "id": "racial-overhaul",
+     "strength": "possible",
+     "why": "Racials sit next to class design, though nobody has claimed the passes."
     }
    ],
    "name": "Aidan Moon",
    "notes": "Confirmed class designer (podcast 2). The community tracker account AidanZMoon is likely him but unconfirmed, so links resting on it are marked likely.",
-   "onRecord": "Apparently the designer behind the serpent form. Added that each druid race gets its own snake color and that prowl gets its own slithering animation. Confirmed on Sept 29 that halved PvP crit damage is a bug that \"won't be staying.\" Podcast 2 (Oct 1): splits class work with Zierhut. Designed Shifting Power as power shifting's replacement and floated a timing-bonus version of seal twisting. Afterwards: the DPS target has changed, \"so we'll be adding things in again.\" On X, after a Dual Wield Specialization bug threw off testing: \"Expect +100% on crit, +50% OH Rage from DW talent.\" A community bug tracker account named AidanZMoon triages Forever reports (about 109 by Oct 9) and speaks for the team (\"our engineers,\" \"spoke with the designer\"); the match to Zirene is likely, not confirmed. On a rage ruling there: \"I'm not a decision maker on this.\" On X: \"No AI is used in our approach to itemization rarity, stats, etc.\" Said he built only Demonic Brand and Wrack in the warlock tree.",
+   "onRecord": "Apparently the designer behind the serpent form. Added that each druid race gets its own snake color and that prowl gets its own slithering animation. Confirmed on Sept 29 that halved PvP crit damage is a bug that \"won't be staying.\" Podcast 2 (Oct 1): splits class work with Zierhut. Designed Shifting Power as power shifting's replacement and floated a timing-bonus version of seal twisting. Afterwards: the DPS target has changed, \"so we'll be adding things in again.\" On X, after a Dual Wield Specialization bug threw off testing: \"Expect +100% on crit, +50% OH Rage from DW talent.\" A community bug tracker account named AidanZMoon triages Forever reports (about 109 by Oct 9) and speaks for the team (\"our engineers,\" \"spoke with the designer\"); the match to Zirene is likely, not confirmed. On a rage ruling there: \"I'm not a decision maker on this.\" On X: \"No AI is used in our approach to itemization rarity, stats, etc.\" Said he built only Demonic Brand and Wrack in the warlock tree. On the tracker: closed the Auto Shot cast time report as feedback (#387, Oct 20), and on Summon Hawk, \"there's no way to get all of the behaviors players want with Hawks currently without introducing a new button\" (#633). Podcast 8 (Nov 19), with Zierhut: \"fantasy first, optimization second\" for items; Survival's capstone to be retuned after raid data; consolidating warlock demon talents came too late for launch.",
    "order": 10,
    "role": "Senior Game Designer, class design (with Kris Zierhut)",
    "scope": "Classic team",
@@ -4834,6 +5940,18 @@
     {
      "label": "Zirene on X: itemization and AI",
      "url": "https://x.com/Zirene/status/2108591152073167018"
+    },
+    {
+     "label": "Community bug tracker #387",
+     "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/387"
+    },
+    {
+     "label": "Community bug tracker #633",
+     "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/633"
+    },
+    {
+     "label": "Forum: Podcast 8 summary",
+     "url": "https://us.forums.blizzard.com/en/wow/t/podcast-8-summary/2422612"
     }
    ]
   },
@@ -4870,13 +5988,18 @@
     },
     {
      "id": "raid-date",
+     "strength": "direct",
+     "why": "He leads encounter design for the raids that opened Dec 9 and were tuned down Dec 10."
+    },
+    {
+     "id": "small-guild-raids",
      "strength": "likely",
-     "why": "Lead encounter designer for the raids on the Dec 9 date."
+     "why": "Raid sizes and the 10-player tier sit with encounter design."
     }
    ],
    "name": "Mike Nuthals",
-   "notes": "No raid is in the beta, so nothing in the tracker lands squarely on him yet.",
-   "onRecord": "No flex raiding, and 10-player content keeps its full challenge and rewards. Barrow Deeps has about eight bosses, Hyjal Summit more. With Tim Jones to IGN Nordic: Season of Discovery went too far on power, and earlier-tier gear should stay useful.",
+   "notes": "Raids opened Dec 9, so raid tuning now lands squarely on him.",
+   "onRecord": "No flex raiding, and 10-player content keeps its full challenge and rewards. Barrow Deeps has about eight bosses, Hyjal Summit more. With Tim Jones to IGN Nordic: Season of Discovery went too far on power, and earlier-tier gear should stay useful. Podcast 9 (Dec 3, as reported): Barrow Deeps' last three bosses sit behind a reputation-gated door, and opening it takes \"probably more than a week.\" To Engadget, after the beta: Blizzard received \"a lot of feedback.\"",
    "order": 11,
    "role": "Lead Encounter Designer",
    "scope": "Forever",
@@ -4888,6 +6011,10 @@
     {
      "label": "GameRant interview",
      "url": "https://gamerant.com/video/world-of-warcraft-forever-devs-explain-the-new-race-campfires-and-onyxias-return/"
+    },
+    {
+     "label": "Blizzard: Forever raids go live Dec 9",
+     "url": "https://news.blizzard.com/en-us/article/24320506"
     }
    ]
   },
@@ -5240,11 +6367,41 @@
      "id": "tram-lockout",
      "strength": "possible",
      "why": "Posted the Oct 6 maintenance that fixed transport disconnects."
+    },
+    {
+     "id": "economy-holds",
+     "strength": "direct",
+     "why": "He posted the holds and what they do."
+    },
+    {
+     "id": "blackmaw-gold-exploit",
+     "strength": "direct",
+     "why": "He posted the gold removal and suspensions."
+    },
+    {
+     "id": "faction-locks",
+     "strength": "direct",
+     "why": "He posted the faction balance rules."
+    },
+    {
+     "id": "racial-overhaul",
+     "strength": "direct",
+     "why": "He posted both racial passes."
+    },
+    {
+     "id": "raid-date",
+     "strength": "direct",
+     "why": "He posted the Dec 10 raid adjustments."
+    },
+    {
+     "id": "dungeon-xp",
+     "strength": "direct",
+     "why": "He posted all three post-launch dungeon XP changes."
     }
    ],
    "name": "Kaivax",
-   "notes": "Posts for all of WoW, not only Forever. The only community manager named so far.",
-   "onRecord": "Posted the Sept 21 change to EU beta routing and the Sept 23 client update for build 1.60.1.69977. Marked the Teldrassil escort and Loch Modan's Snowbound resolved in the known issues thread on Sept 24. Posted the Oct 1 and Oct 8 build notes, the Oct 6 maintenance, and known issues updates on Oct 1 and Oct 8.",
+   "notes": "Posts for all of WoW, not only Forever. The main voice for Forever's patch notes, hotfixes and policy posts through launch.",
+   "onRecord": "Posted the Sept 21 change to EU beta routing and the Sept 23 client update for build 1.60.1.69977. Marked the Teldrassil escort and Loch Modan's Snowbound resolved in the known issues thread on Sept 24. Posted the Oct 1 and Oct 8 build notes, the Oct 6 maintenance, and known issues updates on Oct 1 and Oct 8. Oct 13: explained temporary economy holds. Oct 15: the build 70425 notes. Oct 16: moved the stress test to Oct 21, hotfixed the cat form quest, and said the datamined cosmetics are \"not intended for this version.\" Oct 20: stress test details and the beta's close on Oct 23. Oct 26 to 27: the final racial pass. Post-launch: the Nov 8 dungeon XP increase, the Nov 9 faction balance post, the Nov 14 dungeon XP correction, the Nov 17 Blackmaw Hold action, the Dec 4 and 7 class tuning, and the Dec 10 raid adjustments.",
    "order": 17,
    "role": "Community manager",
    "scope": "WoW-wide",
@@ -5268,6 +6425,22 @@
     {
      "label": "Kaivax: Brief beta realm maintenance, Oct 6",
      "url": "https://us.forums.blizzard.com/en/wow/t/2374348"
+    },
+    {
+     "label": "Kaivax: Temporary economy holds, Oct 13",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2381433"
+    },
+    {
+     "label": "Kaivax: Stress test on Oct 21",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2383617"
+    },
+    {
+     "label": "Kaivax: PvP faction balance updates, Nov 10",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2408781"
+    },
+    {
+     "label": "Kaivax: Actions for Blackmaw Hold abuse, Nov 17",
+     "url": "https://us.forums.blizzard.com/en/wow/t/actions-for-blackmaw-hold-abuse-november-17/2419757"
     }
    ]
   },
@@ -5508,21 +6681,9 @@
   },
   {
    "id": "jay-hartman",
-   "order": 26,
-   "name": "Jay Hartman",
-   "handle": "",
-   "role": "Senior Game Designer, encounters",
-   "discipline": "Raids and encounters",
-   "scope": "Forever",
    "confidence": "reported",
-   "onRecord": "Podcast 3 (Oct 8): built Excavation Site: Wetlands, and Shaper's Terrace was his favorite to make. On leaving out dungeon maps: \"If you have a dungeon map, people find the shortest route possible and try to avoid stuff.\" Said the team planned separate faction entrances to the City of Dalaran dungeon, then used the Horde sewer route for both because it paced better.",
-   "sources": [
-    {
-     "label": "WoW Forever Podcast, episode 3 (dungeons)",
-     "url": "https://www.youtube.com/watch?v=LwOWAf06YPg"
-    }
-   ],
-   "notes": "Title as given on podcast 3.",
+   "discipline": "Raids and encounters",
+   "handle": "",
    "likelyIssues": [
     {
      "id": "dungeon-maps-stones",
@@ -5538,26 +6699,31 @@
      "id": "dalaran-arcane-immune",
      "strength": "possible",
      "why": "Encounter designer on the podcast where City of Dalaran's arcane immunities came up."
+    },
+    {
+     "id": "small-guild-raids",
+     "strength": "likely",
+     "why": "Teased the next 10-player raid."
     }
-   ]
-  },
-  {
-   "id": "rowan-ryder",
-   "order": 27,
-   "name": "Rowan Ryder",
-   "handle": "",
+   ],
+   "name": "Jay Hartman",
+   "notes": "Title as given on podcast 3.",
+   "onRecord": "Podcast 3 (Oct 8): built Excavation Site: Wetlands, and Shaper's Terrace was his favorite to make. On leaving out dungeon maps: \"If you have a dungeon map, people find the shortest route possible and try to avoid stuff.\" Said the team planned separate faction entrances to the City of Dalaran dungeon, then used the Horde sewer route for both because it paced better. Podcast 9 (Dec 3): teased a pirate-themed 10-player raid with footage of a Booty Bay-style port: \"It's a 10-person raid, and that's all I can say.\"",
+   "order": 26,
    "role": "Senior Game Designer, encounters",
-   "discipline": "Raids and encounters",
    "scope": "Forever",
-   "confidence": "reported",
-   "onRecord": "Podcast 3 (Oct 8): built Blackmaw Hold, behind the old Timbermaw Hold gate in Azshara, meant to be cleared in one long session. Dungeons should feel hostile, but more important, \"apathetic to the player's existence... We're not building theme park rides.\" On dungeon XP: \"just grinding dungeons isn't the optimal way to play,\" and \"the XP change just wasn't congruent with a lot of classic quest design in dungeons.\" Credited Ion Hazzikostas with the rule that it's easier to make something easier than harder. Krol'dok Stronghold is his favorite.",
    "sources": [
     {
      "label": "WoW Forever Podcast, episode 3 (dungeons)",
      "url": "https://www.youtube.com/watch?v=LwOWAf06YPg"
     }
-   ],
-   "notes": "Title as given on podcast 3.",
+   ]
+  },
+  {
+   "id": "rowan-ryder",
+   "confidence": "reported",
+   "discipline": "Raids and encounters",
+   "handle": "",
    "likelyIssues": [
     {
      "id": "dungeon-xp",
@@ -5573,6 +6739,73 @@
      "id": "leveling-too-easy",
      "strength": "possible",
      "why": "Dungeon pacing feeds overall leveling speed."
+    },
+    {
+     "id": "small-guild-raids",
+     "strength": "likely",
+     "why": "Teased the next 10-player raid."
+    }
+   ],
+   "name": "Rowan Ryder",
+   "notes": "Title as given on podcast 3.",
+   "onRecord": "Podcast 3 (Oct 8): built Blackmaw Hold, behind the old Timbermaw Hold gate in Azshara, meant to be cleared in one long session. Dungeons should feel hostile, but more important, \"apathetic to the player's existence... We're not building theme park rides.\" On dungeon XP: \"just grinding dungeons isn't the optimal way to play,\" and \"the XP change just wasn't congruent with a lot of classic quest design in dungeons.\" Credited Ion Hazzikostas with the rule that it's easier to make something easier than harder. Krol'dok Stronghold is his favorite. Podcast 9 (Dec 3): teased a pirate-themed 10-player raid with footage of a Booty Bay-style port: \"It's a 10-person raid, and that's all I can say.\"",
+   "order": 27,
+   "role": "Senior Game Designer, encounters",
+   "scope": "Forever",
+   "sources": [
+    {
+     "label": "WoW Forever Podcast, episode 3 (dungeons)",
+     "url": "https://www.youtube.com/watch?v=LwOWAf06YPg"
+    }
+   ]
+  },
+  {
+   "id": "rommax",
+   "confidence": "confirmed",
+   "discipline": "Community and live ops",
+   "handle": "Rommax",
+   "likelyIssues": [
+    {
+     "id": "fps-thermal-cap",
+     "strength": "direct",
+     "why": "He confirmed the bug and promised the fix."
+    }
+   ],
+   "name": "Rommax",
+   "notes": "One reply so far. The fix he promised hadn't shipped by Dec 10.",
+   "onRecord": "Oct 15, on the 60 FPS thermal cap in build 70425: \"I see the issue, we'll get a fix into a beta build soon.\"",
+   "order": 28,
+   "role": "Blizzard representative (blue poster)",
+   "scope": "WoW-wide",
+   "sources": [
+    {
+     "label": "Forum: 60 FPS thermal cap",
+     "url": "https://us.forums.blizzard.com/en/wow/t/forever-beta-160170425-client-imposes-60-fps-%E2%80%9Cthermal%E2%80%9D-cap-at-32%C2%B0c-%E2%80%94-nvidia-apitriggered-status/2384121"
+    }
+   ]
+  },
+  {
+   "id": "vrakthris",
+   "confidence": "confirmed",
+   "discipline": "Community and live ops",
+   "handle": "Vrakthris",
+   "likelyIssues": [
+    {
+     "id": "queues-login",
+     "strength": "likely",
+     "why": "Posted the launch information thread."
+    }
+   ],
+   "name": "Vrakthris",
+   "notes": "Second community manager seen on Forever posts.",
+   "onRecord": "Posted the launch information thread at 23:21 UTC on Nov 4, with an empty known issues section.",
+   "order": 29,
+   "role": "Community manager",
+   "scope": "WoW-wide",
+   "sources": [
+    {
+     "label": "Blizzard: Forever goes live globally Nov 4",
+     "url": "https://news.blizzard.com/en-us/article/24315820/world-of-warcraft-forever-goes-live-globally-november-4"
     }
    ]
   }
@@ -5664,7 +6897,7 @@
  "gaps": [
   "Character, armor, weapon, and creature art. Jeff Parrot is Forever's art director (podcast, Sept 24); no individual character, armor, weapon, or creature artists are named.",
   "Animation. Nobody named.",
-  "Audio and music. No composer or audio lead named. Clay Stone credited the Audio Team as a team for the weather pass. The only individual credit, Adam Burgess on fan uploads of Riverglades General, is unconfirmed, and he left Blizzard in August 2026.",
+  "Audio and music. The Oct 13 soundtrack credits composers Adam Burgess, Brendon Williams, David Arkenstone, Neal Acree and Jason Hayes, with Derek Duke as music director. No audio lead or sound designer is named for in-game sound.",
   "UI and controller design. Nobody named.",
   "Server, network, and layering engineering. Nobody named.",
   "Creature behavior in the open world: aggro radius, leashing, threat. Encounter designers Jay Hartman and Rowan Ryder cover dungeons; nobody is named for the open world.",
@@ -5712,10 +6945,6 @@
    "why": "Nobody owns animation for the bow and Wrath cast bugs, and no engineer is named for the teleport crash. Evan Lee may take the broken quest."
   },
   {
-   "id": "skyborne-paywall",
-   "why": "A business decision. Nobody has spoken to it."
-  },
-  {
    "id": "two-part-names",
    "why": "Only Hazzikostas has spoken to it, as a signal for retail. Nobody on the Forever team has."
   },
@@ -5725,7 +6954,7 @@
   },
   {
    "id": "water-splash-sound",
-   "why": "Blizzard has named no composer, audio lead or sound designer. The only audio credit is Adam Burgess's, which is unconfirmed, and he left Blizzard in August 2026."
+   "why": "Composers are credited on the soundtrack, but nobody is named for in-game sound effects."
   },
   {
    "id": "footsteps-wood",
@@ -5734,10 +6963,6 @@
   {
    "id": "emote-sounds",
    "why": "Audio and social systems, with nobody named for either."
-  },
-  {
-   "id": "rp-pvp-ruleset",
-   "why": "Rulesets and layering have no named owner."
   },
   {
    "id": "undead-paladin-cannibalize",
@@ -5766,7 +6991,11 @@
   {
    "id": "ah-price-controls",
    "why": "Economy design has no named owner. Zierhut's items role is the nearest fit."
+  },
+  {
+   "id": "bg-queues",
+   "why": "No server or PvP engineer is named, and there was no blue reply."
   }
  ],
- "exported": "2026-10-09"
+ "exported": "2026-12-10"
 }
