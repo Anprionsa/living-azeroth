@@ -1,9 +1,10 @@
 {
   "meta": {
     "document": "A Living Azeroth",
-    "version": "1.2",
+    "version": "1.3",
     "generated": "2026-08-01",
-    "count": 74,
+    "updated": "2026-12-10",
+    "count": 90,
     "axes": {
       "tier": "Architectural risk and reversibility. 1 = cosmetic or behavioral, patchable anytime. 2 = a contained system needing engineering. 3 = architectural, touches how the world stores state.",
       "cost": "Art and engineering hours. Deliberately separate from tier, because 12.6 and 13.6 are cases where the two diverge sharply.",
@@ -748,6 +749,182 @@
       "zones": ["Global"], "factions": [], "systems": ["World additions", "Economy"],
       "dependsOn": ["inward-zone-additions"], "enables": [],
       "note": "Vanilla ran the experiment already. Un'goro, Winterspring, Silithus, and the Eastern Plaguelands never die because each has a reason that is not leveling. One is usually enough, none is fatal."
+    },
+    {
+      "id": "water-swell",
+      "title": "Characters and boats ride the swell",
+      "section": "15.1",
+      "tier": 1, "cost": "medium", "deployment": "ptr", "ptrReason": "taste", "layer": 1, "change": "additive",
+      "zones": ["Ratchet", "Booty Bay", "Westfall", "Darkshore", "Menethil Harbor"],
+      "factions": [],
+      "systems": ["Art direction", "Ambient life"],
+      "dependsOn": [], "enables": ["tide-line", "foliage-wind"],
+      "note": "The water already rolls, scaled to each zone's wind, and a swimmer still floats level through it. A rolling surface with nothing riding it reads as broken where a flat one read as correct. Swimmers, moored boats, bobbers and flotsam rise and fall with the swell, and waves break toward the shore; at Ratchet and Powderfuse Port they currently run out to sea."
+    },
+    {
+      "id": "tide-line",
+      "title": "Tides on the open coasts",
+      "section": "15.2",
+      "tier": 2, "cost": "high", "deployment": "ptr", "ptrReason": "exploit", "layer": 2, "change": "additive",
+      "zones": ["Westfall", "Darkshore", "Tanaris", "Azshara", "Wetlands"],
+      "factions": [],
+      "systems": ["Ecology", "Seasons"],
+      "dependsOn": ["water-swell"], "enables": [],
+      "note": "The ocean waterline moves a few yards over a cycle of hours. Low water uncovers tide pools with shellfish, crawlers and the odd piece of wreckage, gone again when the sea returns. Rivers and lakes do not tide. The tide changes what is on the beach and never what a player can do."
+    },
+    {
+      "id": "storm-fronts",
+      "title": "Weather fronts that cross zone borders",
+      "section": "15.3",
+      "tier": 2, "cost": "medium", "deployment": "ptr", "ptrReason": "load", "layer": 1, "change": "revisionary",
+      "zones": ["Elwynn Forest", "Duskwood", "Dun Morogh", "Stranglethorn Vale", "Tirisfal Glades"],
+      "factions": [],
+      "systems": ["Seasons"],
+      "dependsOn": [], "enables": ["storm-sightlines", "weather-tells", "foliage-wind"],
+      "note": "Weather is rolled per zone, so rain in Northshire stops two steps over the bridge. A front belongs to a region instead: it builds in one zone, crosses into the next over some minutes and can be seen coming. Storms end in order, the rain first and the light later. Neighbours share a climate where the map says they should, which answers the Tirisfal player who saw no rain in fifteen hours."
+    },
+    {
+      "id": "shelter-occlusion",
+      "title": "Roofs and tents keep the rain out",
+      "section": "15.4",
+      "tier": 1, "cost": "low", "deployment": "live", "layer": 1, "change": "additive",
+      "zones": ["Stormwind", "Orgrimmar", "Booty Bay"],
+      "factions": [],
+      "systems": ["Ambient life"],
+      "dependsOn": ["npc-work-animations"], "enables": [],
+      "note": "Rain falls through the Cathedral porch, the Orgrimmar bank and the new camping tents. Roofs, awnings and pitched tents occlude rain and snow, and townsfolk step under cover when it starts, which gives 1.1's idle behavior its first weather hook."
+    },
+    {
+      "id": "storm-sightlines",
+      "title": "A storm hides everyone equally",
+      "section": "15.5",
+      "tier": 2, "cost": "medium", "deployment": "ptr", "ptrReason": "exploit", "layer": 2, "change": "additive",
+      "zones": ["Dun Morogh", "Alterac Mountains", "Tanaris", "Silithus", "Stranglethorn Vale"],
+      "factions": [],
+      "systems": ["Ecology", "Seasons"],
+      "dependsOn": ["storm-fronts"], "enables": ["fog-as-weather"],
+      "note": "Snowstorms and sandstorms now cut sight to yards, and the threads split between asking for an off switch and asking for worse. Make the storm's reach a world rule: aggro radius, nameplate range and targeting range shorten for everyone inside it. A party can then slip past a camp in a blizzard, nobody gains by turning the effect off, and particle density can become a personal accessibility setting."
+    },
+    {
+      "id": "weather-tells",
+      "title": "Townsfolk who read the sky",
+      "section": "15.6",
+      "tier": 1, "cost": "low", "deployment": "ptr", "ptrReason": "taste", "layer": 2, "change": "additive",
+      "zones": ["Menethil Harbor", "Booty Bay", "Ratchet", "Mulgore", "Westfall"],
+      "factions": [],
+      "systems": ["Ambient life", "Seasons"],
+      "dependsOn": ["storm-fronts"], "enables": [],
+      "note": "Players asked for a weather map. An icon on the map would remove the waiting 10.9 depends on. A dockmaster, a farmer or a shaman at the Bloodhoof totems says what is coming to their own zone in the next hour or two and nothing past it, which gives short notice without telling anyone where to stand."
+    },
+    {
+      "id": "drifting-day",
+      "title": "A day that drifts across the real week",
+      "section": "15.7",
+      "tier": 2, "cost": "low", "deployment": "ptr", "ptrReason": "taste", "layer": 4, "change": "revisionary",
+      "zones": ["Global"],
+      "factions": [],
+      "systems": ["Seasons"],
+      "dependsOn": [], "enables": ["continental-offset", "fog-as-weather"],
+      "note": "The real-time clock shows each player the same hour of Azeroth every session and leaves Oceanic players in permanent night. A shared day of about twenty hours drifts across the week, so every schedule meets dawn, noon and dark. A clock per region was considered and rejected, since a group across regions would flip the sky in seconds and the hour would belong to the player instead of the world. Moonbrook's ghouls and Pyrewood's dusk already key off the hour."
+    },
+    {
+      "id": "continental-offset",
+      "title": "Kalimdor's clock a few hours behind",
+      "section": "15.8",
+      "tier": 1, "cost": "low", "deployment": "ptr", "ptrReason": "taste", "layer": 4, "change": "additive",
+      "zones": ["Global", "Menethil Harbor", "The Barrens"],
+      "factions": [],
+      "systems": ["Seasons"],
+      "dependsOn": ["drifting-day"], "enables": [],
+      "note": "Kalimdor lies west across the Great Sea, so its sun can run a few hours behind the Eastern Kingdoms. An evening player meets dusk in Westfall and full dark in the Barrens in the same session, and the boat out of Menethil sails into an earlier hour."
+    },
+    {
+      "id": "sky-moons",
+      "title": "Two moons, stars and moving cloud",
+      "section": "15.9",
+      "tier": 1, "cost": "medium", "deployment": "ptr", "ptrReason": "taste", "layer": 1, "change": "additive",
+      "zones": ["Global", "Moonglade", "Teldrassil", "Darnassus"],
+      "factions": [],
+      "systems": ["Art direction", "Seasons"],
+      "dependsOn": [], "enables": [],
+      "note": "Azeroth has the White Lady and the Blue Child, and the sky shows one moon. Each takes phases on its own cycle, including a new-moon night with almost no moonlight, which answers the threads calling nights too bright and the threads calling them too dark. The skybox the relight left behind gets stars and cloud that moves and shades the ground."
+    },
+    {
+      "id": "night-lights",
+      "title": "Settlement lights that reach the ground",
+      "section": "15.10",
+      "tier": 1, "cost": "medium", "deployment": "ptr", "ptrReason": "taste", "layer": 1, "change": "additive",
+      "zones": ["Thunder Bluff", "Ironforge", "Stormwind", "Tirisfal Glades", "The Crossroads"],
+      "factions": [],
+      "systems": ["Art direction", "Ambient life"],
+      "dependsOn": [], "enables": [],
+      "note": "The relight gave the night a real dark and left towns without light to push against it. Thunder Bluff shows no lights from the Mulgore flight path, and Ironforge's windows glow without lighting the snow. Gates, inn doors, docks and main streets get lamps that throw light onto the ground, lit at dusk, while guards at the gate carry torches. The dark between towns stays dark."
+    },
+    {
+      "id": "carried-light",
+      "title": "A carried torch with weight",
+      "section": "15.11",
+      "tier": 1, "cost": "low", "deployment": "ptr", "ptrReason": "taste", "layer": 2, "change": "additive",
+      "zones": ["Duskwood", "Tirisfal Glades", "Ashenvale"],
+      "factions": [],
+      "systems": ["Ecology"],
+      "dependsOn": ["pack-behavior"], "enables": [],
+      "note": "The Night Watchman's Torch was the item launch loved most, and a fix that stopped it working mounted drew a 368-like thread before Blizzard reverted it as an unintended side effect. Keep it carried and keep it costly: whatever the off hand would hold stays sheathed while it burns, it shows from far off on a PvP ruleset, and wolves and spiders keep to the edge of its light."
+    },
+    {
+      "id": "fog-as-weather",
+      "title": "Fog that comes and goes",
+      "section": "15.12",
+      "tier": 1, "cost": "low", "deployment": "ptr", "ptrReason": "taste", "layer": 1, "change": "revisionary",
+      "zones": ["Tirisfal Glades", "Duskwood", "Wetlands", "Mulgore", "Swamp of Sorrows"],
+      "factions": [],
+      "systems": ["Seasons", "Art direction"],
+      "dependsOn": ["storm-sightlines", "drifting-day"], "enables": [],
+      "note": "Fog is the most argued part of the relight, from \"Please let us disable the fog\" to \"make it even worse.\" Tie it to the hour and the weather instead of the zone. Mist lies over Tirisfal and Duskwood at dawn and burns off by noon, sea fog rolls into Menethil, caves stay clear and Mulgore stays mostly open. Dense fog becomes a condition that passes, governed by 15.5 like any storm."
+    },
+    {
+      "id": "rare-timers",
+      "title": "Rare spawn timers kept by the zone",
+      "section": "15.13",
+      "tier": 2, "cost": "medium", "deployment": "ptr", "ptrReason": "exploit", "layer": 2, "change": "additive",
+      "zones": ["The Barrens", "Global"],
+      "factions": [],
+      "systems": ["Ecology"],
+      "dependsOn": [], "enables": [],
+      "note": "A new layer starts a zone fresh, so a rare on an eight-to-twelve-hour timer such as Humar the Pridelord cannot appear on a layer younger than that, and a hunter camping him loses the night when the layer refreshes. Keep the timer per zone and copy it onto every new layer. The world should remember how long it has been, however many copies of it are running."
+    },
+    {
+      "id": "capital-crowd",
+      "title": "Capitals held to as few layers as possible",
+      "section": "15.14",
+      "tier": 2, "cost": "high", "deployment": "ptr", "ptrReason": "load", "layer": 1, "change": "revisionary",
+      "zones": ["Ironforge", "Stormwind", "Orgrimmar", "Undercity", "Thunder Bluff", "Darnassus"],
+      "factions": [],
+      "systems": ["Ambient life"],
+      "dependsOn": [], "enables": [],
+      "note": "Launch-night Ironforge held about eight people in the Commons, and the busiest thread on it passed 370 likes. Leveling zones layer as they need to. Capitals hold to as few layers as the hardware allows, because a crowd is what a city is for and nobody competes for a quest mob at the auction house. Pairs with 1.6, which fills the same streets with NPCs."
+    },
+    {
+      "id": "surface-sound",
+      "title": "Sound that says where you are",
+      "section": "15.15",
+      "tier": 1, "cost": "low", "deployment": "live", "layer": 1, "change": "additive",
+      "zones": ["Booty Bay", "Stormwind", "Menethil Harbor", "Wetlands"],
+      "factions": [],
+      "systems": ["Ambient life"],
+      "dependsOn": [], "enables": [],
+      "note": "Footsteps on Booty Bay's boards play the grass sound, other players' emotes go unheard unless targeted, and some players report the new rain's hiss leaving their ears ringing after an hour in the Wetlands. Footsteps by surface, rain by what it lands on, emotes audible at speaking range and a softer rain mix. Nothing here touches a system, and all of it tells a player where they stand with their eyes closed."
+    },
+    {
+      "id": "foliage-wind",
+      "title": "Trees and brush that take the wind",
+      "section": "15.16",
+      "tier": 1, "cost": "high", "deployment": "ptr", "ptrReason": "taste", "layer": 1, "change": "additive",
+      "zones": ["Elwynn Forest", "Ashenvale", "Stranglethorn Vale", "Global"],
+      "factions": [],
+      "systems": ["Art direction", "Ecology"],
+      "dependsOn": ["storm-fronts", "water-swell"], "enables": [],
+      "note": "The water reads each zone's wind and the trees stand still. Canopy and brush take the same wind, scaled by the same weather, so a front arriving under 15.3 shows in the treeline before the rain reaches it."
     }
   ]
 }

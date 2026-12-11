@@ -854,6 +854,61 @@
    ]
   },
   {
+   "id": "day-night-cycle",
+   "ask": "Ask for a shared day of about twenty hours that drifts across the week, so every schedule meets every hour and the sky stays the same for everyone in a zone. A regional clock makes the hour a property of the player. A Living Azeroth 15.7 and 15.8 have the full version.",
+   "blizzard": "Podcast 6 (Oct 29): Ana Resendez said Australian servers could run on Australian time, but grouping across regions would switch the sky \"within a couple seconds.\" Greenfield asked Oceanic players whether they'd accept that and said holiday timings are part of the same problem. No decision as of Dec 10.",
+   "category": "Fog and lighting",
+   "community": "The day runs on North American real time, so Oceanic players who play after work see only night, and anyone on a fixed schedule sees the same hour every session. \"OCE vs NA DAY/NIGHT CYCLE – Devs Want Your Feedback\" reached 4,575 likes and 1,838 replies, the largest world thread of the game. Proposals range from a 12 to 23 hour cycle to a regional clock to Kalimdor running a few hours behind the Eastern Kingdoms. Time-of-day content (Moonbrook's ghouls after dark, Pyrewood at dusk) makes it more than lighting.",
+   "firstSeen": "2026-09-28",
+   "fit": "compatible",
+   "lastChecked": "2026-12-10",
+   "owner": "Josh Greenfield",
+   "relayed": false,
+   "sources": [
+    {
+     "label": "Forum: OCE vs NA day/night cycle, devs want your feedback",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2395850"
+    },
+    {
+     "label": "Forum: OCE stuck in perpetual midnight",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2365303"
+    },
+    {
+     "label": "Forum: 1:1 day/night cycle needs to go",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2389245"
+    },
+    {
+     "label": "Forum: continent time difference",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2388905"
+    },
+    {
+     "label": "PC Gamer: OCE players stuck in perpetual night",
+     "url": "https://www.pcgamer.com/games/world-of-warcraft/oce-players-are-stuck-in-perpetual-night-on-wow-forever-but-its-devs-are-considering-a-fix/"
+    }
+   ],
+   "status": "acknowledged",
+   "title": "Day and night fixed to real time",
+   "type": "Design",
+   "updates": [
+    {
+     "date": "2026-09-28",
+     "note": "\"WoW Forever adds dynamic lighting, but OCE is stuck in perpetual midnight\" (689 likes) asks for a faster cycle or a regional clock."
+    },
+    {
+     "date": "2026-10-21",
+     "note": "A thread proposes putting the Eastern Kingdoms a few hours ahead of Kalimdor (187 likes)."
+    },
+    {
+     "date": "2026-10-29",
+     "note": "Podcast 6: Resendez and Greenfield lay out the regional clock and its grouping problem and ask Oceanic players for feedback. The feedback thread passes 4,500 likes."
+    },
+    {
+     "date": "2026-12-10",
+     "note": "No change. Threads keep coming into December, from NA players on fixed schedules as well as Oceanic ones."
+    }
+   ]
+  },
+  {
    "id": "dungeon-maps-stones",
    "ask": "Reversal ask, reasoned on the pillars. Nothing new to send.",
    "blizzard": "Stated decisions. Podcast 3 (Hartman, Ryder) on maps and stones. TechRadar (Oct 11): stones would \"shrink the world\" and \"marginalize part of the identity of a class like Warlock,\" failing \"Nurture and Protect Social Experiences\" and \"World as the Main Character.\" Ritual of Summoning into instances was closed off by Oct 10 (#198).",
@@ -1201,13 +1256,17 @@
    "community": "Other players' emote sounds can't be heard unless you are targeting them or grouped with them.",
    "firstSeen": "2026-09-24",
    "fit": "compatible",
-   "lastChecked": "2026-09-24",
+   "lastChecked": "2026-11-11",
    "owner": "",
    "relayed": false,
    "sources": [
     {
      "label": "Unable to hear other players' emotes",
      "url": "https://us.forums.blizzard.com/en/wow/t/unable-to-hear-other-players-emots-unless-targeting-them-or-in-a-group/2360107"
+    },
+    {
+     "label": "Forum: Sound emotes are not audible to other players",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2411748"
     }
    ],
    "status": "open",
@@ -1217,6 +1276,10 @@
     {
      "date": "2026-09-24",
      "note": "Logged from the working notes, revision 113."
+    },
+    {
+     "date": "2026-11-11",
+     "note": "Still reported after launch in several threads (\"Sound Emotes Are Not Audible to Other Players\")."
     }
    ]
   },
@@ -1378,13 +1441,13 @@
   },
   {
    "id": "fog-slider",
-   "ask": "A fog density slider, now more urgent: if the off switch is gone, players with eye strain have nothing. Split fog from lighting so one can go without the other.",
+   "ask": "A density slider remains the accessibility ask. Make it fair by putting visibility rules on the server: if aggro, nameplate and target range follow the fog for everyone, the slider changes comfort and not advantage. A Living Azeroth 15.5 and 15.12 has the full version.",
    "blizzard": "No response.",
    "category": "Fog and lighting",
    "community": "Three posters cite headaches, failing eyesight, and trouble with sun rays. The only control is /console volumeFog 0, which also removes most of the new lighting.",
    "firstSeen": "2026-09-14",
    "fit": "compatible",
-   "lastChecked": "2026-09-30",
+   "lastChecked": "2026-11-05",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -1407,6 +1470,18 @@
     {
      "label": "Can't turn off volumetric fog?",
      "url": "https://us.forums.blizzard.com/en/wow/t/cant-turn-off-volumetric-fog/2363444"
+    },
+    {
+     "label": "Forum: Please let us disable the fog",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2401654"
+    },
+    {
+     "label": "Forum: World of Fogcraft",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2364639"
+    },
+    {
+     "label": "Forum: Fog - I'm not enjoying the game",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2442148"
     }
    ],
    "status": "open",
@@ -1420,24 +1495,32 @@
     {
      "date": "2026-09-30",
      "note": "Higher stakes: \"Game settings causing eye strain\" (31 replies) collects headaches and migraines within 10 to 30 minutes, one citing cataracts, one refunding a pre-order. volumeFog 0 reduces but doesn't remove it; the partial workarounds are Compute Effects and Secondary Lighting off and Bloom down. A post-build report says fog can no longer be turned off at all. Two more threads: \"The fog effect is hurting my eyes\" and \"World of Fogcraft.\""
+    },
+    {
+     "date": "2026-11-05",
+     "note": "\"Please let us disable the fog\" (298 likes); the OP later reports per-zone fog settings and lower density. Replies split: \"make it even worse.\" Headache and eye-strain threads continue into December (Mulgore, the Hillsbrad yeti cave, Un'Goro in rain)."
     }
    ]
   },
   {
    "id": "footsteps-wood",
-   "ask": "Report it with the water splash as one likely fault: whatever identifies the surface under the character may be falling back to grass. That predicts what to check next: stone, snow, metal grates, mud.",
+   "ask": "Report surface audio as one system: footsteps by surface, rain by what it lands on, and a softer rain mix. A Living Azeroth 15.15 has the full version.",
    "blizzard": "No response.",
    "category": "World and audio",
    "community": "Running on wood plays the grass footstep. Confirmed in Booty Bay, on the Westfall to Duskwood bridge, and on the Stormwind and Menethil piers.",
    "firstSeen": "2026-09-24",
    "fit": "compatible",
-   "lastChecked": "2026-09-24",
+   "lastChecked": "2026-11-18",
    "owner": "",
    "relayed": true,
    "sources": [
     {
      "label": "Reddit (relayed)",
      "url": "https://reddit.com/r/classicwow/comments/1woux95/the_wrong_footstep_sound_plays_when_running_on/"
+    },
+    {
+     "label": "Forum: Suggestion: Improve rain sound effects",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2420773"
     }
    ],
    "status": "open",
@@ -1447,6 +1530,10 @@
     {
      "date": "2026-09-24",
      "note": "Logged from the working notes, revision 113."
+    },
+    {
+     "date": "2026-11-18",
+     "note": "Related audio threads after launch: the new rain's hiss is called harsh, with one player reporting ringing ears after an hour in the Wetlands; Galestriders use the horse gallop sound."
     }
    ]
   },
@@ -2340,25 +2427,42 @@
   },
   {
    "id": "night-city-lighting",
-   "ask": "Real light sources at city entrances, gates, and main streets, strong enough to reach the ground. Don't brighten night globally.",
+   "ask": "Real light sources at gates, inn doors, docks and main streets that reach the ground, lit at dusk, with torches on the gate guards. Don't brighten night globally. A Living Azeroth 15.10 has the full version.",
    "blizzard": "No response.",
    "category": "Fog and lighting",
    "community": "Thunder Bluff at night reads as flat silhouettes. Ironforge has lit windows that don't throw light. Stormwind Cathedral is blindingly overbright.",
    "firstSeen": "2026-09-21",
    "fit": "compatible",
-   "lastChecked": "2026-09-23",
+   "lastChecked": "2026-11-07",
    "owner": "",
    "relayed": true,
    "sources": [
     {
      "label": "Reddit (relayed)",
      "url": "https://reddit.com/r/classicwow/comments/1wnxjdm/world_too_boring_at_night_needs_more_torchlight/"
+    },
+    {
+     "label": "Forum: Too dark can't see",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2353263"
+    },
+    {
+     "label": "Forum: Inns need lamps",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2405403"
+    },
+    {
+     "label": "Forum: Day-night cycle lighting interaction",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2441194"
     }
    ],
    "status": "open",
    "title": "Cities too dark at night",
    "type": "Request",
-   "updates": []
+   "updates": [
+    {
+     "date": "2026-11-07",
+     "note": "Still raised after launch: \"Too dark can't see\" (375 likes, from the beta), \"Fog too dense / Inns need lamps!\", and a December thread noting gate guards stand in pitch dark with no light source."
+    }
+   ]
   },
   {
    "id": "no-arenas",
@@ -3715,25 +3819,42 @@
   },
   {
    "id": "skyboxes",
-   "ask": "Reasonable, but it's new art, not relighting. Bigger than it sounds.",
+   "ask": "Both moons with phases on their own cycles, stars, and cloud that moves and shades the ground. Still new art rather than relighting. A Living Azeroth 15.9 has the full version.",
    "blizzard": "No response. Stated scope: the art itself was left alone, only the light changed.",
    "category": "Fog and lighting",
    "community": "Everything below the horizon got a lighting pass and the sky didn't.",
    "firstSeen": "2026-09-20",
    "fit": "compatible",
-   "lastChecked": "2026-09-23",
+   "lastChecked": "2026-11-15",
    "owner": "",
    "relayed": true,
    "sources": [
     {
      "label": "Reddit (relayed)",
      "url": ""
+    },
+    {
+     "label": "Forum: Improved weather effects but what about the stars and clouds",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2386025"
+    },
+    {
+     "label": "Forum: Missing Moon",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2416564"
+    },
+    {
+     "label": "Forum: The Moon/night is extremely bright",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2401945"
     }
    ],
    "status": "open",
    "title": "Skyboxes not updated for new lighting",
    "type": "Request",
-   "updates": []
+   "updates": [
+    {
+     "date": "2026-11-15",
+     "note": "Sky threads after launch: clouds read as smudges beside the new weather, only one moon shows (the Blue Child is missing), and nights are called too bright and too dark in separate threads. Players ask for moon phases including a new moon."
+    }
+   ]
   },
   {
    "id": "sm-rogue-exploit",
@@ -4416,13 +4537,13 @@
   },
   {
    "id": "water-no-bobbing",
-   "ask": "Check rivers and open ocean, and how other players look from your screen.",
+   "ask": "Ask for the body to follow the surface: swimmers, moored boats, bobbers and flotsam riding the swell, and waves breaking toward the shore. A Living Azeroth 15.1 has the full version.",
    "blizzard": "No response.",
    "category": "World and audio",
    "community": "Water has visible wave motion now, but characters float at a fixed height through it.",
    "firstSeen": "2026-09-20",
    "fit": "compatible",
-   "lastChecked": "2026-09-24",
+   "lastChecked": "2026-11-09",
    "owner": "",
    "relayed": true,
    "sources": [
@@ -4433,6 +4554,18 @@
     {
      "label": "Blizzard: Beta development notes, Sept 24",
      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-september-24/2360696"
+    },
+    {
+     "label": "Forum: Waves in Ratchet headed out to sea",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2408165"
+    },
+    {
+     "label": "Forum: Sea waves feedback",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2415569"
+    },
+    {
+     "label": "Forum: The Ocean in the Barrens",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2416402"
     }
    ],
    "status": "open",
@@ -4442,6 +4575,10 @@
     {
      "date": "2026-09-24",
      "note": "Sept 24 build: a Mac water display issue was fixed. The missing wave reaction isn't mentioned."
+    },
+    {
+     "date": "2026-11-09",
+     "note": "Waves at Ratchet and Powderfuse Port run out to sea rather than onto the shore (two threads). A Barrens player notes the swell grows in high wind, so the wave height already varies."
     }
    ]
   },
@@ -4482,13 +4619,13 @@
   },
   {
    "id": "weather",
-   "ask": "Find which zones have it. The standing ask: weather should change what's available (fish, herbs, creatures), not what the player can do.",
-   "blizzard": "Live in some form by the Oct 1 build (rain visibility improved). Zones and effects still aren't listed.",
+   "ask": "Weather that crosses zone borders as a front and ends in order, roofs and tents that keep it out, and a storm's reduced sight applied to everyone inside it so an off switch gives nobody an edge. The availability rule still stands. A Living Azeroth 15.3 to 15.5 has the full version.",
+   "blizzard": "Live and expanded: heavy rain (Sept), lightning with new audio (Oct 15 build), snowstorms and sandstorms that cut visibility (Oct 20). Nothing on borders, transitions or shelter.",
    "category": "Fog and lighting",
    "community": "Requests for weather ambiance: lightning, dust devils. A second thread proposes heat stroke and frostbite.",
    "firstSeen": "2026-09-22",
    "fit": "compatible",
-   "lastChecked": "2026-10-15",
+   "lastChecked": "2026-11-29",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -4515,6 +4652,26 @@
     {
      "label": "Johnny Cash on X: storm weather",
      "url": "https://x.com/QuestTheLine/status/2111279474235023673"
+    },
+    {
+     "label": "Icy Veins: lightning, snow and weather effects added",
+     "url": "https://www.icy-veins.com/wow-forever/news/lightning-snow-and-weather-effects-added-to-wow-forever/"
+    },
+    {
+     "label": "Icy Veins: players can barely see through these snowstorms",
+     "url": "https://www.icy-veins.com/wow-forever/news/wow-forever-players-can-barely-see-through-these-snowstorms/"
+    },
+    {
+     "label": "Forum: Smooth weather transitions between zones",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2432977"
+    },
+    {
+     "label": "Forum: Weather occlusion",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2411278"
+    },
+    {
+     "label": "Forum: Horde zones get no weather",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2406867"
     }
    ],
    "status": "fixed",
@@ -4540,6 +4697,18 @@
     {
      "date": "2026-10-15",
      "note": "Johnny Cash: pre-storm weather and lightning strikes are now live."
+    },
+    {
+     "date": "2026-10-16",
+     "note": "Heavier lightning with new audio after the Oct 15 build; Matt Heyman: \"It didn't take long for you all to notice the lightning.\" Snowstorms found in the Alterac Mountains."
+    },
+    {
+     "date": "2026-10-20",
+     "note": "The Warcraft account shows Dun Morogh snowstorms and Tanaris sandstorms that cut visibility to a few yards."
+    },
+    {
+     "date": "2026-11-29",
+     "note": "Post-launch asks: weather stops dead at zone borders (\"Smooth Weather Transitions Between Zones\"), storms end with the light snapping back at once, rain falls inside buildings and tents, and a Tirisfal player saw no rain in fifteen hours. A second group asks for an off switch on accessibility grounds."
     }
    ]
   },
@@ -5486,6 +5655,11 @@
      "id": "rp-pvp-ruleset",
      "strength": "likely",
      "why": "He gave the RP-PvP reasoning on podcast 4."
+    },
+    {
+     "id": "day-night-cycle",
+     "strength": "direct",
+     "why": "He asked Oceanic players on podcast 6 whether they'd accept a sky that flips when grouping."
     }
    ],
    "name": "Josh Greenfield",
@@ -6219,11 +6393,16 @@
      "id": "power-creep",
      "strength": "possible",
      "why": "Her point that difficulty stays fixed while players outgear content is the other side of the question of whether gear has outrun the world."
+    },
+    {
+     "id": "day-night-cycle",
+     "strength": "direct",
+     "why": "She explained on podcast 6 why a regional clock breaks when regions group."
     }
    ],
    "name": "Ana Resendez",
    "notes": "Everything she has said on record is about encounter design, so the engineering title may be misattributed.",
-   "onRecord": "New raids and dungeons should feel grounded rather than complex. No scaling, no flex, and no auto-tuning: content comes in 10s and 20s, and difficulty stays fixed while players outgear it.",
+   "onRecord": "New raids and dungeons should feel grounded rather than complex. No scaling, no flex, and no auto-tuning: content comes in 10s and 20s, and difficulty stays fixed while players outgear it. Podcast 6 (Oct 29): Oceanic servers could run on Australian time, but grouping across regions would switch the sky from night to day \"within a couple seconds.\"",
    "order": 15,
    "role": "Lead Software Engineer (per But Why Tho)",
    "scope": "Classic team",
