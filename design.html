@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A Living Azeroth</title>
-<meta name="description" content="Design notes for WoW Classic+ world systems: 91 proposals across 15 sections, all 27 vanilla talent trees rebuilt, ten post-vanilla classes absorbed as talent trees, and the simulation that tuned them. A design proposal, not a prediction.">
+<meta name="description" content="Design notes for WoW Classic+ world systems: 92 proposals across 15 sections, all 27 vanilla talent trees rebuilt, ten post-vanilla classes absorbed as talent trees, and the simulation that tuned them. A design proposal, not a prediction.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="A Living Azeroth">
 <meta property="og:title" content="A Living Azeroth">
-<meta property="og:description" content="Systems design for a WoW Classic+ world that reads as inhabited rather than as a static diorama. 91 proposals, 15 sections, 64 talent trees, 45 cited sources.">
+<meta property="og:description" content="Systems design for a WoW Classic+ world that reads as inhabited rather than as a static diorama. 92 proposals, 15 sections, 64 talent trees, 45 cited sources.">
 <meta property="og:url" content="https://anprionsa.github.io/living-azeroth/design.html">
 <meta property="og:image" content="https://anprionsa.github.io/living-azeroth/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -16,7 +16,7 @@
 <meta property="og:image:alt" content="A Living Azeroth: design notes for WoW Classic+ world systems">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="A Living Azeroth">
-<meta name="twitter:description" content="Systems design for a WoW Classic+ world that reads as inhabited rather than as a static diorama. 91 proposals, 15 sections, 64 talent trees, 45 cited sources.">
+<meta name="twitter:description" content="Systems design for a WoW Classic+ world that reads as inhabited rather than as a static diorama. 92 proposals, 15 sections, 64 talent trees, 45 cited sources.">
 <meta name="twitter:image" content="https://anprionsa.github.io/living-azeroth/assets/og-card.png">
 <meta name="theme-color" content="#F0E6D2">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -117,7 +117,7 @@ main img{max-width:100%;height:auto}
 <h1 style="font-family:var(--font-display);font-weight:600;font-size:clamp(34px,7vw,64px);line-height:1.08;letter-spacing:-.015em;margin:14px 0 20px">A Living Azeroth</h1>
 <p style="font-size:clamp(18px,2.1vw,22px);line-height:1.5;margin:0 0 32px;color:var(--text-muted);text-wrap:pretty">Systems design for a world that reads as inhabited rather than as a static diorama with mobs standing in assigned boxes.</p>
 <div style="display:flex;flex-wrap:wrap;gap:40px;align-items:flex-end">
-<x-import component-from-global-scope="ALivingAzerothDesignSystem_623682.DataField" label="Proposals" value="91" hint-size="auto,44px"></x-import>
+<x-import component-from-global-scope="ALivingAzerothDesignSystem_623682.DataField" label="Proposals" value="92" hint-size="auto,44px"></x-import>
 <x-import component-from-global-scope="ALivingAzerothDesignSystem_623682.DataField" label="Sections" value="14" hint-size="auto,44px"></x-import>
 <x-import component-from-global-scope="ALivingAzerothDesignSystem_623682.DataField" label="Cited sources" value="45" hint-size="auto,44px"></x-import>
 <x-import component-from-global-scope="ALivingAzerothDesignSystem_623682.DataField" label="Version" value="1.4, December 2026" hint-size="auto,44px"></x-import>
@@ -440,6 +440,12 @@ main img{max-width:100%;height:auto}
 <p style="font-size:18px;line-height:1.62;margin:0 0 20px">The game already did this once, completely. Durotar has no forests, Orgrimmar is built from timber, the Warsong log Ashenvale, and the route is already drawn from the Lumber Camp through Mor'shan Base Camp and south. Warsong Gulch is a battleground fought over construction material. Vanilla built one complete material chain, made a battleground out of it, and then never applied the idea to a single other settlement.</p>
 <p style="font-size:18px;line-height:1.62;margin:0 0 20px">Sentinel Hill needs timber and Westfall has almost none. Putting a logging camp near the Duskwood bridge is correct; adding trees to the southern hills is a trap. Westfall's treelessness is the zone's entire character, and adding a local supply solves a problem the zone exists to have. The external camp makes the dependency visible and gives interdiction something concrete to cut. Timber crossing that bridge is also timber from a cursed forest, which is a better explanation of Sentinel Hill's character than any amount of art direction.</p>
 </div>
+<div style="margin-top:36px">
+<span style="font-family:var(--font-ui);font-size:12.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--text-faint)">Section 12.5</span>
+<h3 style="font-family:var(--font-display);font-size:26px;font-weight:600;line-height:1.16;margin:8px 0 12px;color:var(--text-heading)">Age drawn rather than scaled</h3>
+<p style="font-size:18px;line-height:1.62;margin:0 0 20px">In the Grizzled Den under Dun Morogh the young wendigos, the grown ones and Old Icebeard at the back of the cave are one model at three sizes. Seen together, the family reads as a single creature with a resize handle. Teldrassil's nightsabers and Durotar's mottled boars are built the same way, so the shortcut meets every new player within the first hour.</p>
+<p style="font-size:18px;line-height:1.62;margin:0 0 20px">Age shows in proportion before it shows in size. A cub runs to a large head, long legs and a soft coat, and an elder carries scars, a grey muzzle, a broken tusk and a heavier stance. These are silhouette changes, the kind that read across a zone, and they cost what the rest of this section costs: more distinct assets at the same budget, drawn in the original style and added one family at a time.</p>
+</div>
 <div style="margin-top:32px;--measure:100%;text-align:center">
 <x-import component-from-global-scope="ALivingAzerothDesignSystem_623682.Note" label="Where this breaks the tier system" accent="1" hint-size="100%,72px">By risk this is Tier 1. It is pure art, it ships whenever, it breaks nothing, and it can be patched in one settlement at a time. By cost it is closer to Tier 3, because it is a large number of art hours with no way to shortcut them. Any team reading Section 11 as a rough cost ordering would badly underestimate this section.</x-import>
 </div>
@@ -611,7 +617,7 @@ main img{max-width:100%;height:auto}
 </section>
 
 <section id="s-browser" data-spy="" style="padding:88px 0 0;scroll-margin-top:24px">
-<x-import component-from-global-scope="ALivingAzerothDesignSystem_623682.SectionHeading" number="View 4" title="All 91 proposals" level="{{ two }}" hint-size="100%,80px"></x-import>
+<x-import component-from-global-scope="ALivingAzerothDesignSystem_623682.SectionHeading" number="View 4" title="All 92 proposals" level="{{ two }}" hint-size="100%,80px"></x-import>
 <div style="font-size:18px;line-height:1.62;margin-top:16px">
 <p style="margin:0 0 20px">Filter on any axis. The filters combine, so the useful question is the one that crosses them: which Tier 3 work is additive, or which low-cost proposals still need a fresh realm.</p>
 </div>
@@ -1999,6 +2005,7 @@ const PROVENANCE = [
   ['Section 15 asks: water, weather, light and the hour', 'Adapted', 'Raised by Forever players on the official forums, September to December 2026, and run through the weather rule and constraint six before any was kept.'],
   ['A shared day shorter than twenty-four hours', 'Adapted', 'Players proposed cycles from twelve to twenty-three hours. The developers raised a regional clock on their podcast; this document rejects it on constraint six.'],
   ['Kalimdor running a few hours behind the Eastern Kingdoms', 'Adapted', 'A player thread proposed offsetting the continents. The geography supplies the reason.'],
+  ['Age variants drawn as distinct models', 'Derived here', 'Raised by the author in the Grizzled Den, where three ages of wendigo share one scaled model. The rule that age changes proportion before size follows from 12.1.'],
   ['A readout of hour, biome, season and weather', 'Adapted', 'A player thread asked, half in jest, for the game to name the biome and weather its new raid gear depends on. The conditions themselves are Blizzard’s.'],
   ['Storm sightlines as a world rule rather than a render setting', 'Derived here', 'Follows once the fog argument is read as two groups asking for incompatible settings on one shared screen.']
 ];
@@ -2799,7 +2806,7 @@ class Component extends DCLogic {
           { id: 's-deploy', number: 'V1', title: 'What ships where', group: 'Views' },
           { id: 's-layers', number: 'V2', title: 'The four layers', group: 'Views' },
           { id: 's-tree', number: 'V3', title: 'The interlock tree', group: 'Views' },
-          { id: 's-browser', number: 'V4', title: 'All 91 proposals', group: 'Views' },
+          { id: 's-browser', number: 'V4', title: 'All 92 proposals', group: 'Views' },
           { id: 's-zones', number: 'V5', title: 'Zone index', group: 'Views' },
           { id: 's-seasons', number: 'V6', title: 'Azeroth by season', group: 'Views' },
           { id: 't-0', number: '0', title: 'Five constraints', group: 'Behavior over numbers' },
@@ -2827,7 +2834,7 @@ class Component extends DCLogic {
       axes: [
         { label: 'Tier', values: '1 \u00b7 2 \u00b7 3', note: 'Architectural risk and reversibility. Tier owns colour, and nothing else on this page does.' },
         { label: 'Cost', values: 'low \u00b7 medium \u00b7 high', note: 'Art and engineering hours. Deliberately not the same as tier: 12.6 and 13.6 are where the two diverge sharply.' },
-        { label: 'Deployment', values: n(p => p.deployment === 'live') + ' live \u00b7 ' + n(p => p.deployment === 'ptr') + ' PTR \u00b7 ' + n(p => p.deployment === 'fresh') + ' fresh', note: 'Where it can ship on a running game. Twelve things could go into the next patch.' },
+        { label: 'Deployment', values: n(p => p.deployment === 'live') + ' live \u00b7 ' + n(p => p.deployment === 'ptr') + ' PTR \u00b7 ' + n(p => p.deployment === 'fresh') + ' fresh', note: 'Where it can ship on a running game. Thirteen things could go into the next patch.' },
         { label: 'Layer', values: '1 to 4', note: 'Dependency ordering. Each layer is what makes the next one legible.' },
         { label: 'Change', values: n(p => p.change === 'additive') + ' additive \u00b7 ' + n(p => p.change === 'revisionary') + ' revisionary', note: 'Whether it invalidates knowledge players already have. Expensive in trust rather than in engineering.' }
       ],
@@ -2867,7 +2874,7 @@ class Component extends DCLogic {
       ...this.v2Vals(),
       footerColumns: [
         { label: 'Document', items: [{ label: 'Version 1.4' }, { label: 'December 2026' }, { label: '15 sections, 4 appendices' }] },
-        { label: 'Dataset', items: [{ label: '91 proposals' }, { label: '45 cited sources' }, { label: 'Roughly 50 named zones' }] },
+        { label: 'Dataset', items: [{ label: '92 proposals' }, { label: '45 cited sources' }, { label: 'Roughly 50 named zones' }] },
         { label: 'Reference', items: [{ label: 'Wowpedia', href: 'https://wowpedia.fandom.com' }, { label: 'Wowhead Classic', href: 'https://www.wowhead.com/classic' }] }
       ]
     };

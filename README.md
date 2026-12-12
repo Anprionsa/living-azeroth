@@ -1,6 +1,6 @@
 # A Living Azeroth
 
-Systems design for a WoW Classic+ that reads as inhabited rather than as a static diorama. Four documents on one page: world systems across 91 proposals and 15 sections, all 27 vanilla talent trees rebuilt, ten post-vanilla classes absorbed as talent trees, and the simulation work that tuned them. The site is a single self-contained page; every talent, proposal, and tree renders from the data files it ships with.
+Systems design for a WoW Classic+ that reads as inhabited rather than as a static diorama. Four documents on one page: world systems across 92 proposals and 15 sections, all 27 vanilla talent trees rebuilt, ten post-vanilla classes absorbed as talent trees, and the simulation work that tuned them. The site is a single self-contained page; every talent, proposal, and tree renders from the data files it ships with.
 
 This is a design proposal, not a prediction. Blizzard has announced no product called Classic+, and nothing here assumes otherwise.
 

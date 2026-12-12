@@ -3,8 +3,8 @@
     "document": "A Living Azeroth",
     "version": "1.4",
     "generated": "2026-08-01",
-    "updated": "2026-12-11",
-    "count": 91,
+    "updated": "2026-12-12",
+    "count": 92,
     "axes": {
       "tier": "Architectural risk and reversibility. 1 = cosmetic or behavioral, patchable anytime. 2 = a contained system needing engineering. 3 = architectural, touches how the world stores state.",
       "cost": "Art and engineering hours. Deliberately separate from tier, because 12.6 and 13.6 are cases where the two diverge sharply.",
@@ -730,6 +730,16 @@
       "zones": ["Global"], "factions": [], "systems": ["Art direction"],
       "dependsOn": ["art-variety-stance"], "enables": [],
       "note": "Shared vocabulary, different sentences. The limit: vary what a building is made of, not what it obviously does."
+    },
+    {
+      "id": "age-variant-models",
+      "title": "Young and old drawn as different animals, not scaled copies",
+      "section": "12.5",
+      "tier": 1, "cost": "high", "deployment": "live", "layer": 1, "change": "additive",
+      "zones": ["Dun Morogh", "Teldrassil", "Durotar", "Westfall", "Loch Modan"],
+      "factions": [], "systems": ["Art direction", "Ecology"],
+      "dependsOn": ["art-variety-stance"], "enables": [],
+      "note": "The Grizzled Den holds young wendigos, grown ones and Old Icebeard at the back, and all three are one model at three sizes. The same shortcut runs through the starting zones, from Young Nightsaber to Elder Nightsaber and Young Mottled Boar to Elder Mottled Boar. Age changes proportion before it changes size: the young run to big heads, long legs and soft coats; the old carry scars, grey muzzles, broken tusks and a heavier stance. Drawn in the original style at the original budget, one family at a time, starting with the starter-zone families every player meets. Pairs with 4.1, where the elder leads and the young follow."
     },
     {
       "id": "inward-zone-additions",
