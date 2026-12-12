@@ -69,7 +69,7 @@
    "community": "Crashes above \"Good.\" Fatal error in VirtualShadowMap.cpp that takes the driver down until a hard reset. Deeprun Tram crashes traced to it.",
    "firstSeen": "2026-09-19",
    "fit": "bug",
-   "lastChecked": "2026-09-24",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -80,6 +80,10 @@
     {
      "label": "Blizzard: Beta development notes, Sept 24",
      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-september-24/2360696"
+    },
+    {
+     "label": "Forum: Please fix AMD GPUs and Secondary Lighting",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2408540"
     }
    ],
    "status": "open",
@@ -89,6 +93,10 @@
     {
      "date": "2026-09-24",
      "note": "Not in the Sept 24 build notes."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: still reported after launch (\"Please fix AMD GPUs and Secondary Lighting,\" Nov 9), and Deeprun Tram crashes continue (Nov 11). Not in the Nov 3 launch notes, the Nov 5 known issues list or hotfixes through Dec 11."
     }
    ]
   },
@@ -100,7 +108,7 @@
    "community": "Environments praised, including the new zones. Player models, armor, weapons, and creatures don't look like the same game. The toggle only covers player models. A Reddit post names the gap: Classic is pulp fantasy (noisy handmade detail, real metal, earthy palette with saturated accents), retail is whimsical high fantasy. Evidence cited: the new Cindercloth set, foam-looking new weapons, the new paladin mount, and the Skyborne's pastel design language.",
    "firstSeen": "2026-09-14",
    "fit": "compatible",
-   "lastChecked": "2026-10-16",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -147,6 +155,10 @@
     {
      "label": "Kaivax: datamined in the latest beta build",
      "url": "https://us.forums.blizzard.com/en/wow/t/2385060"
+    },
+    {
+     "label": "Forum: Expand HD models to creatures and world assets",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2390451"
     }
    ],
    "status": "acknowledged",
@@ -180,6 +192,10 @@
     {
      "date": "2026-10-16",
      "note": "Datamined art for a wolfpack mount, a seasonal pet, a tent toy and Blademaster and totem ensembles drew complaints that it didn't fit. Kaivax: \"these assets are not intended for this version of World of Warcraft.\" None appeared in the shop through Dec 10."
+    },
+    {
+     "date": "2026-10-23",
+     "note": "Missed earlier: \"It's Time to Expand HD Models to Creatures and World Assets\" (1,046 likes, Oct 23) asks for the opposite fix, HD creatures and world assets to match the HD characters. The source doc's art stance and A Living Azeroth 12.1 both point the other way."
     }
    ]
   },
@@ -466,7 +482,7 @@
    "community": "Priest Smite, shaman Lightning Bolt, and druid Wrath cast back to back play with the arms at the sides: the hands glow but the arms never raise. Players think it happens when a new cast starts before the previous animation finishes. One reply says it happened in 2004 too.",
    "firstSeen": "2026-09-24",
    "fit": "bug",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -502,6 +518,10 @@
     {
      "date": "2026-10-01",
      "note": "Reopened. The Oct 1 build notes add it as a new known issue: chained casts don't play the next spell's precast animation until the first finishes. Delayed audio on chain casts is open on the community tracker (#180)."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: no post-launch thread found, and the launch notes don't mention it. Status left as is until someone confirms it on the live client."
     }
    ]
   },
@@ -513,10 +533,15 @@
    "community": "\"Since when did open racism become acceptable in WoW?\" (770+ replies, 1,495 likes) and \"Chat cesspool\" ask for real enforcement in general and trade chat, alongside the name enforcement.",
    "firstSeen": "2026-10-09",
    "fit": "compatible",
-   "lastChecked": "2026-10-11",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
-   "sources": [],
+   "sources": [
+    {
+     "label": "Forum: Racist Guild Name",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2437144"
+    }
+   ],
    "status": "open",
    "title": "Racism and abuse in general and trade chat",
    "type": "Request",
@@ -528,6 +553,10 @@
     {
      "date": "2026-10-11",
      "note": "\"Racism on the WoW Forever Beta Needs to Be Taken Seriously\" (370 likes) describes harassment over non-English chat and names, and asks for enforcement. No reply."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: still live. \"Racist Guild Name\" (750 likes, Dec 3) says a guild name can't be reported directly, only its members. No blue reply."
     }
    ]
   },
@@ -630,7 +659,7 @@
    "community": "Players find rotations sparse, rogues and mages especially flat.",
    "firstSeen": "2026-10-01",
    "fit": "compatible",
-   "lastChecked": "2026-10-01",
+   "lastChecked": "2026-12-11",
    "owner": "Kris Zierhut",
    "relayed": false,
    "sources": [
@@ -646,6 +675,10 @@
     {
      "date": "2026-10-01",
      "note": "Logged from the working notes."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: no post-launch thread of any size."
     }
    ]
   },
@@ -657,19 +690,28 @@
    "community": "Cross-faction Pack Kodo called a retail smell. Counter: Horde have earned frostsabers since vanilla. The more durable worry is currencies (\"World of Currencycraft\").",
    "firstSeen": "2026-09-23",
    "fit": "compatible",
-   "lastChecked": "2026-09-23",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
     {
      "label": "Wowhead",
      "url": "https://www.wowhead.com/forever/news/kodo-mount-for-alliance-from-reputation-in-wow-forever-383049"
+    },
+    {
+     "label": "Forum: Anyone else spend hundreds on commerce authority?",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2444965"
     }
    ],
    "status": "open",
    "title": "Commerce Authority currency and the Alliance kodo",
    "type": "Design",
-   "updates": []
+   "updates": [
+    {
+     "date": "2026-12-11",
+     "note": "Checked: the Azeroth Commerce Authority is live and argued over on cost (\"Anyone else spend hundreds on commerce authority?\" Dec 9) and on its gear being bind-on-pickup. The kodo complaint hasn't resurfaced."
+    }
+   ]
   },
   {
    "id": "controller-gaps",
@@ -679,7 +721,7 @@
    "community": "Critters untargetable (blocks the Sickly Gazelle quest), choppy targeting, cross bars not editable, Edit Mode not saving, no remapping, no auto-attack indicator, no auto-facing, fishing bobbers out of reach, clunky trade and mail. Steam Controller didn't work.",
    "firstSeen": "2026-09-18",
    "fit": "compatible",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -694,6 +736,10 @@
     {
      "label": "Community bug tracker (forever-bugs)",
      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues"
+    },
+    {
+     "label": "Forum: Gamepad stick input hides the mouse cursor",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2403852"
     }
    ],
    "status": "open",
@@ -707,6 +753,10 @@
     {
      "date": "2026-10-09",
      "note": "13 of the community tracker's reports are gamepad UI. A forum report says the gamepad UI is broken on build 70291."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: 92 post-launch threads mention the controller or gamepad, led by the stick input hiding the cursor (Nov 6) and Action Cam not working with a gamepad (Nov 5). Gamepad fixes keep appearing in the hotfix list."
     }
    ]
   },
@@ -749,19 +799,32 @@
    "community": "Crafted blues are strong (a level 20 helm with 10 stamina, 8 agility). BoE side: BoP predetermines profession by armor type and makes recipes only temporarily valuable. BoP side: exclusive rewards are the only reason to craft while leveling. Middle: bind to account, or a Legacy perk.",
    "firstSeen": "2026-09-21",
    "fit": "compatible",
-   "lastChecked": "2026-09-23",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
     {
      "label": "Please make crafted gear BoE",
      "url": "https://us.forums.blizzard.com/en/wow/t/powerful-crafted-gear-is-great-please-make-it-boe-not-bop/2357004"
+    },
+    {
+     "label": "Blizzard: WoW Forever hotfixes (living thread)",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2403040"
+    },
+    {
+     "label": "Forum: Best idea ever: needing on BoE",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2440790"
     }
    ],
    "status": "open",
    "title": "Crafted blues: BoP or BoE",
    "type": "Design",
-   "updates": []
+   "updates": [
+    {
+     "date": "2026-12-11",
+     "note": "Checked: a Nov 10 hotfix note says some adjusted crafted items \"were all bind-on-pickup items that a player was intended to craft only once for themselves.\" The live argument has moved to need-rolling on BoE drops (\"Best idea ever: needing on BoE,\" 232 likes, Dec 6)."
+    }
+   ]
   },
   {
    "id": "dalaran-alliance-only",
@@ -1110,7 +1173,7 @@
    "community": "Duskwood is supposed to sit under a shroud and can now be seen from Elwynn.",
    "firstSeen": "2026-09-20",
    "fit": "compatible",
-   "lastChecked": "2026-09-23",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": true,
    "sources": [
@@ -1122,7 +1185,12 @@
    "status": "open",
    "title": "Duskwood visible from Elwynn",
    "type": "Design",
-   "updates": []
+   "updates": [
+    {
+     "date": "2026-12-11",
+     "note": "Checked: no post-launch thread found. Not in the Nov 3 launch notes, the Nov 5 known issues list or hotfixes through Dec 11."
+    }
+   ]
   },
   {
    "id": "dwarf-shaman-ghost-wolf",
@@ -1132,19 +1200,28 @@
    "community": "A dwarf shaman gets the orcish wolf spirit. Proposal: a spectral Alterac battle ram.",
    "firstSeen": "2026-09-21",
    "fit": "compatible",
-   "lastChecked": "2026-09-23",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": true,
    "sources": [
     {
      "label": "Reddit (relayed)",
      "url": "https://reddit.com/r/wowforever/comments/1wo24d0/dwarf_shaman_feels_off_and_i_know_why/"
+    },
+    {
+     "label": "Forum: Dwarf Shamen Ghost Wolf change to ram or boar",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2434595"
     }
    ],
    "status": "open",
    "title": "Dwarf shamans use an orcish Ghost Wolf",
    "type": "Request",
-   "updates": []
+   "updates": [
+    {
+     "date": "2026-12-11",
+     "note": "Checked: still asked after launch (\"Dwarf Shamen Ghost Wolf Change to Ram or Boar,\" Dec 1). No response."
+    }
+   ]
   },
   {
    "id": "economy-holds",
@@ -1291,7 +1368,7 @@
    "community": "EU players report the beta unplayable from network timeouts. Many routed through VPNs for four days.",
    "firstSeen": "2026-09-17",
    "fit": "bug",
-   "lastChecked": "2026-09-23",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -1307,6 +1384,10 @@
     {
      "date": "2026-09-21",
      "note": "EU routing change posted."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: no post-launch EU latency thread found on the US forums, and launch-night reports were of short queues and stable servers. Likely a beta-era problem; the EU forums weren't checked."
     }
    ]
   },
@@ -1318,7 +1399,7 @@
    "community": "Windfury, Hand of Justice, and Sword Specialization procs play a distinct extra swing in Classic. BlizzCon footage shows only the tornado effect, which is the retail presentation.",
    "firstSeen": "2026-09-21",
    "fit": "compatible",
-   "lastChecked": "2026-09-24",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": true,
    "sources": [
@@ -1346,6 +1427,10 @@
     {
      "date": "2026-09-24",
      "note": "A Blizzard survey (relayed) promises \"original character models and spell animations,\" which the Sept 17 Q&A's modern-skeleton answer doesn't match. That sharpens this report."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: no post-launch thread found. Not in the Nov 3 launch notes, the Nov 5 known issues list or hotfixes through Dec 11."
     }
    ]
   },
@@ -1355,7 +1440,7 @@
    "blizzard": "Kaivax (Nov 9): \"even the most extreme case in a region is currently at roughly a 55/45 split,\" and \"it will become increasingly difficult to create characters on the more populous faction.\" No transfers between rulesets (podcast 4). Greenfield (podcast 7, as reported): the team has \"tightened it up,\" and players still without a Horde character should \"start making other arrangements.\"",
    "category": "PvP and layering",
    "community": "Players on PvP rulesets can't create Horde characters in North America or Alliance on EU Roleplay-PvP, which splits friends who planned to play together (\"Horde faction lock preventing friends from playing together\"). On the EU forums: \"So sad to feel forced to play Alliance.\"",
-   "firstSeen": "2026-11-09",
+   "firstSeen": "2026-10-27",
    "fit": "reversal",
    "lastChecked": "2026-11-12",
    "owner": "",
@@ -1400,7 +1485,7 @@
    "community": "Durotar, Westfall, Mulgore, Elwynn reported over-fogged or grey. Dun Morogh and Duskwood praised. Separate critique of color grading (Elwynn amber, Darkshore pink, Mulgore orange).",
    "firstSeen": "2026-09-14",
    "fit": "compatible",
-   "lastChecked": "2026-10-15",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -1436,6 +1521,10 @@
     {
      "date": "2026-10-15",
      "note": "Oct 15 build: extra-bright fog at low shadow settings fixed, which may explain part of the change."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: post-launch fog threads are logged under the fog slider issue, which now carries players' reports of per-zone fog settings and lower density."
     }
    ]
   },
@@ -1580,10 +1669,15 @@
    "community": "The new friend system works like Battle.net friends, so adding someone you met on an alt lets them see when you're online on your main. That makes casual friending costlier, in a realmless game where people you meet already vanish when you zone.",
    "firstSeen": "2026-10-09",
    "fit": "compatible",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
-   "sources": [],
+   "sources": [
+    {
+     "label": "Forum: Real ID privacy issues",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2402481"
+    }
+   ],
    "status": "open",
    "title": "Friending on an alt reveals your main",
    "type": "Design",
@@ -1591,6 +1685,10 @@
     {
      "date": "2026-10-09",
      "note": "Logged from the working notes."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: still raised after launch (\"Real ID privacy issues / lack of streamer mode,\" Nov 5; \"Friends and BattleTag Friends,\" Dec 8). No response."
     }
    ]
   },
@@ -1720,7 +1818,7 @@
    "community": "A request to remove ammo or give it its own slot on fairness grounds.",
    "firstSeen": "2026-09-23",
    "fit": "compatible",
-   "lastChecked": "2026-10-14",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -1731,6 +1829,10 @@
     {
      "label": "PC Gamer: gear will stay relevant (Hazzikostas, Stone, Zierhut, Jones)",
      "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-devs-say-gear-upgrades-will-stay-relevant-for-a-long-long-time-its-very-much-our-intention-to-try-wherever-we-can-to-not-invalidate-old-content/"
+    },
+    {
+     "label": "Forum: Hunter Ammo",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2447561"
     }
    ],
    "status": "open",
@@ -1744,6 +1846,10 @@
     {
      "date": "2026-10-14",
      "note": "Hunters ask for the new reagent bag slot to hold quivers, since warlocks can put soul bags there. Zierhut (PC Gamer, Oct 15) on bag space: \"We're already thinking about that.\""
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: back in focus after launch over cost: \"Hunter Ammo\" (102 likes) and \"Best ammo is 3s per attack\" (36), both Dec 11. Reagent bags now have their own slot, but quivers don't go in it."
     }
    ]
   },
@@ -1915,7 +2021,7 @@
    "community": "Crossing a zone border forces a layer swap and exits PvP combat. The layer-now prompt can be accepted mid-fight. World PvP is concentrating on borders (Stonetalon/Barrens, Ashenvale edges, northern Duskwood).",
    "firstSeen": "2026-09-21",
    "fit": "compatible",
-   "lastChecked": "2026-10-13",
+   "lastChecked": "2026-12-11",
    "owner": "Tim Jones",
    "relayed": true,
    "sources": [
@@ -1926,6 +2032,10 @@
     {
      "label": "WoW Forever Podcast, episode 1",
      "url": "https://youtu.be/m49-jvGPCkA"
+    },
+    {
+     "label": "Forum: Layer swap addon removal",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2436387"
     }
    ],
    "status": "acknowledged",
@@ -1939,6 +2049,10 @@
     {
      "date": "2026-10-13",
      "note": "A Horde player crossing into Thousand Needles appeared next to 40 Alliance who weren't visible a moment before. A reply says reporting a player moves you off their layer, which would make it a way to dodge PvP (unverified)."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: the live complaint is an addon that swaps layers on demand (\"Layer Swap Addon removal must come sooner rather than later,\" 69 likes, Dec 2; \"Is layer swap legal?\" 57). The OP says a fix was promised; no blue post found."
     }
    ]
   },
@@ -1950,7 +2064,7 @@
    "community": "Most Legacy perks are quality of life, but three are not: Talented unlocks talent points up to 5 levels early, Thrill of Adventure restores health and mana after every non-trivial kill, and High Alert raises stealth detection outside battlegrounds. For Great Honor raises honor gains. A fifth of all points come from PvP, and one character can earn 12 of its 29 there.",
    "firstSeen": "2026-09-23",
    "fit": "compatible",
-   "lastChecked": "2026-10-13",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -1973,6 +2087,10 @@
     {
      "label": "Blizzard: Beta development notes, Oct 15 build",
      "url": "https://us.forums.blizzard.com/en/wow/t/2360696"
+    },
+    {
+     "label": "Forum: Lvl 60 can't respec Legacy if Talented is taken",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2423766"
     }
    ],
    "status": "open",
@@ -1994,6 +2112,10 @@
     {
      "date": "2026-10-13",
      "note": "A loop let players reach 300 in professions at level 30: Dedicated Study's cooldown reset on a legacy respec (#342). Fixed in the Oct 15 build. The Oct 15 notes also stopped Bartering from discounting training and repairs."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: after launch the Talented perk mostly shows up as a bug, blocking Legacy respecs at 60 (several bug reports, Nov 20 to 29)."
     }
    ]
   },
@@ -2120,7 +2242,7 @@
    "community": "Extreme stuttering, and clients stuck at 100% on load.",
    "firstSeen": "2026-09-21",
    "fit": "bug",
-   "lastChecked": "2026-09-24",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -2136,6 +2258,10 @@
     {
      "date": "2026-09-24",
      "note": "Not in the Sept 24 build notes."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: no post-launch thread found. Not in the Nov 3 launch notes, the Nov 5 known issues list or hotfixes through Dec 11."
     }
    ]
   },
@@ -2147,7 +2273,7 @@
    "community": "A 5090 with 9950X3D at 25-30 fps. 40-50 fps on both low and ultra. A possible memory leak (140 to 35-40 fps over an hour). FPS thread past 19,000 views.",
    "firstSeen": "2026-09-17",
    "fit": "bug",
-   "lastChecked": "2026-10-15",
+   "lastChecked": "2026-12-11",
    "owner": "Josh Greenfield",
    "relayed": false,
    "sources": [
@@ -2179,6 +2305,10 @@
     {
      "date": "2026-10-15",
      "note": "The Oct 15 build added a separate frame cap: a false \"thermal\" state caps the client at 60 FPS. Tracked as its own issue."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: post-launch frame rate reports are mostly the 60 FPS thermal cap, tracked separately."
     }
    ]
   },
@@ -2291,7 +2421,7 @@
    "community": "Two opposite reports. Forums: mobs attacking bystanders, packs turning on people when a trained mob leashes, neutral kodos joining unrelated fights. Reddit: skull-level aggro radius far too small, a level 8 walked through Silithus and pulled nothing.",
    "firstSeen": "2026-09-21",
    "fit": "compatible",
-   "lastChecked": "2026-10-15",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -2322,6 +2452,10 @@
     {
      "label": "Blizzard: Beta development notes, Oct 15 build",
      "url": "https://us.forums.blizzard.com/en/wow/t/2360696"
+    },
+    {
+     "label": "Forum: Is the new social aggro behavior intended?",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2444083"
     }
    ],
    "status": "open",
@@ -2339,6 +2473,10 @@
     {
      "date": "2026-10-15",
      "note": "Oct 15 build: creatures regenerate health out of combat again."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: hotfixes fixed specific leash and aggro bugs (Nov 9, 13 and 25, Dec 1). A December thread asks whether mobs now pull bystanders on purpose (\"Is the new 'social aggro' behavior of mobs an intended change?\" Dec 9). No reply."
     }
    ]
   },
@@ -2350,13 +2488,17 @@
    "community": "A Horde druid parked on the Alliance flight master, then three Horde in the Fang set ambushing the bridge to the flight point. Something flags Alliance players in Moonglade, which the poster doesn't remember from vanilla. Suggested fix: reputation loss for PvP in Nighthaven.",
    "firstSeen": "2026-09-24",
    "fit": "compatible",
-   "lastChecked": "2026-09-24",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
     {
      "label": "Moonglade Nighthaven is supposed to be Geneva",
      "url": "https://us.forums.blizzard.com/en/wow/t/moonglade-nighthaven-is-supposed-to-be-geneva-not-a-gank-spot/2359862"
+    },
+    {
+     "label": "Forum: There are no guards in Moonglade",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2426995"
     }
    ],
    "status": "open",
@@ -2366,6 +2508,10 @@
     {
      "date": "2026-09-24",
      "note": "Logged from the working notes, revision 113."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: post-launch threads ask for guards in Moonglade (Nov 23, Dec 4). No response."
     }
    ]
   },
@@ -2377,14 +2523,19 @@
    "community": "A second login on a multi-license account disconnects the first player.",
    "firstSeen": "2026-09-17",
    "fit": "bug",
-   "lastChecked": "2026-09-23",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [],
    "status": "open",
    "title": "No account selector for multiple licenses",
    "type": "Bug",
-   "updates": []
+   "updates": [
+    {
+     "date": "2026-12-11",
+     "note": "Checked: no post-launch thread found. Not in the Nov 3 launch notes, the Nov 5 known issues list or hotfixes through Dec 11."
+    }
+   ]
   },
   {
    "id": "name-bans",
@@ -2547,7 +2698,7 @@
    "community": "Players pairing names to spell out hateful messages.",
    "firstSeen": "2026-09-21",
    "fit": "bug",
-   "lastChecked": "2026-09-30",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -2567,6 +2718,10 @@
     {
      "date": "2026-09-30",
      "note": "Sept 24 to 27: forced renames and beta access removals, 0.18% of names per Tom Ellis, with an automated naming filter coming online. The backlash is its own entry."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: no post-launch thread on offensive character names found; the live complaint is guild names, logged under chat moderation."
     }
    ]
   },
@@ -2755,7 +2910,7 @@
    "community": "Mining no longer needing multiple taps. Find Minerals and Find Herbs both active. More professions through the Legacy tree.",
    "firstSeen": "2026-09-19",
    "fit": "compatible",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -2766,6 +2921,10 @@
     {
      "label": "Wowhead: profession gear bonuses",
      "url": "https://www.wowhead.com/forever/news/professions-get-fun-thematic-gear-bonuses-in-wow-forever-383236"
+    },
+    {
+     "label": "Forum: Tracking mines and herbs",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2418216"
     }
    ],
    "status": "open",
@@ -2775,6 +2934,10 @@
     {
      "date": "2026-10-09",
      "note": "Profession gear with side perks: a thrown weapon that doubles as a blacksmith hammer, and Deadmines drops that speed up crafting. Wowhead calls it the horizontal progression Blizzard promised."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: Find Herbs and Find Minerals still can't run together, per post-launch threads (\"Tracking mines and herbs,\" Nov 16). Reagent bags got their own slot at launch."
     }
    ]
   },
@@ -2885,11 +3048,7 @@
    "relayed": false,
    "sources": [
     {
-     "label": "Blizzard: Beta development notes, Oct 15 build",
-     "url": "https://us.forums.blizzard.com/en/wow/t/2360696"
-    },
-    {
-     "label": "Blizzard: Beta development notes, final racial pass (Oct 26 to 27)",
+     "label": "Blizzard: Beta development notes (Oct 15 build; final racial pass Oct 26 to 27)",
      "url": "https://us.forums.blizzard.com/en/wow/t/2360696"
     },
     {
@@ -3011,7 +3170,8 @@
      "url": "https://www.wowhead.com/forever/news/josh-aggrend-greenfield-responds-to-wow-forevers-raid-difficulty-384181"
     },
     {
-     "label": "Kaivax: WoW Forever raid adjustments, Dec 10 (forum post; link not found)"
+     "label": "Kaivax: WoW Forever raid adjustments, Dec 10",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2446356"
     },
     {
      "label": "World-first raid tracker (third-party)",
@@ -3229,7 +3389,7 @@
    "community": "Dual wield arrives at level 10 with no +hit gear available. One longtime rogue reported missing most swings and doing more damage with a single dagger. Replies split between spamming Sinister Strike for the energy refund and saying rogue feels better than ever once hits land.",
    "firstSeen": "2026-09-23",
    "fit": "compatible",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -3289,6 +3449,10 @@
     {
      "date": "2026-10-09",
      "note": "Poison scaling ruled on the tracker: Deadly at 0.45% of attack power and Instant at 0.5%, down from 1% because poisons, stones and Windfury Totem now stack (#100). \"Rogue issues from a 21 year rogue only player\" (375 replies) is still active."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: occasional post-launch reports of rogues missing low-level mobs, no larger thread. No response."
     }
    ]
   },
@@ -3357,9 +3521,9 @@
    "blizzard": "Skeleton: kept on purpose (Sept 17 Q&A). No response on the eye color selector. Character creation portraits got SD versions (Oct 2 to 8), and Greenfield said dwarf armor attachment is being looked at for launch.",
    "category": "Art and models",
    "community": "Classic races run on the retail skeleton shared with WoD models. SD models lack the eye color selector. SD Forsaken faces look like low-res textures on HD models. HD human males look worst (TAGN).",
-   "firstSeen": "2026-09-18",
+   "firstSeen": "2026-09-17",
    "fit": "compatible",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -3378,6 +3542,10 @@
     {
      "label": "Wowhead: SD and HD character creation portraits",
      "url": "https://www.wowhead.com/forever/news/wow-forever-character-creation-portraits-now-have-sd-and-hd-versions-383248"
+    },
+    {
+     "label": "Forum: SD model shoulders, capes and helms",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2405399"
     }
    ],
    "status": "open",
@@ -3391,6 +3559,10 @@
     {
      "date": "2026-10-09",
      "note": "Character creation portraits now have SD versions with the SD toggle on. Greenfield said dwarf armor attachment problems are being looked at for launch."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: SD helms, shoulders and capes are reported broken after launch (Nov 7, Dec 2), and a December thread asks how many players use SD at all (53 likes)."
     }
    ]
   },
@@ -3402,7 +3574,7 @@
    "community": "On one 5090, lighting and fog only appeared with Shadow Quality on Low or Fair. RX 9070 users see haze with none of the lighting. Some grey-haze complaints are the lighting failing, not fog working.",
    "firstSeen": "2026-09-19",
    "fit": "bug",
-   "lastChecked": "2026-09-30",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -3430,6 +3602,10 @@
     {
      "date": "2026-09-30",
      "note": "Correction: the fix is unconfirmed. After the Sept 24 build a forum thread reports fog can no longer be turned off, so the removed setting may have been the off switch itself rather than the shadow interaction. One report."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: one post-launch report (\"Felwood lighting is extremely bugged,\" Nov 25). Not in the Nov 3 launch notes, the Nov 5 known issues list or hotfixes through Dec 11."
     }
    ]
   },
@@ -3441,7 +3617,7 @@
    "community": "Barber-shop form variants show to everyone. For Night Elf and Tauren bears only the base variant is SD; variants 1-5 are HD. All four Skyborne bears are HD.",
    "firstSeen": "2026-09-22",
    "fit": "compatible",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-12-11",
    "owner": "Josh Greenfield",
    "relayed": true,
    "sources": [
@@ -3464,6 +3640,10 @@
     {
      "label": "Blizzard: Beta development notes, Oct 8 build",
      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-8/2360696/5"
+    },
+    {
+     "label": "Forum: HD druid forms visible on SD settings",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2403327"
     }
    ],
    "status": "change-coming",
@@ -3485,6 +3665,10 @@
     {
      "date": "2026-10-08",
      "note": "Oct 8 build: the revised bear and travel form textures shipped; cat form follows. The same build limited transformation effects that would hide a druid's form, because \"The Druid's form is a critical piece of information in combat.\""
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: still reported after launch (\"HD druid forms visible on SD settings,\" Nov 6). The committed fix is early 2027."
     }
    ]
   },
@@ -3622,7 +3806,7 @@
    "community": "Broken quest \"Among the Faithful.\" Crash from Skyborne Druid Teleport: Moonglade. Bugged female bow animation. Wrath cast with arms at their sides.",
    "firstSeen": "2026-09-17",
    "fit": "bug",
-   "lastChecked": "2026-09-24",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -3633,6 +3817,10 @@
     {
      "label": "Blizzard: Beta development notes, Sept 24",
      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-september-24/2360696"
+    },
+    {
+     "label": "Forum: Skyborne female bow idle animation is bugged",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2422994"
     }
    ],
    "status": "open",
@@ -3646,6 +3834,10 @@
     {
      "date": "2026-09-24",
      "note": "Sept 24 build: the arms-at-sides cast is fixed as part of the precast animation fix. The quest, teleport crash, and bow animation aren't mentioned."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: the bow idle animation is still reported (Nov 20), and new Skyborne quest bugs have appeared (\"Skyborne Call to Fire quest missing,\" Nov 10)."
     }
    ]
   },
@@ -3657,13 +3849,17 @@
    "community": "All Skyborne currently know Darnassian, so High Order (Alliance) and Windshaper (Horde) players can talk to each other.",
    "firstSeen": "2026-09-28",
    "fit": "compatible",
-   "lastChecked": "2026-09-30",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
     {
      "label": "Wowhead: elves speak cross-faction",
      "url": "https://www.wowhead.com/forever/news/elves-can-speak-cross-faction-in-wow-forever-383133"
+    },
+    {
+     "label": "Forum: A horde sky elf talked to me in darnassian",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2410850"
     }
    ],
    "status": "open",
@@ -3673,6 +3869,10 @@
     {
      "date": "2026-09-28",
      "note": "Logged from the working notes."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: still live after launch (\"A horde sky elf talked to me in darnassian,\" Nov 11). No response on whether it's intended."
     }
    ]
   },
@@ -3770,7 +3970,7 @@
    "community": "The HD toggle doesn't work on Skyborne. Called a broken promise that needs fixing by launch. One guess: the SD models aren't finished.",
    "firstSeen": "2026-09-17",
    "fit": "compatible",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-12-11",
    "owner": "Josh Greenfield",
    "relayed": false,
    "sources": [
@@ -3814,6 +4014,10 @@
     {
      "date": "2026-10-07",
      "note": "Blizzard, \"The Future of Skyborne Visual Updates\": \"we have heard feedback that the HD Skyborne can be jarring by contrast when placed in the same world as the SD models and world, and we agree.\" SD Skyborne player models are in development for early 2027, in what Greenfield called the \"first kind of major update.\" Clay Stone told 4Gamers the SD model comes after launch and credited player feedback. The post drew 1,787 likes, more than any other Forever thread that week."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: no change before the committed early 2027 update."
     }
    ]
   },
@@ -3864,7 +4068,7 @@
    "community": "The level 30 rogue quest's disguise makes Scarlet Monastery mobs friendly, so rogues farm chests freely, and banking the disguise before turn-in keeps it (60 likes). A guide is already on YouTube.",
    "firstSeen": "2026-10-06",
    "fit": "bug",
-   "lastChecked": "2026-10-14",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -3888,6 +4092,10 @@
     {
      "date": "2026-10-14",
      "note": "Now filed on the community tracker (#343)."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: no post-launch thread found and no hotfix mentions it."
     }
    ]
   },
@@ -4044,7 +4252,7 @@
    "community": "Forums: forced placement, no reason to travel to a capital. Reddit: the NPCs read as bolted on. Most cross-channel objection of the beta. A middle proposal: keep original locations and add a starter quest that sends you to one.",
    "firstSeen": "2026-09-19",
    "fit": "compatible",
-   "lastChecked": "2026-09-23",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -4060,7 +4268,12 @@
    "status": "open",
    "title": "Gathering trainers in every starting sub-zone",
    "type": "Design",
-   "updates": []
+   "updates": [
+    {
+     "date": "2026-12-11",
+     "note": "Checked: no post-launch thread found. The trainers shipped where the beta had them."
+    }
+   ]
   },
   {
    "id": "thorns-scaling",
@@ -4160,7 +4373,7 @@
    "community": "After the Oct 8 build, players who zone into the Deeprun Tram or disconnect on a flight path get an endless loading screen, then \"a character with this name already exists,\" and the character shows no location. Over 20 threads in a day. Some got back in after about an hour.",
    "firstSeen": "2026-10-08",
    "fit": "bug",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -4175,6 +4388,10 @@
     {
      "label": "Kaivax: Brief beta realm maintenance, Oct 6",
      "url": "https://us.forums.blizzard.com/en/wow/t/2374348"
+    },
+    {
+     "label": "Forum: Entering Deeprun Tram crashes game",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2410468"
     }
    ],
    "status": "open",
@@ -4184,6 +4401,10 @@
     {
      "date": "2026-10-08",
      "note": "Logged from the working notes."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: the lockout hasn't been reported since launch, but entering the Deeprun Tram still crashes some clients (Nov 11), which may be the AMD lighting crash."
     }
    ]
   },
@@ -4195,7 +4416,7 @@
    "community": "Complaints about mandatory surnames and immersion-breaking combinations.",
    "firstSeen": "2026-09-17",
    "fit": "reversal",
-   "lastChecked": "2026-10-27",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -4235,6 +4456,10 @@
     {
      "date": "2026-10-27",
      "note": "Name reservation opened with login queues and two name bugs Blizzard confirmed (secondhand)."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: post-launch threads are name-change requests, not objections to the system."
     }
    ]
   },
@@ -4246,7 +4471,7 @@
    "community": "UI and addon settings reset on client restart. Edit Mode not saving on controller.",
    "firstSeen": "2026-09-21",
    "fit": "bug",
-   "lastChecked": "2026-09-24",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -4257,6 +4482,14 @@
     {
      "label": "Blizzard: Beta development notes, Sept 24",
      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-september-24/2360696"
+    },
+    {
+     "label": "Forum: Action bars resetting to blank after clean logout",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2409376"
+    },
+    {
+     "label": "Blizzard: WoW Forever hotfixes (living thread)",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2403040"
     }
    ],
    "status": "open",
@@ -4266,6 +4499,10 @@
     {
      "date": "2026-09-24",
      "note": "Sept 24 build: Edit Mode layouts now apply with the gamepad UI. General settings wiping on restart isn't mentioned."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: a Nov 13 hotfix fixed action bars resetting for players with Secondary Talents, but keybinds and options are still reported resetting (Nov 5 to 12)."
     }
    ]
   },
@@ -4277,7 +4514,7 @@
    "community": "A Light-wielding paladin feeding on corpses clashes with the most righteous class fantasy, and undead paladins are new to a Classic ruleset. The ask is a paladin version of the racial.",
    "firstSeen": "2026-09-28",
    "fit": "compatible",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -4305,6 +4542,10 @@
     {
      "date": "2026-10-08",
      "note": "Podcast 3: racials are next. Orc and Troll actives are \"perhaps a little too strong,\" and the team is weighing whether to keep weapon skill racials or replace them, with changes expected in the next build. That's the window for a paladin version of Cannibalize."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: no post-launch thread on the paladin fit; the live thread asks for Cannibalize to be stronger (\"Buff cannibalize,\" 45 likes, Dec 7)."
     }
    ]
   },
@@ -4314,7 +4555,7 @@
    "blizzard": "No word on the Oct 15 drop. Pet crit (Oct 13): pets have a baseline crit and take only the master's crit stat; scaling stays off until the baseline is removed (#331). Dec 8: hunter and warlock pet base health and health scaling +25%, auto attack -20%, called a bug fix; Health Funnel +25%.",
    "category": "Classes",
    "community": "After the Oct 15 build, warlocks measured about 1,000 less health on a Voidwalker, with nothing in the notes (316 likes). Separately, pet melee crit sat far below its tooltip: about 0.7% against 4.58% (#331).",
-   "firstSeen": "2026-10-15",
+   "firstSeen": "2026-10-13",
    "fit": "bug",
    "lastChecked": "2026-12-08",
    "owner": "",
@@ -4359,10 +4600,15 @@
    "community": "\"Warrior need be able to charge in combat for pvp\" (200 replies). Ranged classes now have more ways to keep warriors out of melee, so with rage fixed the warrior complaint moved to reaching targets.",
    "firstSeen": "2026-10-09",
    "fit": "compatible",
-   "lastChecked": "2026-10-09",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
-   "sources": [],
+   "sources": [
+    {
+     "label": "Forum: Warrior mobility rework, Charge and Intercept",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2445578"
+    }
+   ],
    "status": "open",
    "title": "Warriors can't Charge in combat for PvP",
    "type": "Request",
@@ -4370,6 +4616,10 @@
     {
      "date": "2026-10-09",
      "note": "Logged from the working notes."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Checked: still asked after launch, now as player-written mobility reworks (Dec 1, Dec 10). No response."
     }
    ]
   },
@@ -7176,5 +7426,5 @@
    "why": "No server or PvP engineer is named, and there was no blue reply."
   }
  ],
- "exported": "2026-12-10"
+ "exported": "2026-12-11"
 }

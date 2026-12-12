@@ -803,7 +803,7 @@
       "factions": [],
       "systems": ["Ecology", "Seasons"],
       "dependsOn": ["storm-fronts"], "enables": ["fog-as-weather"],
-      "note": "Snowstorms and sandstorms now cut sight to yards, and the threads split between asking for an off switch and asking for worse. Make the storm's reach a world rule: aggro radius, nameplate range and targeting range shorten for everyone inside it. A party can then slip past a camp in a blizzard, nobody gains by turning the effect off, and particle density can become a personal accessibility setting."
+      "note": "Snowstorms and sandstorms now cut sight to yards, and the threads split between asking for an off switch and asking for worse. Make the storm's reach a world rule: aggro radius, nameplate range and targeting range shorten for everyone inside it. A party can then slip past a camp in a blizzard, and nobody gains by turning the effect off. That frees particle density to become a personal accessibility setting."
     },
     {
       "id": "weather-tells",
@@ -825,7 +825,7 @@
       "factions": [],
       "systems": ["Seasons"],
       "dependsOn": [], "enables": ["continental-offset", "fog-as-weather"],
-      "note": "The real-time clock shows each player the same hour of Azeroth every session and leaves Oceanic players in permanent night. A shared day of about twenty hours drifts across the week, so every schedule meets dawn, noon and dark. A clock per region was considered and rejected, since a group across regions would flip the sky in seconds and the hour would belong to the player instead of the world. Moonbrook's ghouls and Pyrewood's dusk already key off the hour."
+      "note": "The real-time clock shows each player the same hour of Azeroth every session and leaves Oceanic players in permanent night. A shared day of about twenty hours drifts across the week, so every schedule meets both daylight and dark. A clock per region was considered and rejected, since a group across regions would flip the sky in seconds and the hour would belong to the player instead of the world. Moonbrook's ghouls and Pyrewood's dusk already key off the hour."
     },
     {
       "id": "continental-offset",
@@ -869,7 +869,7 @@
       "factions": [],
       "systems": ["Ecology"],
       "dependsOn": ["pack-behavior"], "enables": [],
-      "note": "The Night Watchman's Torch was the item launch loved most, and a fix that stopped it working mounted drew a 368-like thread before Blizzard reverted it as an unintended side effect. Keep it carried and keep it costly: whatever the off hand would hold stays sheathed while it burns, it shows from far off on a PvP ruleset, and wolves and spiders keep to the edge of its light."
+      "note": "The Night Watchman's Torch was the item launch loved most, and a fix that stopped it working mounted drew a 368-like thread before Blizzard reverted it as an unintended side effect. Keep it carried and keep it costly. Whatever the off hand would hold stays sheathed while it burns, and the flame shows from far off on a PvP ruleset. Wolves and spiders keep to the edge of its light."
     },
     {
       "id": "fog-as-weather",
@@ -913,7 +913,7 @@
       "factions": [],
       "systems": ["Ambient life"],
       "dependsOn": [], "enables": [],
-      "note": "Footsteps on Booty Bay's boards play the grass sound, other players' emotes go unheard unless targeted, and some players report the new rain's hiss leaving their ears ringing after an hour in the Wetlands. Footsteps by surface, rain by what it lands on, emotes audible at speaking range and a softer rain mix. Nothing here touches a system, and all of it tells a player where they stand with their eyes closed."
+      "note": "Footsteps on Booty Bay's boards play the grass sound, other players' emotes go unheard unless targeted, and some players report the new rain's hiss leaving their ears ringing after an hour in the Wetlands. Footsteps should follow the surface, rain should sound like what it lands on, emotes should carry at speaking range, and the rain mix should soften. None of it touches a system, and it tells a player where they stand with their eyes closed."
     },
     {
       "id": "foliage-wind",
