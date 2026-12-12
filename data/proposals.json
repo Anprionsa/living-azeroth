@@ -1,10 +1,10 @@
 {
   "meta": {
     "document": "A Living Azeroth",
-    "version": "1.3",
+    "version": "1.4",
     "generated": "2026-08-01",
-    "updated": "2026-12-10",
-    "count": 90,
+    "updated": "2026-12-11",
+    "count": 91,
     "axes": {
       "tier": "Architectural risk and reversibility. 1 = cosmetic or behavioral, patchable anytime. 2 = a contained system needing engineering. 3 = architectural, touches how the world stores state.",
       "cost": "Art and engineering hours. Deliberately separate from tier, because 12.6 and 13.6 are cases where the two diverge sharply.",
@@ -825,7 +825,7 @@
       "factions": [],
       "systems": ["Seasons"],
       "dependsOn": [], "enables": ["continental-offset", "fog-as-weather"],
-      "note": "The real-time clock shows each player the same hour of Azeroth every session and leaves Oceanic players in permanent night. A shared day of about twenty hours drifts across the week, so every schedule meets both daylight and dark. A clock per region was considered and rejected, since a group across regions would flip the sky in seconds and the hour would belong to the player instead of the world. Moonbrook's ghouls and Pyrewood's dusk already key off the hour."
+      "note": "The real-time clock shows each player the same hour of Azeroth every session and leaves Oceanic players in permanent night. A shared day of about twenty hours drifts across the week, so every schedule meets both daylight and dark. A clock per region was considered and rejected, since a group across regions would flip the sky in seconds and the hour would belong to the player instead of the world. Moonbrook's ghouls and Pyrewood's dusk already key off the hour, and since December so does raid gear that doubles at night or by day. A fixed clock gives each raid night the same half for good."
     },
     {
       "id": "continental-offset",
@@ -925,6 +925,17 @@
       "systems": ["Art direction", "Ecology"],
       "dependsOn": ["storm-fronts", "water-swell"], "enables": [],
       "note": "The water reads each zone's wind and the trees stand still. Canopy and brush take the same wind, scaled by the same weather, so a front arriving under 15.3 shows in the treeline before the rain reaches it."
+    },
+    {
+      "id": "world-readout",
+      "title": "The world states what the gear reads",
+      "section": "15.17",
+      "tier": 1, "cost": "low", "deployment": "live", "layer": 1, "change": "additive",
+      "zones": ["Global", "Winterspring", "Duskwood"],
+      "factions": [],
+      "systems": ["Loot logic", "Seasons"],
+      "dependsOn": [], "enables": [],
+      "note": "Forever's first raid tier keys its loot to the world: leggings that double their healing at night, boots that do more in snow, a mask that works on haunted ground, a shield that changes with the season. The world never says which of these hold. Players ask whether the Barrow Deeps counts as snow, and the only test is to hover an item and see whether its number doubled. The minimap clock names the hour as day or night, and its tooltip names the biome, the season and the weather where the player stands. If gear reads the world, the player wearing it should be able to read it too."
     }
   ]
 }

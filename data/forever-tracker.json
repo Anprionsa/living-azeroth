@@ -365,14 +365,61 @@
    ]
   },
   {
+   "id": "campfires",
+   "ask": "Keep the sitting social without making it a timer: a longer buff, or one that grows with company at the fire rather than with time spent AFK.",
+   "blizzard": "Zierhut (podcast 10): changes to campfire crafting requirements are being brainstormed, \"especially in cities,\" on the rule that the feature stays social. The team expects to keep improving camping for at least the next year and named lost stations on world refresh as a known problem.",
+   "category": "World and audio",
+   "community": "\"Campfires feel really bad\" (158 likes) says the hourly buff produces silent circles of players on their phones rather than conversation, and asks for the two-hour duration the Pouch of Violet Dust gave. The pouch was a launch-celebration toy and left collections when the celebration ended (38 likes asking for it back). Crafting stations placed outside a city disappear when a layer change refreshes the world, with an hour before another can be placed.",
+   "firstSeen": "2026-12-08",
+   "fit": "compatible",
+   "lastChecked": "2026-12-11",
+   "owner": "Kris Zierhut",
+   "relayed": false,
+   "sources": [
+    {
+     "label": "Forum: Campfires feel really bad",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2443659"
+    },
+    {
+     "label": "Forum: Bring back the purple campfire toy",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2444328"
+    },
+    {
+     "label": "Forum: Campfire stations disappearing after placing them",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2447560"
+    },
+    {
+     "label": "WoW Forever Podcast, episode 10 (design philosophy)",
+     "url": "https://www.youtube.com/watch?v=7ZpIqLlEYKw"
+    },
+    {
+     "label": "FinalBoss: Pouch of Violet Dust removal",
+     "url": "https://finalboss.io/wow-forever-pouch-of-violet-dusts-removal-betrays-collectors"
+    }
+   ],
+   "status": "acknowledged",
+   "title": "Campfire buffs and crafting stations",
+   "type": "Design",
+   "updates": [
+    {
+     "date": "2026-12-08",
+     "note": "Campfire thread opens after the violet dust toy leaves collections."
+    },
+    {
+     "date": "2026-12-10",
+     "note": "Podcast 10: campfire crafting changes in discussion; station loss on refresh acknowledged."
+    }
+   ]
+  },
+  {
    "id": "caster-weak-early",
    "ask": "Ask where the added spell power gear goes: quest rewards in the 15 to 40 zones, not dungeon drops, so solo casters see it.",
-   "blizzard": "Partly fixed in beta (Wrath up about 50%, druid heal crits). Podcast 8 (Nov 19): Zierhut says there isn't enough spell power gear for levels 15 to 40, and more is coming.",
+   "blizzard": "Partly fixed in beta (Wrath up about 50%, druid heal crits). Podcast 8 (Nov 19): Zierhut says there isn't enough spell power gear for levels 15 to 40, and more is coming. Dec 11: low-rank absorbs and Drain Life buffed; \"The intent is to improve leveling gameplay without increasing player power at level 60.\"",
    "category": "Classes",
    "community": "A player quit druid at 10 for hitting half as hard as their hunter and mage. Wrath for 14-21 against a mage Fireball for 50-60. Bear form meleeing for 10-15, partly because forms now scale with weapons. 62 replies in four hours.",
    "firstSeen": "2026-09-21",
    "fit": "compatible",
-   "lastChecked": "2026-11-19",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -399,6 +446,14 @@
     {
      "label": "Forum: Podcast 8 summary",
      "url": "https://us.forums.blizzard.com/en/wow/t/podcast-8-summary/2422612"
+    },
+    {
+     "label": "Blizzard: WoW Forever hotfixes, Dec 11",
+     "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+    },
+    {
+     "label": "WoW Forever Podcast, episode 10 (design philosophy)",
+     "url": "https://www.youtube.com/watch?v=7ZpIqLlEYKw"
     }
    ],
    "status": "change-coming",
@@ -424,6 +479,10 @@
     {
      "date": "2026-11-19",
      "note": "Podcast 8: Zierhut admits there isn't enough spell power gear between 15 and 40, with more coming. Balance druid's Wrath and Starfire talents will likely merge and Moonfury will be reworked."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Hotfix: low-rank Power Word: Shield, Ice Barrier, Mana Shield, Fire and Frost Ward and Drain Life buffed. Zierhut (podcast 10): about 30% at low levels, tapering to nothing at 60, with healthstones, some food and drink, and healing potions adjusted too."
     }
    ]
   },
@@ -568,7 +627,7 @@
    "community": "Hunter pets losing abilities on relog, casting interrupted by auto-attack, spellcasting timing.",
    "firstSeen": "2026-09-18",
    "fit": "bug",
-   "lastChecked": "2026-12-08",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -607,6 +666,10 @@
     {
      "label": "Gamerfuzion: Dec 8 hotfixes",
      "url": "https://www.gamerfuzion.com/world-of-warcraft-forever-december-8-hotfixes-pet-health-consumables-craftsmans-writs-raids-tonight/"
+    },
+    {
+     "label": "Forum: Winter's Chill not applying on low-rank Frostbolt",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2447714"
     }
    ],
    "status": "open",
@@ -648,6 +711,10 @@
     {
      "date": "2026-12-08",
      "note": "Hunter and warlock pets: base health +25%, auto attack damage -20%, called a bug fix. Hunter pets take the hunter's ranged hit."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Dec 10 hotfixes fix Hunter traps. New reports: Winter's Chill not applying from Frostbolt ranks 1 to 9, and worg pets missing sounds."
     }
    ]
   },
@@ -685,7 +752,7 @@
   {
    "id": "commerce-authority",
    "ask": "Watch the currency design, since the Commerce Authority is becoming Forever's main profession and cosmetic vendor.",
-   "blizzard": "No response.",
+   "blizzard": "Podcast 10 (Dec 10): material costs on Commerce Authority recipes reduced, and new quests added to ease the climb to Friendly and Honored.",
    "category": "Professions and economy",
    "community": "Cross-faction Pack Kodo called a retail smell. Counter: Horde have earned frostsabers since vanilla. The more durable worry is currencies (\"World of Currencycraft\").",
    "firstSeen": "2026-09-23",
@@ -701,15 +768,23 @@
     {
      "label": "Forum: Anyone else spend hundreds on commerce authority?",
      "url": "https://us.forums.blizzard.com/en/wow/t/2444965"
+    },
+    {
+     "label": "WoW Forever Podcast, episode 10 (design philosophy)",
+     "url": "https://www.youtube.com/watch?v=7ZpIqLlEYKw"
     }
    ],
-   "status": "open",
+   "status": "acknowledged",
    "title": "Commerce Authority currency and the Alliance kodo",
    "type": "Design",
    "updates": [
     {
      "date": "2026-12-11",
      "note": "Checked: the Azeroth Commerce Authority is live and argued over on cost (\"Anyone else spend hundreds on commerce authority?\" Dec 9) and on its gear being bind-on-pickup. The kodo complaint hasn't resurfaced."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Podcast 10: Greenfield says Commerce Authority recipe costs were cut, and new quests make Friendly and Honored easier to reach."
     }
    ]
   },
@@ -918,13 +993,13 @@
   },
   {
    "id": "day-night-cycle",
-   "ask": "Ask for a shared day of about twenty hours that drifts across the week, so every schedule meets every hour and the sky stays the same for everyone in a zone. A regional clock makes the hour a property of the player. A Living Azeroth 15.7 and 15.8 have the full version.",
-   "blizzard": "Podcast 6 (Oct 29): Ana Resendez said Australian servers could run on Australian time, but grouping across regions would switch the sky \"within a couple seconds.\" Greenfield asked Oceanic players whether they'd accept that and said holiday timings are part of the same problem. No decision as of Dec 10.",
+   "ask": "Ask for a shared day of about twenty hours that drifts across the week, so every schedule meets every hour and the sky stays the same for everyone in a zone. A regional clock makes the hour a property of the player. A Living Azeroth 15.7 and 15.8 have the full version. Conditional gear adds a reason: on a drifting day, every raid night meets both halves over a week.",
+   "blizzard": "Podcast 6 (Oct 29): Ana Resendez said Australian servers could run on Australian time, but grouping across regions would switch the sky \"within a couple seconds.\" Greenfield asked Oceanic players whether they'd accept that and said holiday timings are part of the same problem. Podcast 10 (Dec 10): Nora Mills said there are \"no updates on that front\" and that the team sees it as bigger than an Oceanic problem. Kris Zierhut traced real time to the original design, borrowed from Animal Crossing, and said the team is \"a little leery of changing that too much.\"",
    "category": "Fog and lighting",
-   "community": "The day runs on North American real time, so Oceanic players who play after work see only night, and anyone on a fixed schedule sees the same hour every session. \"OCE vs NA DAY/NIGHT CYCLE – Devs Want Your Feedback\" reached 4,575 likes and 1,838 replies, the largest world thread of the game. Proposals range from a 12 to 23 hour cycle to a regional clock to Kalimdor running a few hours behind the Eastern Kingdoms. Time-of-day content (Moonbrook's ghouls after dark, Pyrewood at dusk) makes it more than lighting.",
+   "community": "The day runs on North American real time, so Oceanic players who play after work see only night, and anyone on a fixed schedule sees the same hour every session. \"OCE vs NA DAY/NIGHT CYCLE – Devs Want Your Feedback\" reached 4,575 likes and 1,838 replies, the largest world thread of the game. Proposals range from a 12 to 23 hour cycle to a regional clock to Kalimdor running a few hours behind the Eastern Kingdoms. Time-of-day content (Moonbrook's ghouls after dark, Pyrewood at dusk) makes it more than lighting. Raid items now key on the hour: tooltips double some bonuses at night (datamined as about 9 p.m. to 5:30 a.m. server time) and others during the day.",
    "firstSeen": "2026-09-28",
    "fit": "compatible",
-   "lastChecked": "2026-12-10",
+   "lastChecked": "2026-12-11",
    "owner": "Josh Greenfield",
    "relayed": false,
    "sources": [
@@ -947,6 +1022,18 @@
     {
      "label": "PC Gamer: OCE players stuck in perpetual night",
      "url": "https://www.pcgamer.com/games/world-of-warcraft/oce-players-are-stuck-in-perpetual-night-on-wow-forever-but-its-devs-are-considering-a-fix/"
+    },
+    {
+     "label": "WoW Forever Podcast, episode 10 (design philosophy)",
+     "url": "https://www.youtube.com/watch?v=7ZpIqLlEYKw"
+    },
+    {
+     "label": "Forum: \"Time Is Time\" is past its prime",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2446968"
+    },
+    {
+     "label": "Output Lag: raid gear that doubles at night",
+     "url": "https://outputlag.com/news/wow-forevers-raid-gear-that-doubles-at-night-is-blizzards-answer-to-best-in-slot-and-not-every-raider-is-happy/"
     }
    ],
    "status": "acknowledged",
@@ -968,6 +1055,10 @@
     {
      "date": "2026-12-10",
      "note": "No change. Threads keep coming into December, from NA players on fixed schedules as well as Oceanic ones."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Podcast 10: no change planned yet. Raid gear with day and night bonuses gives the clock a mechanical stake, since a guild's raid hour now decides which items work."
     }
    ]
   },
@@ -1375,6 +1466,10 @@
     {
      "label": "PC Gamer",
      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-lag-how-to-fix/"
+    },
+    {
+     "label": "WoW Forever Podcast, episode 10 (design philosophy)",
+     "url": "https://www.youtube.com/watch?v=7ZpIqLlEYKw"
     }
    ],
    "status": "acknowledged",
@@ -1388,6 +1483,10 @@
     {
      "date": "2026-12-11",
      "note": "Checked: no post-launch EU latency thread found on the US forums, and launch-night reports were of short queues and stable servers. Likely a beta-era problem; the EU forums weren't checked."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Podcast 10: a related routing problem. A guild's region overrides each member's, so Australians in a North American guild play on North American servers at high ping, and Countdown to Classic split its guild over it. Mills says the team is investigating the lag reports."
     }
    ]
   },
@@ -1442,7 +1541,7 @@
    "community": "Players on PvP rulesets can't create Horde characters in North America or Alliance on EU Roleplay-PvP, which splits friends who planned to play together (\"Horde faction lock preventing friends from playing together\"). On the EU forums: \"So sad to feel forced to play Alliance.\"",
    "firstSeen": "2026-10-27",
    "fit": "reversal",
-   "lastChecked": "2026-11-12",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -1457,6 +1556,10 @@
     {
      "label": "Forum: Horde faction lock preventing friends from playing together",
      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-pvp-%E2%80%93-horde-faction-lock-preventing-friends-from-playing-together/2434228"
+    },
+    {
+     "label": "Forum: Horde now locked out of RP-PvP ruleset",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2447945"
     }
    ],
    "status": "wont-change",
@@ -1474,6 +1577,10 @@
     {
      "date": "2026-11-12",
      "note": "Podcast 7: about 10% population difference is the usual launch tolerance (as reported by MMOHuts)."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "A player on the US forums reports Horde creation now closed on RP-PvP as well, which would leave no PvP ruleset open to new Horde characters. Player report, not confirmed by Blizzard."
     }
    ]
   },
@@ -1536,7 +1643,7 @@
    "community": "Three posters cite headaches, failing eyesight, and trouble with sun rays. The only control is /console volumeFog 0, which also removes most of the new lighting.",
    "firstSeen": "2026-09-14",
    "fit": "compatible",
-   "lastChecked": "2026-11-05",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -1571,6 +1678,10 @@
     {
      "label": "Forum: Fog - I'm not enjoying the game",
      "url": "https://us.forums.blizzard.com/en/wow/t/2442148"
+    },
+    {
+     "label": "Forum: Fog is terrible",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2446903"
     }
    ],
    "status": "open",
@@ -1588,6 +1699,10 @@
     {
      "date": "2026-11-05",
      "note": "\"Please let us disable the fog\" (298 likes); the OP later reports per-zone fog settings and lower density. Replies split: \"make it even worse.\" Headache and eye-strain threads continue into December (Mulgore, the Hillsbrad yeti cave, Un'Goro in rain)."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "New threads ask again for a fog control (\"Fog is terrible\", \"Please tune the weather and lighting\"). One poster says the console command no longer works; not confirmed."
     }
    ]
   },
@@ -1700,7 +1815,7 @@
    "community": "Largely welcomed. Icy Veins notes the Anniversary realm ban didn't stop botting or high consumable prices.",
    "firstSeen": "2026-09-17",
    "fit": "matches",
-   "lastChecked": "2026-11-09",
+   "lastChecked": "2026-12-11",
    "owner": "Josh Greenfield",
    "relayed": false,
    "sources": [
@@ -1747,6 +1862,10 @@
     {
      "label": "Forever gold rules summary (third-party)",
      "url": "https://forevermastery.com/en/guides/wow-forever-gold-rules"
+    },
+    {
+     "label": "WoW Forever Podcast, episode 10 (design philosophy)",
+     "url": "https://www.youtube.com/watch?v=7ZpIqLlEYKw"
     }
    ],
    "status": "fixed",
@@ -1776,6 +1895,10 @@
     {
      "date": "2026-11-09",
      "note": "Blizzard Support's in-game advertising rules for Forever bar GDKP."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Zierhut (podcast 10): bot gold farmers make 44% less gold per account than in Classic Era. The Black Market Auction House exists mainly as a gold sink."
     }
    ]
   },
@@ -1850,6 +1973,10 @@
     {
      "date": "2026-12-11",
      "note": "Checked: back in focus after launch over cost: \"Hunter Ammo\" (102 likes) and \"Best ammo is 3s per attack\" (36), both Dec 11. Reagent bags now have their own slot, but quivers don't go in it."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "\"Hunter Ammo\" (105 likes): nearly 5 gold a stack for the best arrows, about 70 gold to fill a quiver before raid, and the quiver still takes a bag slot."
     }
    ]
   },
@@ -2127,7 +2254,7 @@
    "community": "Valley of Trials at level 4-5: enemies barely do damage, no food needed. Worry that 1,000+ new quests will have players outleveling zones a quarter of the way through. Warrior may be the one class leveling at the described pace.",
    "firstSeen": "2026-09-17",
    "fit": "compatible",
-   "lastChecked": "2026-12-08",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -2182,6 +2309,10 @@
     {
      "label": "Icy Veins: weekly hotfix summary, Dec 1 to 7",
      "url": "https://www.icy-veins.com/wow-forever/news/wow-forever-weekly-hotfix-summary-december-1-7/"
+    },
+    {
+     "label": "WoW Forever Podcast, episode 10 (design philosophy)",
+     "url": "https://www.youtube.com/watch?v=7ZpIqLlEYKw"
     }
    ],
    "status": "fixed",
@@ -2231,6 +2362,53 @@
     {
      "date": "2026-12-08",
      "note": "Hotfix: Healthstones, several consumables and absorbs heal 25% more; Lesser Arcanum of Constitution health +50%."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Podcast 10: Zierhut says creature health is up about 43% over Classic Era after two raises in beta, player health should have risen with it, and the Dec 1 Stamina change answers that, mainly for PvP at 60. It's the fix Burning Crusade used. A resilience-style damage reduction is held in reserve; dampening is ruled out because PvE and PvP should share rules."
+    }
+   ]
+  },
+  {
+   "id": "lfg-tool",
+   "ask": "An automatic queue contradicts the travel-to-the-dungeon design. The compatible asks are pages, a way to remove someone from a listed group, and a count of how many players are listed.",
+   "blizzard": "Mills (podcast 10, Dec 10): the tool fetched a couple hundred listings from all rulesets and then filtered out the other rulesets, and some locale filtering ran when it shouldn't have, so lists looked emptier than they were. Both are fixed, and listings now last about 12 hours instead of about 30 minutes. Pages are being considered and the tool is under review as a whole.",
+   "category": "Leveling and difficulty",
+   "community": "\"Wow Forever; No Dungeon Finder. It's a problem\" (779 likes, 556 replies) asks for an automatic queue. \"Waiting in Group Finder for HOURS\" (424 likes, Dec 8) calls the manual tool a bottleneck where groups pick from DPS tier lists. Players on the smaller roleplay rulesets report five or so people listed at a time. The podcast host asked for a way to remove a player who holds a listed group hostage.",
+   "firstSeen": "2026-11-16",
+   "fit": "compatible",
+   "lastChecked": "2026-12-11",
+   "owner": "Nora Mills",
+   "relayed": false,
+   "sources": [
+    {
+     "label": "Forum: No dungeon finder, it's a problem",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2418252"
+    },
+    {
+     "label": "Forum: Waiting in group finder for hours",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2443873"
+    },
+    {
+     "label": "Forum: I'm pretty sure my server is dying",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2446931"
+    },
+    {
+     "label": "WoW Forever Podcast, episode 10 (design philosophy)",
+     "url": "https://www.youtube.com/watch?v=7ZpIqLlEYKw"
+    }
+   ],
+   "status": "acknowledged",
+   "title": "Group finder looks empty",
+   "type": "Bug",
+   "updates": [
+    {
+     "date": "2026-11-16",
+     "note": "Dungeon finder thread opens; it passes 550 replies."
+    },
+    {
+     "date": "2026-12-10",
+     "note": "Podcast 10: Mills describes the filtering fixes and the longer listing timer."
     }
    ]
   },
@@ -3143,13 +3321,13 @@
   },
   {
    "id": "raid-date",
-   "ask": "Date is settled. The live question is tuning: Blizzard says it wants raids \"approachable\" with \"aspirational goals, particularly in the final few bosses.\" Feedback that names specific bosses and the healing load lands better than general difficulty complaints.",
-   "blizzard": "The date held. Raids opened Dec 9 at 3:00 p.m. PST in all regions: Barrow Deeps (10 players, 8 bosses), Hyjal Summit (20 players, 13 bosses) and Onyxia's Lair (40 players). Barrow Deeps' last three bosses sit behind a reputation-gated door, so it can't be cleared in week one. Greenfield after night one: the raids were \"a harder than we expected,\" and \"this likely overshot a bit.\" Dec 10: enemy melee damage cut 25% in both new raids, with 10 to 20% health cuts on ten bosses.",
+   "ask": "Date is settled, and tuning has moved three times in three days. Feedback that names specific bosses, consumable costs and the healing load lands better than general difficulty complaints.",
+   "blizzard": "The date held. Raids opened Dec 9 at 3:00 p.m. PST in all regions: Barrow Deeps (10 players, 8 bosses), Hyjal Summit (20 players, 13 bosses) and Onyxia's Lair (40 players). Barrow Deeps' last three bosses sit behind a reputation-gated door, so it can't be cleared in week one. Greenfield after night one: the raids were \"a harder than we expected,\" and \"this likely overshot a bit.\" Dec 10: enemy melee damage cut 25% in both new raids, with 10 to 20% health cuts on ten bosses. Dec 11: consumable costs cut and stat elixirs extended, to \"relieve pressure on the heaviest raid bottlenecks\"; Anara Chillwind's Singularity and Starfall in Hyjal cut 35% and made resistible.",
    "category": "Leveling and difficulty",
    "community": "\"Please delay the raids. Dec 9th is way too soon\" (182 replies). The roadmap puts Barrow Deeps, Hyjal Summit, and Onyxia five weeks after launch. A slower leveling journey and a December raid date pull against each other; being ready means roughly six hours a day.",
    "firstSeen": "2026-10-09",
    "fit": "compatible",
-   "lastChecked": "2026-12-10",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -3180,6 +3358,14 @@
     {
      "label": "Warcraft Tavern: Barrow Deeps reputation-gated bosses",
      "url": "https://www.warcrafttavern.com/forever/news/the-barrow-deeps-raid-will-have-reputation-gated-bosses-in-wow-forever/"
+    },
+    {
+     "label": "Kaivax: adjustments to consumables, Dec 11",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2447585"
+    },
+    {
+     "label": "Blizzard: WoW Forever hotfixes, Dec 11",
+     "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
     }
    ],
    "status": "wont-change",
@@ -3205,6 +3391,104 @@
     {
      "date": "2026-12-10",
      "note": "Raid adjustments (Kaivax, 3:20 p.m. PST): \"a lot of the early bosses in the raids simply do too much damage or have too much health, and the healing requirements are higher than we'd like.\" All enemy melee damage down 25% in Barrow Deeps and Hyjal Summit. Health down 20% on Chillhowl, Elder Tangleclaw, Well of Sorrow, Bandalar, Ancient of Decay and Anara Chillwind, and 10% on Khalith the Dreadspinner, Broodweaver Arrax, Elder Minderel and Ala'ro. Known issue: \"The Wild King Must Die\" gives no rewards; fix next week, granted retroactively. A forum claim that this reverses a raid damage increase is wrong: the Dec 1 increase hit outdoor enemies and level 50+ dungeons."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Consumables adjusted: flask herb cost 30 to 20 and secondary reagent 10 to 6, 30-minute stat elixirs now last an hour, Firewater 30 minutes, and Undermine supply crates yield more, now with Dark Rune and Death Lotus. Same-day hotfixes soften Anara Chillwind in Hyjal. Raid item changes are due Dec 14 (see Raid loot isn't an upgrade)."
+    }
+   ]
+  },
+  {
+   "id": "raid-dps-balance",
+   "ask": "Bring parse data by boss and by spec, as the mage and healer threads do. Blizzard has said balance follows raid data, so per-boss numbers are what move it.",
+   "blizzard": "Zierhut (podcast 10, Dec 10): the hunter changes were meant to be surgical, aimed at a melee-weaving build that sat far above every other, and killing that build wasn't the intent. Rogues were raised because \"rogues need to be the highest single target damage in a standstill fight.\" Holy Paladin is meant to be the best tank and single-target healer, which meters understate; \"we are on board with more increases to them as we need them.\" Druid and Shaman talent revisions are hoped for in the next patch, which Greenfield placed around spring 2027.",
+   "category": "Classes",
+   "community": "With a week of raid logs, \"Mage is currently the worst DPS class in the game\" (242 likes) puts Frost last on every Hyjal boss at about half a Subtlety rogue, and Arcane, the best mage spec, below seven hybrid specs. A data thread (62 likes) finds Holy Paladin and Restoration Shaman parsing well below Restoration Druid and Holy Priest on every boss. \"How my Hunter feels after the nerfs\" (386 likes) says the early-December cuts reached past melee weaving into leveling. A warrior thread collects battleground statistics and logs (192 likes).",
+   "firstSeen": "2026-12-10",
+   "fit": "compatible",
+   "lastChecked": "2026-12-11",
+   "owner": "Kris Zierhut",
+   "relayed": false,
+   "sources": [
+    {
+     "label": "Forum: Mage is currently the worst DPS class",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2446995"
+    },
+    {
+     "label": "Forum: Holy Paladin and Resto Shaman parse data",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2446135"
+    },
+    {
+     "label": "Forum: How my Hunter feels after the nerfs",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2446510"
+    },
+    {
+     "label": "Forum: The state of Warrior in Forever",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2445834"
+    },
+    {
+     "label": "WoW Forever Podcast, episode 10 (design philosophy)",
+     "url": "https://www.youtube.com/watch?v=7ZpIqLlEYKw"
+    }
+   ],
+   "status": "acknowledged",
+   "title": "Raid DPS and healer balance",
+   "type": "Design",
+   "updates": [
+    {
+     "date": "2026-12-10",
+     "note": "Podcast 10 covers the hunter, rogue, Holy Paladin and Elemental changes."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Mage and healer threads post the first per-boss data."
+    }
+   ]
+  },
+  {
+   "id": "raid-loot-upgrades",
+   "ask": "Judge the Dec 14 changes against the 20-flask arithmetic: a clear should return more than it costs. The power ceiling is stated policy, so the asks that can land are reward per clear (more drops, cheaper consumables) and conditions a raid can actually meet.",
+   "blizzard": "Kaivax (Dec 11): hotfixes expected Monday, Dec 14 rework most raid drops. Items from the first half of each raid get changes to make them more useful, and the second half gets modest item level increases. \"we've made a long-term commitment to minimizing the increase of player power in WoW: Forever.\" Players are told to keep their drops. Zierhut (podcast 10): the reputation vendor sells supplements and never primary gear, because a currency price turns a drop into a chore.",
+   "category": "Raids and endgame",
+   "community": "\"So, why even raid?\" (785 likes in its first day) says a character close to pre-raid best gains under 5% from the whole tier, so the weekly consumable bill buys almost nothing. \"20 Flasks, 5 Raid Bosses, Zero Upgrades\" (316 likes) lists a ten-player clear: the best drop was +10 Stamina and +2 attack power over a quest blue. \"Horizontal progression is literally poison for the game\" (191 likes) expects attendance to fall off. A smaller camp defends the cap. Conditional items (doubled at night, in snow, against undead) read to many as sidegrades with a condition attached.",
+   "firstSeen": "2026-12-11",
+   "fit": "compatible",
+   "lastChecked": "2026-12-11",
+   "owner": "Kris Zierhut",
+   "relayed": false,
+   "sources": [
+    {
+     "label": "Forum: So, why even raid?",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2446949"
+    },
+    {
+     "label": "Forum: 20 flasks, 5 raid bosses, zero upgrades",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2447354"
+    },
+    {
+     "label": "Forum: Horizontal progression is literally poison",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2446828"
+    },
+    {
+     "label": "Kaivax: raid items update incoming, Dec 11",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2447823"
+    },
+    {
+     "label": "Output Lag: raid gear that doubles at night",
+     "url": "https://outputlag.com/news/wow-forevers-raid-gear-that-doubles-at-night-is-blizzards-answer-to-best-in-slot-and-not-every-raider-is-happy/"
+    }
+   ],
+   "status": "change-coming",
+   "title": "Raid loot isn't an upgrade",
+   "type": "Design",
+   "updates": [
+    {
+     "date": "2026-12-11",
+     "note": "First raid week: the largest threads in the forum are about loot value, not difficulty."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Kaivax announces item changes for Dec 14 and restates the commitment to minimal power growth."
     }
    ]
   },
@@ -3216,7 +3500,7 @@
    "community": "A thread reads Forever as vertical progression despite the horizontal framing at BlizzCon, and asks for a hard power ceiling in the style of Guild Wars 2 or Elder Scrolls Online. Replies say BlizzCon promised chase items keeping old tiers relevant, not full horizontal progression, and that a subscription game needs numbers to go up.",
    "firstSeen": "2026-09-26",
    "fit": "reversal",
-   "lastChecked": "2026-10-15",
+   "lastChecked": "2026-12-11",
    "owner": "Tim Jones",
    "relayed": false,
    "sources": [
@@ -3235,6 +3519,10 @@
     {
      "label": "GameSpot: Stone and Longdale on what comes after launch",
      "url": "https://www.gamespot.com/articles/how-wow-forever-is-pushing-the-envelope-and-what-comes-after-launch/"
+    },
+    {
+     "label": "Kaivax: raid items update incoming, Dec 11",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2447823"
     }
    ],
    "status": "wont-change",
@@ -3256,6 +3544,10 @@
     {
      "date": "2026-10-15",
      "note": "PC Gamer and GameSpot interviews: gear across tiers \"largely coexist,\" low-percentage chase items on every boss, and power steps kept compact. Hazzikostas: item stats and tooltips stay hidden from the client until someone on the server obtains the item."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Kaivax restates the policy: \"a long-term commitment to minimizing the increase of player power.\" Reaction now runs the other way, with the largest threads asking for more power from raid loot. Tracked under Raid loot isn't an upgrade."
     }
    ]
   },
@@ -4101,13 +4393,13 @@
   },
   {
    "id": "small-guild-raids",
-   "ask": "Ask whether each tier's 10-player raid gets the same item level and chase items as the 20-player one. That's what decides whether small guilds keep up.",
+   "ask": "Ask whether each tier's 10-player raid gets the same item level and chase items as the 20-player one. That's what decides whether small guilds keep up. Flex sizing is a separate ask and harder to square with fixed tuning.",
    "blizzard": "The first tier keeps the promise at the tier level: Barrow Deeps for 10, Hyjal Summit for 20, Onyxia for 40. Dec 3: a pirate-themed 10-player raid teased by Jay Hartman and Rowan Ryder (\"It's a 10-person raid, and that's all I can say\"). Wowhead's roadmap lists two raids in spring 2027 and a revamped raid plus a new one in summer.",
    "category": "Raids and endgame",
-   "community": "\"Stop Leaving Small Guilds Behind\" (366 likes) quotes Tim Jones at the Sept 17 Q&A, \"Every single tier that we will ever do will have both a 10-player raid and a 20-player raid,\" and asks for a 10-player version of every raid.",
+   "community": "\"Stop Leaving Small Guilds Behind\" (366 likes) quotes Tim Jones at the Sept 17 Q&A, \"Every single tier that we will ever do will have both a 10-player raid and a 20-player raid,\" and asks for a 10-player version of every raid. Dec 10: \"Which Friends Are We Benching?\" (516 likes) asks for every raid to flex from 10 to 30.",
    "firstSeen": "2026-10-16",
    "fit": "compatible",
-   "lastChecked": "2026-12-03",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -4118,6 +4410,14 @@
     {
      "label": "Wowhead: content release roadmap",
      "url": "https://www.wowhead.com/forever/guide/content-release-roadmap"
+    },
+    {
+     "label": "Forum: Which friends are we benching?",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2445671"
+    },
+    {
+     "label": "Forum: No more 40 man raiding",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2446989"
     }
    ],
    "status": "open",
@@ -4131,6 +4431,10 @@
     {
      "date": "2026-12-03",
      "note": "Pirate 10-player raid teased on podcast 9; no name or date."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "\"Which Friends Are We Benching?\" (516 likes) asks for every raid to flex from 10 to 30 after a night of benching ten people. A second thread asks for Onyxia below 40. No response on flex sizing."
     }
    ]
   },
@@ -4875,7 +5179,7 @@
    "community": "Requests for weather ambiance: lightning, dust devils. A second thread proposes heat stroke and frostbite.",
    "firstSeen": "2026-09-22",
    "fit": "compatible",
-   "lastChecked": "2026-11-29",
+   "lastChecked": "2026-12-11",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -4922,6 +5226,18 @@
     {
      "label": "Forum: Horde zones get no weather",
      "url": "https://us.forums.blizzard.com/en/wow/t/2406867"
+    },
+    {
+     "label": "Forum: These weather effects are killing my eyes",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2444192"
+    },
+    {
+     "label": "Forum: Please tune the weather and lighting",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2446400"
+    },
+    {
+     "label": "Forum: Fix zone weather across a zone border",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2447856"
     }
    ],
    "status": "fixed",
@@ -4959,6 +5275,10 @@
     {
      "date": "2026-11-29",
      "note": "Post-launch asks: weather stops dead at zone borders (\"Smooth Weather Transitions Between Zones\"), storms end with the light snapping back at once, rain falls inside buildings and tents, and a Tirisfal player saw no rain in fifteen hours. A second group asks for an off switch on accessibility grounds."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Complaints shift from missing weather to too much of it: threads ask for an off switch for weather and fog (eye strain; heavy rain at 4K max settings called unreadable). One asks for weather to show across a zone border before you cross it."
     }
    ]
   },
@@ -5910,6 +6230,11 @@
      "id": "day-night-cycle",
      "strength": "direct",
      "why": "He asked Oceanic players on podcast 6 whether they'd accept a sky that flips when grouping."
+    },
+    {
+     "id": "commerce-authority",
+     "strength": "direct",
+     "why": "He described the Commerce Authority cost cuts and reputation quests on podcast 10."
     }
    ],
    "name": "Josh Greenfield",
@@ -5974,6 +6299,10 @@
     {
      "label": "Wowhead: Greenfield responds to raid difficulty",
      "url": "https://www.wowhead.com/forever/news/josh-aggrend-greenfield-responds-to-wow-forevers-raid-difficulty-384181"
+    },
+    {
+     "label": "WoW Forever Podcast, episode 10 (design philosophy)",
+     "url": "https://www.youtube.com/watch?v=7ZpIqLlEYKw"
     }
    ]
   },
@@ -6174,6 +6503,21 @@
      "id": "racial-overhaul",
      "strength": "possible",
      "why": "Racials touch class tuning, which he runs with Zirene."
+    },
+    {
+     "id": "raid-dps-balance",
+     "strength": "direct",
+     "why": "He explained the hunter, rogue and Holy Paladin changes on podcast 10."
+    },
+    {
+     "id": "campfires",
+     "strength": "direct",
+     "why": "He said campfire crafting changes are being brainstormed on podcast 10."
+    },
+    {
+     "id": "raid-loot-upgrades",
+     "strength": "likely",
+     "why": "Raid item rewards sit with systems and items, and he explained the reputation vendor policy on podcast 10."
     }
    ],
    "name": "Kris Zierhut",
@@ -6214,6 +6558,10 @@
     {
      "label": "Forum: Podcast 8 summary",
      "url": "https://us.forums.blizzard.com/en/wow/t/podcast-8-summary/2422612"
+    },
+    {
+     "label": "WoW Forever Podcast, episode 10 (design philosophy)",
+     "url": "https://www.youtube.com/watch?v=7ZpIqLlEYKw"
     }
    ]
   },
@@ -6600,6 +6948,21 @@
      "id": "illidari-quelthalas",
      "strength": "possible",
      "why": "Her new-continuity, adjacent-timeline framing is the standard this request argues from."
+    },
+    {
+     "id": "lfg-tool",
+     "strength": "direct",
+     "why": "On podcast 10 she described the group finder filtering fixes and the longer listing timer."
+    },
+    {
+     "id": "day-night-cycle",
+     "strength": "direct",
+     "why": "She answered the Oceanic day and night question on podcast 10: no update, still under discussion."
+    },
+    {
+     "id": "eu-latency",
+     "strength": "direct",
+     "why": "She said on podcast 10 that the team is investigating regional lag reports, including guild region overriding the player."
     }
    ],
    "name": "Nora Mills",
@@ -6620,6 +6983,10 @@
     {
      "label": "What's Next panel recap",
      "url": "https://news.blizzard.com/en-us/article/24303862/world-of-warcraft-forever-whats-next-panel-recap"
+    },
+    {
+     "label": "WoW Forever Podcast, episode 10 (design philosophy)",
+     "url": "https://www.youtube.com/watch?v=7ZpIqLlEYKw"
     }
    ]
   },
@@ -6826,6 +7193,11 @@
      "id": "dungeon-xp",
      "strength": "direct",
      "why": "He posted all three post-launch dungeon XP changes."
+    },
+    {
+     "id": "raid-loot-upgrades",
+     "strength": "direct",
+     "why": "He posted the Dec 11 raid items update."
     }
    ],
    "name": "Kaivax",
