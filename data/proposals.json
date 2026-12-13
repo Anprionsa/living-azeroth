@@ -4,7 +4,7 @@
     "version": "1.4",
     "generated": "2026-08-01",
     "updated": "2026-12-12",
-    "count": 92,
+    "count": 93,
     "axes": {
       "tier": "Architectural risk and reversibility. 1 = cosmetic or behavioral, patchable anytime. 2 = a contained system needing engineering. 3 = architectural, touches how the world stores state.",
       "cost": "Art and engineering hours. Deliberately separate from tier, because 12.6 and 13.6 are cases where the two diverge sharply.",
@@ -113,6 +113,17 @@
       "systems": ["Roads", "Trade network"],
       "dependsOn": ["cart-routes"], "enables": [],
       "note": "Costs nothing because the chokepoints already exist. Purely a routing decision, and it turns evenly distributed scenery into geography with stakes."
+    },
+    {
+      "id": "road-wardens",
+      "title": "Guards move camps off the road",
+      "section": "2.9",
+      "tier": 1, "cost": "low", "deployment": "ptr", "ptrReason": "exploit", "layer": 2, "change": "revisionary",
+      "zones": ["Stormwind", "Orgrimmar", "Ironforge", "Goldshire", "The Crossroads", "Razor Hill"],
+      "factions": [],
+      "systems": ["Roads"],
+      "dependsOn": [], "enables": [],
+      "note": "Camps go up on the Orgrimmar gate road, the Stormwind bridge and the street in front of the Goldshire inn, and the NPC who teaches camping already asks players not to. Within a guard's patrol, a camp pitched on a road or a gate path draws a guard who asks the owner to move it to the verge. If it is still there a few minutes later, the guard puts out the fire and returns the kit with its cooldown cleared. Beyond the patrols the road belongs to whoever camps on it. The guard never attacks, never flags and never answers a passer-by burning a foot on the fire, which neutral towns currently treat as an assault."
     },
     {
       "id": "trade-network",

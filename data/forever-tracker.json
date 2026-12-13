@@ -366,13 +366,13 @@
   },
   {
    "id": "campfires",
-   "ask": "Keep the sitting social without making it a timer: a longer buff, or one that grows with company at the fire rather than with time spent AFK.",
+   "ask": "Keep the sitting social without making it a timer: a longer buff, or one that grows with company at the fire rather than with time spent AFK. On placement, ask for camps off the road near gates rather than away from gates, and for fire damage to stop counting as an attack in neutral towns. Living Azeroth 2.9 has guards move road camps to the verge instead of a placement block.",
    "blizzard": "Zierhut (podcast 10): changes to campfire crafting requirements are being brainstormed, \"especially in cities,\" on the rule that the feature stays social. The team expects to keep improving camping for at least the next year and named lost stations on world refresh as a known problem.",
    "category": "World and audio",
-   "community": "\"Campfires feel really bad\" (158 likes) says the hourly buff produces silent circles of players on their phones rather than conversation, and asks for the two-hour duration the Pouch of Violet Dust gave. The pouch was a launch-celebration toy and left collections when the celebration ended (38 likes asking for it back). Crafting stations placed outside a city disappear when a layer change refreshes the world, with an hour before another can be placed.",
-   "firstSeen": "2026-12-08",
+   "community": "\"Campfires feel really bad\" (158 likes) says the hourly buff produces silent circles of players on their phones rather than conversation, and asks for the two-hour duration the Pouch of Violet Dust gave. The pouch was a launch-celebration toy and left collections when the celebration ended (38 likes asking for it back). Crafting stations placed outside a city disappear when a layer change refreshes the world, with an hour before another can be placed. Placement: three threads since Oct 23 ask for camps to be refused on roads, bridges, gate paths and doorways; the largest (166 likes, Nov 16) wants them a few feet to the side, not removed, while its most-liked replies call the fires social and convenient where they are. On PvP rulesets, an enemy who steps on a camper's fire in a neutral town makes the guards kill the camper (four reports, Gadgetzan, Everlook and Powder Fuse Port).",
+   "firstSeen": "2026-10-23",
    "fit": "compatible",
-   "lastChecked": "2026-12-11",
+   "lastChecked": "2026-12-12",
    "owner": "Kris Zierhut",
    "relayed": false,
    "sources": [
@@ -395,12 +395,36 @@
     {
      "label": "FinalBoss: Pouch of Violet Dust removal",
      "url": "https://finalboss.io/wow-forever-pouch-of-violet-dusts-removal-betrays-collectors"
+    },
+    {
+     "label": "Forum: Please stop putting campsites in the middle of roads and doorways",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2390347"
+    },
+    {
+     "label": "Forum: Please stop campsites being placed on roads and city entrances",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2418395"
+    },
+    {
+     "label": "Forum: Campfire in neutral towns causing guards to attack",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2430107"
     }
    ],
    "status": "acknowledged",
-   "title": "Campfire buffs and crafting stations",
+   "title": "Campfire buffs, stations and placement",
    "type": "Design",
    "updates": [
+    {
+     "date": "2026-10-23",
+     "note": "First thread asking for camps to be kept off roads and doorways."
+    },
+    {
+     "date": "2026-11-16",
+     "note": "Largest placement thread opens (166 likes); the replies split on whether road camps are a problem."
+    },
+    {
+     "date": "2026-11-26",
+     "note": "Reports that fire damage in neutral towns draws guards onto the camper on PvP rulesets."
+    },
     {
      "date": "2026-12-08",
      "note": "Campfire thread opens after the violet dust toy leaves collections."
@@ -408,6 +432,10 @@
     {
      "date": "2026-12-10",
      "note": "Podcast 10: campfire crafting changes in discussion; station loss on refresh acknowledged."
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Placement threads and the neutral-town guard bug folded into this entry."
     }
    ]
   },
@@ -7798,5 +7826,5 @@
    "why": "No server or PvP engineer is named, and there was no blue reply."
   }
  ],
- "exported": "2026-12-11"
+ "exported": "2026-12-12"
 }
