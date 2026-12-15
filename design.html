@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A Living Azeroth</title>
-<meta name="description" content="Design notes for WoW Classic+ world systems: 93 proposals across 15 sections, all 27 vanilla talent trees rebuilt, ten post-vanilla classes absorbed as talent trees, and the simulation that tuned them. A design proposal, not a prediction.">
+<meta name="description" content="Design notes for WoW Classic+ world systems: 94 proposals across 15 sections, all 27 vanilla talent trees rebuilt, ten post-vanilla classes absorbed as talent trees, and the simulation that tuned them. A design proposal, not a prediction.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="A Living Azeroth">
 <meta property="og:title" content="A Living Azeroth">
-<meta property="og:description" content="Systems design for a WoW Classic+ world that reads as inhabited rather than as a static diorama. 93 proposals, 15 sections, 64 talent trees, 45 cited sources.">
+<meta property="og:description" content="Systems design for a WoW Classic+ world that reads as inhabited rather than as a static diorama. 94 proposals, 15 sections, 64 talent trees, 45 cited sources.">
 <meta property="og:url" content="https://anprionsa.github.io/living-azeroth/design.html">
 <meta property="og:image" content="https://anprionsa.github.io/living-azeroth/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -16,7 +16,7 @@
 <meta property="og:image:alt" content="A Living Azeroth: design notes for WoW Classic+ world systems">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="A Living Azeroth">
-<meta name="twitter:description" content="Systems design for a WoW Classic+ world that reads as inhabited rather than as a static diorama. 93 proposals, 15 sections, 64 talent trees, 45 cited sources.">
+<meta name="twitter:description" content="Systems design for a WoW Classic+ world that reads as inhabited rather than as a static diorama. 94 proposals, 15 sections, 64 talent trees, 45 cited sources.">
 <meta name="twitter:image" content="https://anprionsa.github.io/living-azeroth/assets/og-card.png">
 <meta name="theme-color" content="#F0E6D2">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -117,7 +117,7 @@ main img{max-width:100%;height:auto}
 <h1 style="font-family:var(--font-display);font-weight:600;font-size:clamp(34px,7vw,64px);line-height:1.08;letter-spacing:-.015em;margin:14px 0 20px">A Living Azeroth</h1>
 <p style="font-size:clamp(18px,2.1vw,22px);line-height:1.5;margin:0 0 32px;color:var(--text-muted);text-wrap:pretty">Systems design for a world that reads as inhabited rather than as a static diorama with mobs standing in assigned boxes.</p>
 <div style="display:flex;flex-wrap:wrap;gap:40px;align-items:flex-end">
-<x-import component-from-global-scope="ALivingAzerothDesignSystem_623682.DataField" label="Proposals" value="93" hint-size="auto,44px"></x-import>
+<x-import component-from-global-scope="ALivingAzerothDesignSystem_623682.DataField" label="Proposals" value="94" hint-size="auto,44px"></x-import>
 <x-import component-from-global-scope="ALivingAzerothDesignSystem_623682.DataField" label="Sections" value="14" hint-size="auto,44px"></x-import>
 <x-import component-from-global-scope="ALivingAzerothDesignSystem_623682.DataField" label="Cited sources" value="45" hint-size="auto,44px"></x-import>
 <x-import component-from-global-scope="ALivingAzerothDesignSystem_623682.DataField" label="Version" value="1.4, December 2026" hint-size="auto,44px"></x-import>
@@ -467,6 +467,12 @@ main img{max-width:100%;height:auto}
 <p style="margin:0 0 20px">The vanilla map is full of gaps, closed gates, and places the world points at and never lets you reach. An inward addition inherits the existing road network, has no clean level bracket, is purely additive, and is already promised. The wall, the gate, and the locked door are all in the game. That is this document's method applied at the largest possible scale: everywhere else the argument is to show what the lore already asserts, and here the lore asserts a place and the map draws its front door.</p>
 <p style="margin:0 0 20px">The clearest doors are Karazhan from Deadwind Pass, where the tower is modeled and standing and was cut from vanilla for time; the Emerald Dream from the four Dream Gates placed in patch 1.8, which are guarded and lead nowhere; Gilneas behind the Greymane Wall; Grim Batol from the Wetlands; Quel'Thalas past the blocked Thalassian Pass; and Azshara, which is not a closed door but an unfinished room.</p>
 </div>
+<div style="margin-top:36px">
+<span style="font-family:var(--font-ui);font-size:12.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--text-faint)">Section 13.6</span>
+<h3 style="font-family:var(--font-display);font-size:26px;font-weight:600;line-height:1.16;margin:8px 0 12px;color:var(--text-heading)">Where the water comes from</h3>
+<p style="font-size:18px;line-height:1.62;margin:0 0 20px">The Stonewrought Dam spills water out of Loch Modan day and night, and no river runs in to replace it. The ranges of the old world fall where the zones needed walls, so mountains rise along borders and stop where the map stops. Players have noticed for twenty years. Forever has already redrawn dozens of its maps, which settles that the land is not fixed.</p>
+<p style="font-size:18px;line-height:1.62;margin:0 0 20px">Where the land makes no sense, change it. A lake gets the stream that feeds it, a river gets its spring, and a ridge that exists only to fence a zone comes down. Where the land is kept as it is, the question goes into the world as a quest. A dam engineer who has spent years looking for the loch's source and never found it is an answer, and a better one than silence. Un'goro has worked this way since launch: a jungle in a crater makes no sense, so a chain of quests sends players to its pylons to learn what made it.</p>
+</div>
 <div style="margin-top:32px;--measure:100%;text-align:center">
 <x-import component-from-global-scope="ALivingAzerothDesignSystem_623682.Note" label="The cost note" accent="1" hint-size="100%,72px">By reversibility a new zone is Tier 1, the most purely additive thing possible. By cost it is Tier 3 and then some. New zones are safe to add and expensive to add, which is exactly the profile that suits a long slow content cadence and exactly the profile that suits nothing else.</x-import>
 </div>
@@ -623,7 +629,7 @@ main img{max-width:100%;height:auto}
 </section>
 
 <section id="s-browser" data-spy="" style="padding:88px 0 0;scroll-margin-top:24px">
-<x-import component-from-global-scope="ALivingAzerothDesignSystem_623682.SectionHeading" number="View 4" title="All 93 proposals" level="{{ two }}" hint-size="100%,80px"></x-import>
+<x-import component-from-global-scope="ALivingAzerothDesignSystem_623682.SectionHeading" number="View 4" title="All 94 proposals" level="{{ two }}" hint-size="100%,80px"></x-import>
 <div style="font-size:18px;line-height:1.62;margin-top:16px">
 <p style="margin:0 0 20px">Filter on any axis. The filters combine, so the useful question is the one that crosses them: which Tier 3 work is additive, or which low-cost proposals still need a fresh realm.</p>
 </div>
@@ -2011,6 +2017,7 @@ const PROVENANCE = [
   ['Section 15 asks: water, weather, light and the hour', 'Adapted', 'Raised by Forever players on the official forums, September to December 2026, and run through the weather rule and constraint six before any was kept.'],
   ['A shared day shorter than twenty-four hours', 'Adapted', 'Players proposed cycles from twelve to twenty-three hours. The developers raised a regional clock on their podcast; this document rejects it on constraint six.'],
   ['Kalimdor running a few hours behind the Eastern Kingdoms', 'Adapted', 'A player thread proposed offsetting the continents. The geography supplies the reason.'],
+  ['Changing geography that makes no sense, or questing for why', 'Derived here', 'Raised by the author. A 2020 forum thread asked the same question of Loch Modan, and Un\u2019goro\u2019s pylon chain is the vanilla precedent for the quest half.'],
   ['Guards moving camps off the road', 'Adapted', 'Players asked three times, October to November 2026, for camps to be refused on roads. Handing the job to guards was raised by the author.'],
   ['Age variants drawn as distinct models', 'Derived here', 'Raised by the author in the Grizzled Den, where three ages of wendigo share one scaled model. The rule that age changes proportion before size follows from 12.1.'],
   ['A readout of hour, biome, season and weather', 'Adapted', 'A player thread asked, half in jest, for the game to name the biome and weather its new raid gear depends on. The conditions themselves are Blizzard’s.'],
@@ -2813,7 +2820,7 @@ class Component extends DCLogic {
           { id: 's-deploy', number: 'V1', title: 'What ships where', group: 'Views' },
           { id: 's-layers', number: 'V2', title: 'The four layers', group: 'Views' },
           { id: 's-tree', number: 'V3', title: 'The interlock tree', group: 'Views' },
-          { id: 's-browser', number: 'V4', title: 'All 93 proposals', group: 'Views' },
+          { id: 's-browser', number: 'V4', title: 'All 94 proposals', group: 'Views' },
           { id: 's-zones', number: 'V5', title: 'Zone index', group: 'Views' },
           { id: 's-seasons', number: 'V6', title: 'Azeroth by season', group: 'Views' },
           { id: 't-0', number: '0', title: 'Five constraints', group: 'Behavior over numbers' },
@@ -2840,7 +2847,7 @@ class Component extends DCLogic {
         ]),
       axes: [
         { label: 'Tier', values: '1 \u00b7 2 \u00b7 3', note: 'Architectural risk and reversibility. Tier owns colour, and nothing else on this page does.' },
-        { label: 'Cost', values: 'low \u00b7 medium \u00b7 high', note: 'Art and engineering hours. Deliberately not the same as tier: 12.6 and 13.6 are where the two diverge sharply.' },
+        { label: 'Cost', values: 'low \u00b7 medium \u00b7 high', note: 'Art and engineering hours. Deliberately not the same as tier: 12.5 and 13.4 are where the two diverge sharply.' },
         { label: 'Deployment', values: n(p => p.deployment === 'live') + ' live \u00b7 ' + n(p => p.deployment === 'ptr') + ' PTR \u00b7 ' + n(p => p.deployment === 'fresh') + ' fresh', note: 'Where it can ship on a running game. Thirteen things could go into the next patch.' },
         { label: 'Layer', values: '1 to 4', note: 'Dependency ordering. Each layer is what makes the next one legible.' },
         { label: 'Change', values: n(p => p.change === 'additive') + ' additive \u00b7 ' + n(p => p.change === 'revisionary') + ' revisionary', note: 'Whether it invalidates knowledge players already have. Expensive in trust rather than in engineering.' }
@@ -2881,7 +2888,7 @@ class Component extends DCLogic {
       ...this.v2Vals(),
       footerColumns: [
         { label: 'Document', items: [{ label: 'Version 1.4' }, { label: 'December 2026' }, { label: '15 sections, 4 appendices' }] },
-        { label: 'Dataset', items: [{ label: '93 proposals' }, { label: '45 cited sources' }, { label: 'Roughly 50 named zones' }] },
+        { label: 'Dataset', items: [{ label: '94 proposals' }, { label: '45 cited sources' }, { label: 'Roughly 50 named zones' }] },
         { label: 'Reference', items: [{ label: 'Wowpedia', href: 'https://wowpedia.fandom.com' }, { label: 'Wowhead Classic', href: 'https://www.wowhead.com/classic' }] }
       ]
     };

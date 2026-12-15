@@ -3,11 +3,11 @@
     "document": "A Living Azeroth",
     "version": "1.4",
     "generated": "2026-08-01",
-    "updated": "2026-12-12",
-    "count": 93,
+    "updated": "2026-12-14",
+    "count": 94,
     "axes": {
       "tier": "Architectural risk and reversibility. 1 = cosmetic or behavioral, patchable anytime. 2 = a contained system needing engineering. 3 = architectural, touches how the world stores state.",
-      "cost": "Art and engineering hours. Deliberately separate from tier, because 12.6 and 13.6 are cases where the two diverge sharply.",
+      "cost": "Art and engineering hours. Deliberately separate from tier, because 12.5 and 13.4 are cases where the two diverge sharply.",
       "deployment": "Where it can ship on a running game, per 11.7. live = no new logic, no load at scale, nothing to exploit. ptr = needs a public test realm first. fresh = changes how gold or materials flow and cannot be introduced fairly mid-realm.",
       "ptrReason": "Why a PTR is required, per 11.7. load | exploit | stale-knowledge | taste.",
       "layer": "Dependency ordering per 11.5. 1 = the world in motion. 2 = the world reacting. 3 = the world circulating. 4 = the world on a clock.",
@@ -770,6 +770,16 @@
       "zones": ["Global"], "factions": [], "systems": ["World additions", "Economy"],
       "dependsOn": ["inward-zone-additions"], "enables": [],
       "note": "Vanilla ran the experiment already. Un'goro, Winterspring, Silithus, and the Eastern Plaguelands never die because each has a reason that is not leveling. One is usually enough, none is fatal."
+    },
+    {
+      "id": "geography-accounts",
+      "title": "Geography that accounts for itself",
+      "section": "13.6",
+      "tier": 2, "cost": "high", "deployment": "ptr", "ptrReason": "taste", "layer": 3, "change": "revisionary",
+      "zones": ["Loch Modan", "Un'goro Crater", "Ashenvale", "Azshara"],
+      "factions": [], "systems": ["World additions"],
+      "dependsOn": [], "enables": [],
+      "note": "Parts of the map do not hold together. The Stonewrought Dam lets water out of a loch that no river fills, and players were still asking on the forums in 2020 where it comes from. Ranges run along zone borders because a zone needed a wall. Forever has already redrawn dozens of maps, so the land is not fixed. Where the geography makes no sense, change it: give the lake an inlet, the river a spring, and take down a ridge that only fences a zone. Where it stays, the oddity becomes a quest that finds out why. A dam engineer who has never found the loch's source is a better answer than silence, and Un'goro already works this way: a jungle in a crater, and a pylon chain that sends players to learn what made it."
     },
     {
       "id": "water-swell",
