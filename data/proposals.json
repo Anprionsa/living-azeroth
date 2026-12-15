@@ -4,7 +4,7 @@
     "version": "1.4",
     "generated": "2026-08-01",
     "updated": "2026-12-14",
-    "count": 94,
+    "count": 95,
     "axes": {
       "tier": "Architectural risk and reversibility. 1 = cosmetic or behavioral, patchable anytime. 2 = a contained system needing engineering. 3 = architectural, touches how the world stores state.",
       "cost": "Art and engineering hours. Deliberately separate from tier, because 12.5 and 13.4 are cases where the two diverge sharply.",
@@ -967,6 +967,16 @@
       "systems": ["Loot logic", "Seasons"],
       "dependsOn": [], "enables": [],
       "note": "Forever's first raid tier keys its loot to the world: leggings that double their healing at night, boots that do more in snow, a mask that works on haunted ground, a shield that changes with the season. The world never says which of these hold. Players ask whether the Barrow Deeps counts as snow, and the only test is to hover an item and see whether its number doubled. The minimap clock names the hour as day or night, and its tooltip names the biome, the season and the weather where the player stands. If gear reads the world, the player wearing it should be able to read it too."
+    },
+    {
+      "id": "river-currents",
+      "title": "Rivers that flow",
+      "section": "15.18",
+      "tier": 2, "cost": "medium", "deployment": "ptr", "ptrReason": "exploit", "layer": 1, "change": "revisionary",
+      "zones": ["Global", "Hyjal", "Riverglades", "Durotar", "The Barrens"],
+      "factions": [], "systems": ["Ambient life"],
+      "dependsOn": [], "enables": [],
+      "note": "Hyjal Summit already has a river with a current. It carries a swimmer downstream and makes the swim upstream slow and hard. Outside the raid every river in the world is still water, and a swimmer crosses the Southfury the same way in either direction. Give the open-world rivers the same current, set per river: a slow drift in the lowland channels, a hard pull at rapids, and falls that cannot be swum up at all. Going downstream becomes a quiet way to travel, and a river becomes something to cross rather than a floor with a different texture. Lakes and the sea keep no current; the sea already has its swell under 15.1. Creatures caught in the current drift with it but never past their leash, so the river cannot be used to drag a pack away or to reset a fight."
     }
   ]
 }
