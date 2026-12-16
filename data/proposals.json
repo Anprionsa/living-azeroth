@@ -4,7 +4,7 @@
     "version": "1.4",
     "generated": "2026-08-01",
     "updated": "2026-12-16",
-    "count": 96,
+    "count": 97,
     "axes": {
       "tier": "Architectural risk and reversibility. 1 = cosmetic or behavioral, patchable anytime. 2 = a contained system needing engineering. 3 = architectural, touches how the world stores state.",
       "cost": "Art and engineering hours. Deliberately separate from tier, because 12.5 and 13.4 are cases where the two diverge sharply.",
@@ -751,6 +751,16 @@
       "factions": [], "systems": ["Art direction", "Ecology"],
       "dependsOn": ["art-variety-stance"], "enables": [],
       "note": "The Grizzled Den has young wendigos, grown ones and Old Icebeard at the back. All three are the same model at three sizes. The starting zones do the same thing everywhere (Young Nightsaber to Elder Nightsaber, Young Mottled Boar to Elder Mottled Boar). Age shows in proportion before size. Young animals run to big heads, long legs and soft coats. Old ones get scars, grey muzzles, broken tusks and a heavier stance. Build them in the original style and budget, one family at a time, starting with the starter zones. Pairs with 4.1 (the elder leads, the young follow)."
+    },
+    {
+      "id": "line-of-sight",
+      "title": "Line of sight that matches what you see",
+      "section": "12.6",
+      "tier": 2, "cost": "high", "deployment": "ptr", "ptrReason": "taste", "layer": 1, "change": "revisionary",
+      "zones": ["Global", "Warsong Gulch", "Silverpine Forest", "Stranglethorn Vale"],
+      "factions": [], "systems": ["Art direction"],
+      "dependsOn": [], "enables": [],
+      "note": "Line of sight runs on a hidden flag per object. Walls almost always block it. Trees, rocks, stumps, pillars and most placed props mostly don't (you can shoot through the rocks and stumps in Warsong Gulch). And some walls block players but not mobs (the guards at the Silverpine Sepulcher shoot through the crypt walls). Audit every object against one rule. If it's taller than a character and wider than one, it blocks sight. Thin trees, fences, brush and banners don't. A spell that's allowed to keep going out of sight (Arcane Missiles mid-channel, anything that homes) should visibly path around the obstacle instead of flying through it. Same rule for players, mobs and pets in both directions. Which also covers the imp that freezes in place when it loses sight instead of moving to get it back."
     },
     {
       "id": "inward-zone-additions",
