@@ -123,7 +123,7 @@
       "factions": [],
       "systems": ["Roads"],
       "dependsOn": [], "enables": [],
-      "note": "Camps go up on the Orgrimmar gate road, the Stormwind bridge and the street in front of the Goldshire inn, and the NPC who teaches camping already asks players not to. Within a guard's patrol, a camp pitched on a road or a gate path draws a guard who asks the owner to move it to the verge. If it is still there a few minutes later, the guard puts out the fire and returns the kit with its cooldown cleared. Beyond the patrols the road belongs to whoever camps on it. The guard never attacks, never flags and never answers a passer-by burning a foot on the fire, which neutral towns currently treat as an assault."
+      "note": "Camps go up on the Orgrimmar gate road, the Stormwind bridge and the street outside the Goldshire inn. The NPC who teaches camping already asks people not to. Players have asked three times for camps to be blocked on roads outright. Hand it to the guards instead. Inside a patrol, a camp on a road or gate path gets a guard who asks the owner to move it to the side. If it's still there a few minutes later he puts the fire out and hands the kit back with the cooldown reset. Outside the patrols nobody enforces anything. The guard never attacks or flags anyone, and never treats someone stepping in the fire as an assault (which neutral towns do now)."
     },
     {
       "id": "trade-network",
@@ -744,13 +744,13 @@
     },
     {
       "id": "age-variant-models",
-      "title": "Young and old drawn as different animals, not scaled copies",
+      "title": "Distinct models for young and elder creatures",
       "section": "12.5",
       "tier": 1, "cost": "high", "deployment": "live", "layer": 1, "change": "additive",
       "zones": ["Dun Morogh", "Teldrassil", "Durotar", "Westfall", "Loch Modan"],
       "factions": [], "systems": ["Art direction", "Ecology"],
       "dependsOn": ["art-variety-stance"], "enables": [],
-      "note": "The Grizzled Den holds young wendigos, grown ones and Old Icebeard at the back, and all three are one model at three sizes. The same shortcut runs through the starting zones, from Young Nightsaber to Elder Nightsaber and Young Mottled Boar to Elder Mottled Boar. Age changes proportion before it changes size: the young run to big heads, long legs and soft coats; the old carry scars, grey muzzles, broken tusks and a heavier stance. Drawn in the original style at the original budget, one family at a time, starting with the starter-zone families every player meets. Pairs with 4.1, where the elder leads and the young follow."
+      "note": "The Grizzled Den has young wendigos, grown ones and Old Icebeard at the back. All three are the same model at three sizes. The starting zones do the same thing everywhere (Young Nightsaber to Elder Nightsaber, Young Mottled Boar to Elder Mottled Boar). Age shows in proportion before size. Young animals run to big heads, long legs and soft coats. Old ones get scars, grey muzzles, broken tusks and a heavier stance. Build them in the original style and budget, one family at a time, starting with the starter zones. Pairs with 4.1 (the elder leads, the young follow)."
     },
     {
       "id": "inward-zone-additions",
@@ -773,13 +773,13 @@
     },
     {
       "id": "geography-accounts",
-      "title": "Geography that accounts for itself",
+      "title": "Fix geography that makes no sense, or quest for why",
       "section": "13.6",
       "tier": 2, "cost": "high", "deployment": "ptr", "ptrReason": "taste", "layer": 3, "change": "revisionary",
       "zones": ["Loch Modan", "Un'goro Crater", "Ashenvale", "Azshara"],
       "factions": [], "systems": ["World additions"],
       "dependsOn": [], "enables": [],
-      "note": "Parts of the map do not hold together. The Stonewrought Dam lets water out of a loch that no river fills, and players were still asking on the forums in 2020 where it comes from. Ranges run along zone borders because a zone needed a wall. Forever has already redrawn dozens of maps, so the land is not fixed. Where the geography makes no sense, change it: give the lake an inlet, the river a spring, and take down a ridge that only fences a zone. Where it stays, the oddity becomes a quest that finds out why. A dam engineer who has never found the loch's source is a better answer than silence, and Un'goro already works this way: a jungle in a crater, and a pylon chain that sends players to learn what made it."
+      "note": "Some of the map doesn't hold together. The Stonewrought Dam pours water out of a loch that no river fills (people were still asking about it on the forums in 2020). Mountain ranges run along zone borders because a zone needed a wall. Forever has already redrawn dozens of maps, so the land isn't fixed. Where the geography doesn't make sense, change it. Give the lake an inlet and the river a spring, and take down a ridge that only exists to fence a zone. Where it stays, put a quest there to find out why. A dam engineer who has spent years looking for the loch's source and never found it is still an answer. Un'goro already works this way (a jungle in a crater, and a pylon chain that sends you to find out what made it)."
     },
     {
       "id": "water-swell",
@@ -790,7 +790,7 @@
       "factions": [],
       "systems": ["Art direction", "Ambient life"],
       "dependsOn": [], "enables": ["tide-line", "foliage-wind"],
-      "note": "The water already rolls, scaled to each zone's wind, and a swimmer still floats level through it. A rolling surface with nothing riding it reads as broken where a flat one read as correct. Swimmers, moored boats, bobbers and flotsam rise and fall with the swell, and waves break toward the shore; at Ratchet and Powderfuse Port they currently run out to sea."
+      "note": "The water rolls now (scaled to each zone's wind) and swimmers still float dead level through it. Which looks broken in a way flat water never did. Swimmers, moored boats, bobbers and flotsam should ride the swell, and waves should break toward shore. At Ratchet and Powderfuse Port they run out to sea."
     },
     {
       "id": "tide-line",
@@ -801,7 +801,7 @@
       "factions": [],
       "systems": ["Ecology", "Seasons"],
       "dependsOn": ["water-swell"], "enables": [],
-      "note": "The ocean waterline moves a few yards over a cycle of hours. Low water uncovers tide pools with shellfish, crawlers and the odd piece of wreckage, gone again when the sea returns. Rivers and lakes do not tide. The tide changes what is on the beach and never what a player can do."
+      "note": "The ocean waterline moves a few yards over a few hours. Low water uncovers tide pools (shellfish, crawlers, the odd bit of wreckage) and the sea takes them back. Rivers and lakes don't tide. The tide changes what's on the beach, not what a player can do."
     },
     {
       "id": "storm-fronts",
@@ -812,7 +812,7 @@
       "factions": [],
       "systems": ["Seasons"],
       "dependsOn": [], "enables": ["storm-sightlines", "weather-tells", "foliage-wind"],
-      "note": "Weather is rolled per zone, so rain in Northshire stops two steps over the bridge. A front belongs to a region instead: it builds in one zone, crosses into the next over some minutes and can be seen coming. Storms end in order, the rain first and the light later. Neighbours share a climate where the map says they should, which answers the Tirisfal player who saw no rain in fifteen hours."
+      "note": "Weather is rolled per zone, so rain in Northshire stops two steps over the bridge into Elwynn. A front should belong to a region. It builds in one zone and crosses into the next over a few minutes, and you can see it coming. Rain clears first and the light comes back after. Neighboring zones share a climate where the map says they should. One Tirisfal player went fifteen hours without seeing rain."
     },
     {
       "id": "shelter-occlusion",
@@ -823,7 +823,7 @@
       "factions": [],
       "systems": ["Ambient life"],
       "dependsOn": ["npc-work-animations"], "enables": [],
-      "note": "Rain falls through the Cathedral porch, the Orgrimmar bank and the new camping tents. Roofs, awnings and pitched tents occlude rain and snow, and townsfolk step under cover when it starts, which gives 1.1's idle behavior its first weather hook."
+      "note": "Rain falls through the Cathedral porch, the Orgrimmar bank and the new camping tents. Roofs, awnings and pitched tents should block rain and snow, and townsfolk should step under cover when it starts. Which is the first weather hook for 1.1's idle behavior."
     },
     {
       "id": "storm-sightlines",
@@ -834,7 +834,7 @@
       "factions": [],
       "systems": ["Ecology", "Seasons"],
       "dependsOn": ["storm-fronts"], "enables": ["fog-as-weather"],
-      "note": "Snowstorms and sandstorms now cut sight to yards, and the threads split between asking for an off switch and asking for worse. Make the storm's reach a world rule: aggro radius, nameplate range and targeting range shorten for everyone inside it. A party can then slip past a camp in a blizzard, and nobody gains by turning the effect off. That frees particle density to become a personal accessibility setting."
+      "note": "Snowstorms and sandstorms cut sight down to a few yards now. Half the threads want an off switch and half want it worse. So make the storm's reach a world rule. Aggro radius, nameplate range and targeting range shrink for everyone inside it (a party can slip past a camp in a blizzard). Turning the effect off gains nothing after that, and particle density can be a plain accessibility setting."
     },
     {
       "id": "weather-tells",
@@ -845,7 +845,7 @@
       "factions": [],
       "systems": ["Ambient life", "Seasons"],
       "dependsOn": ["storm-fronts"], "enables": [],
-      "note": "Players asked for a weather map. An icon on the map would remove the waiting 10.9 depends on. A dockmaster, a farmer or a shaman at the Bloodhoof totems says what is coming to their own zone in the next hour or two and nothing past it, which gives short notice without telling anyone where to stand."
+      "note": "Players asked for a weather map. An icon would kill the waiting 10.9 depends on. A dockmaster, a farmer or the shaman at the Bloodhoof totems tells you what's coming to their own zone in the next hour or two and stops there. You get some notice and nobody gets told where to stand."
     },
     {
       "id": "drifting-day",
@@ -856,7 +856,7 @@
       "factions": [],
       "systems": ["Seasons"],
       "dependsOn": [], "enables": ["continental-offset", "fog-as-weather"],
-      "note": "The real-time clock shows each player the same hour of Azeroth every session and leaves Oceanic players in permanent night. A shared day of about twenty hours drifts across the week, so every schedule meets both daylight and dark. A clock per region was considered and rejected, since a group across regions would flip the sky in seconds and the hour would belong to the player instead of the world. Moonbrook's ghouls and Pyrewood's dusk already key off the hour, and since December so does raid gear that doubles at night or by day. A fixed clock gives each raid night the same half for good."
+      "note": "The real-time clock shows each player the same hour of Azeroth every session. Oceanic players have been in permanent night since launch. A shared day of about twenty hours drifts across the week, so every schedule gets daylight and dark. A clock per region was considered and dropped (a group across regions would flip the sky in seconds, and the hour would belong to the player instead of the world). Moonbrook's ghouls and Pyrewood's dusk already key off the hour. And since December so does raid gear that doubles at night or by day, which on a fixed clock means each raid night gets the same half every week."
     },
     {
       "id": "continental-offset",
@@ -867,7 +867,7 @@
       "factions": [],
       "systems": ["Seasons"],
       "dependsOn": ["drifting-day"], "enables": [],
-      "note": "Kalimdor lies west across the Great Sea, so its sun can run a few hours behind the Eastern Kingdoms. An evening player meets dusk in Westfall and full dark in the Barrens in the same session, and the boat out of Menethil sails into an earlier hour."
+      "note": "Kalimdor sits west across the Great Sea, so its sun can run a few hours behind the Eastern Kingdoms. An evening player gets dusk in Westfall and full dark in the Barrens in the same session. And the boat out of Menethil sails into an earlier hour."
     },
     {
       "id": "sky-moons",
@@ -878,7 +878,7 @@
       "factions": [],
       "systems": ["Art direction", "Seasons"],
       "dependsOn": [], "enables": [],
-      "note": "Azeroth has the White Lady and the Blue Child, and the sky shows one moon. Each takes phases on its own cycle, including a new-moon night with almost no moonlight, which answers the threads calling nights too bright and the threads calling them too dark. The skybox the relight left behind gets stars and cloud that moves and shades the ground."
+      "note": "Azeroth has two moons (the White Lady and the Blue Child) and the sky shows one. Each should run its own phase cycle, with a new-moon night that has almost no moonlight. Which covers both the threads calling nights too bright and the ones calling them too dark. The skybox the relight left behind needs stars and cloud that moves and shades the ground."
     },
     {
       "id": "night-lights",
@@ -889,7 +889,7 @@
       "factions": [],
       "systems": ["Art direction", "Ambient life"],
       "dependsOn": [], "enables": [],
-      "note": "The relight gave the night a real dark and left towns without light to push against it. Thunder Bluff shows no lights from the Mulgore flight path, and Ironforge's windows glow without lighting the snow. Gates, inn doors, docks and main streets get lamps that throw light onto the ground, lit at dusk, while guards at the gate carry torches. The dark between towns stays dark."
+      "note": "The relight made the night properly dark and left towns with nothing to push back. Thunder Bluff shows no lights from the Mulgore flight path. Ironforge's windows glow without lighting the snow outside. Gates, inn doors, docks and main streets get lamps that light the ground at dusk, and gate guards carry torches. Roads between towns stay dark."
     },
     {
       "id": "carried-light",
@@ -900,7 +900,7 @@
       "factions": [],
       "systems": ["Ecology"],
       "dependsOn": ["pack-behavior"], "enables": [],
-      "note": "The Night Watchman's Torch was the item launch loved most, and a fix that stopped it working mounted drew a 368-like thread before Blizzard reverted it as an unintended side effect. Keep it carried and keep it costly. Whatever the off hand would hold stays sheathed while it burns, and the flame shows from far off on a PvP ruleset. Wolves and spiders keep to the edge of its light."
+      "note": "The Night Watchman's Torch was the item launch loved most. A fix that stopped it working while mounted drew a 368-like thread, and Blizzard reverted it as an unintended side effect. Keep it, and keep a cost on it. The off hand stays sheathed while it burns, and the flame shows from a long way off on a PvP ruleset. Wolves and spiders keep to the edge of its light."
     },
     {
       "id": "fog-as-weather",
@@ -911,7 +911,7 @@
       "factions": [],
       "systems": ["Seasons", "Art direction"],
       "dependsOn": ["storm-sightlines", "drifting-day"], "enables": [],
-      "note": "Fog is the most argued part of the relight, from \"Please let us disable the fog\" to \"make it even worse.\" Tie it to the hour and the weather instead of the zone. Mist lies over Tirisfal and Duskwood at dawn and burns off by noon, sea fog rolls into Menethil, caves stay clear and Mulgore stays mostly open. Dense fog becomes a condition that passes, governed by 15.5 like any storm."
+      "note": "Fog is the most argued part of the relight (from \"Please let us disable the fog\" to \"make it even worse\"). Tie it to the hour and the weather instead of the zone. Mist sits over Tirisfal and Duskwood at dawn and burns off by noon. Sea fog rolls into Menethil. Caves stay clear and Mulgore stays mostly open. Dense fog becomes a condition that passes, under the same 15.5 rule as a storm."
     },
     {
       "id": "rare-timers",
@@ -922,7 +922,7 @@
       "factions": [],
       "systems": ["Ecology"],
       "dependsOn": [], "enables": [],
-      "note": "A new layer starts a zone fresh, so a rare on an eight-to-twelve-hour timer such as Humar the Pridelord cannot appear on a layer younger than that, and a hunter camping him loses the night when the layer refreshes. Keep the timer per zone and copy it onto every new layer. The world should remember how long it has been, however many copies of it are running."
+      "note": "A new layer starts a zone fresh. So a rare on an eight-to-twelve-hour timer (Humar the Pridelord) can't spawn on a layer younger than that, and the hunter camping him loses the night when the layer refreshes. Keep the timer per zone and copy it onto every new layer."
     },
     {
       "id": "capital-crowd",
@@ -933,18 +933,18 @@
       "factions": [],
       "systems": ["Ambient life"],
       "dependsOn": [], "enables": [],
-      "note": "Launch-night Ironforge held about eight people in the Commons, and the busiest thread on it passed 370 likes. Leveling zones layer as they need to. Capitals hold to as few layers as the hardware allows, because a crowd is what a city is for and nobody competes for a quest mob at the auction house. Pairs with 1.6, which fills the same streets with NPCs."
+      "note": "Launch-night Ironforge had about eight people in the Commons, and the busiest thread on it passed 370 likes. Leveling zones can layer as much as they need. Capitals should hold to as few layers as the hardware allows. A crowd is what a city is for, and nobody fights over quest mobs at the auction house. Pairs with 1.6, which fills the same streets with NPCs."
     },
     {
       "id": "surface-sound",
-      "title": "Sound that says where you are",
+      "title": "Sound that matches the surface",
       "section": "15.15",
       "tier": 1, "cost": "low", "deployment": "live", "layer": 1, "change": "additive",
       "zones": ["Booty Bay", "Stormwind", "Menethil Harbor", "Wetlands"],
       "factions": [],
       "systems": ["Ambient life"],
       "dependsOn": [], "enables": [],
-      "note": "Footsteps on Booty Bay's boards play the grass sound, other players' emotes go unheard unless targeted, and some players report the new rain's hiss leaving their ears ringing after an hour in the Wetlands. Footsteps should follow the surface, rain should sound like what it lands on, emotes should carry at speaking range, and the rain mix should soften. None of it touches a system, and it tells a player where they stand with their eyes closed."
+      "note": "Footsteps on Booty Bay's boards play the grass sound. Other players' emotes go unheard unless you target them. Some players say the new rain hiss leaves their ears ringing after an hour in the Wetlands. Footsteps should follow the surface, rain should sound like what it hits, emotes should carry at speaking range, and the rain mix should come down. None of it touches a system."
     },
     {
       "id": "foliage-wind",
@@ -955,28 +955,28 @@
       "factions": [],
       "systems": ["Art direction", "Ecology"],
       "dependsOn": ["storm-fronts", "water-swell"], "enables": [],
-      "note": "The water reads each zone's wind and the trees stand still. Canopy and brush take the same wind, scaled by the same weather, so a front arriving under 15.3 shows in the treeline before the rain reaches it."
+      "note": "The water takes each zone's wind and the trees don't. Canopy and brush should move with the same wind, scaled by the same weather. So a front coming in under 15.3 shows in the treeline before the rain gets there."
     },
     {
       "id": "world-readout",
-      "title": "The world states what the gear reads",
+      "title": "Show the conditions raid gear reads",
       "section": "15.17",
       "tier": 1, "cost": "low", "deployment": "live", "layer": 1, "change": "additive",
       "zones": ["Global", "Winterspring", "Duskwood"],
       "factions": [],
       "systems": ["Loot logic", "Seasons"],
       "dependsOn": [], "enables": [],
-      "note": "Forever's first raid tier keys its loot to the world: leggings that double their healing at night, boots that do more in snow, a mask that works on haunted ground, a shield that changes with the season. The world never says which of these hold. Players ask whether the Barrow Deeps counts as snow, and the only test is to hover an item and see whether its number doubled. The minimap clock names the hour as day or night, and its tooltip names the biome, the season and the weather where the player stands. If gear reads the world, the player wearing it should be able to read it too."
+      "note": "Forever's first raid tier keys loot to the world (leggings that double their healing at night, boots that hit harder in snow, a mask for haunted ground, a shield that changes with the season). Nothing in the game tells you which of those are active. People ask whether the Barrow Deeps counts as snow, and the only way to check is to hover the item and see if the number doubled. The minimap clock should say day or night, and its tooltip should give the biome, the season and the weather where you're standing."
     },
     {
       "id": "river-currents",
-      "title": "Rivers that flow",
+      "title": "River currents outside Hyjal",
       "section": "15.18",
       "tier": 2, "cost": "medium", "deployment": "ptr", "ptrReason": "exploit", "layer": 1, "change": "revisionary",
       "zones": ["Global", "Hyjal", "Riverglades", "Durotar", "The Barrens"],
       "factions": [], "systems": ["Ambient life"],
       "dependsOn": [], "enables": [],
-      "note": "Hyjal Summit already has a river with a current. It carries a swimmer downstream and makes the swim upstream slow and hard. Outside the raid every river in the world is still water, and a swimmer crosses the Southfury the same way in either direction. Give the open-world rivers the same current, set per river: a slow drift in the lowland channels, a hard pull at rapids, and falls that cannot be swum up at all. Going downstream becomes a quiet way to travel, and a river becomes something to cross rather than a floor with a different texture. Lakes and the sea keep no current; the sea already has its swell under 15.1. Creatures caught in the current drift with it but never past their leash, so the river cannot be used to drag a pack away or to reset a fight."
+      "note": "The river in Hyjal Summit has a current. It carries you downstream and makes swimming back up slow. Every other river in the game is still water, and you cross the Southfury the same way in either direction. Give the open-world rivers a current set per river (a slow drift in the lowlands, a hard pull at rapids, falls you can't swim up). Floating downstream becomes a way to travel. Lakes and the sea stay without current, since the sea already has the swell from 15.1. Mobs drift too but never past their leash, so the river can't be used to drag a pack off or reset a fight."
     },
     {
       "id": "harbor-breakwaters",
@@ -986,7 +986,7 @@
       "zones": ["Stormwind", "Ratchet", "Darkshore", "Wetlands", "Stranglethorn Vale"],
       "factions": [], "systems": ["Art direction"],
       "dependsOn": ["water-swell"], "enables": [],
-      "note": "Once the sea rolls under 15.1, a harbor needs a reason for flat water. Booty Bay has one in its ring of cliffs and narrow mouth. Stormwind, Ratchet and Auberdine run their docks straight off open coast, and Stormwind's walls face the sea for defense, with nothing built to break a wave. Give each a breakwater of the builders' own stone: dressed granite and a lighthouse for Stormwind, rubble and scrap for Ratchet, pale stone for Auberdine. Menethil, partway up its bay, needs only a short mole at the mouth. Inside the wall the swell drops to nothing and the moored ships sit still. The wall is also a place, with a light at its end, a few fishermen on the stones and, if 15.2 ships, its foot showing at low water. Transports keep their routes through the mouth. The engineering is no stretch for a kingdom that walled its harbor before the First War, with the Stonewrought Dam and the Thandol Span in the same world."
+      "note": "Once the sea rolls (15.1), a harbor needs a reason its water is flat. Booty Bay has one in its cliffs and narrow mouth. Stormwind, Ratchet and Auberdine run their docks straight into open water, and Stormwind's walls are there for defense. Nothing in any of them breaks a wave. Each gets a breakwater in its builders' own stone (dressed granite and a lighthouse at Stormwind, rubble and scrap at Ratchet, pale stone at Auberdine). Menethil is far enough up its bay that a short mole at the mouth covers it. Inside the wall the swell drops off and moored ships sit still. Transports keep their routes through the gap. Stormwind had a harbor before the First War and the dwarves built the Stonewrought Dam, so the engineering was never the problem."
     }
   ]
 }
