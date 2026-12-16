@@ -354,7 +354,7 @@
       "factions": [],
       "systems": ["Emergent conflict"],
       "dependsOn": ["cyclical-world-state"], "enables": [],
-      "note": "AQ's real lesson is not that permanent change is for max level, it is that permanent change must be additive. A finished bridge takes nothing from anyone who arrives later."
+      "note": "AQ's lesson is that permanent change has to add something. A finished bridge takes nothing from anyone who arrives later."
     },
     {
       "id": "server-wide-effects",
