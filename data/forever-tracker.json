@@ -272,13 +272,13 @@
   },
   {
    "id": "bg-queues",
-   "ask": "Nothing to send.",
+   "ask": "Ask for the queue estimate to reflect your faction's actual wait, and for Blizzard to say what the faction split in battlegrounds looks like.",
    "blizzard": "No post. The reporter says it was fixed as of Nov 25, 09:00 CET, and closed the issue.",
    "category": "PvP and layering",
    "community": "Solo battleground queues never popped for some players, reported from NA, EU, Asia and Taiwan (#538, #604).",
    "firstSeen": "2026-11-16",
    "fit": "bug",
-   "lastChecked": "2026-11-25",
+   "lastChecked": "2026-12-16",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -289,9 +289,13 @@
     {
      "label": "Community bug tracker #604",
      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/604"
+    },
+    {
+     "label": "Forum: BG queues on horde",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2451990"
     }
    ],
-   "status": "fixed",
+   "status": "open",
    "title": "Battleground queues don't pop for some players",
    "type": "Bug",
    "updates": [
@@ -306,6 +310,10 @@
     {
      "date": "2026-11-25",
      "note": "Reported fixed; closed."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "New problem, same entry: Horde queues past 30 minutes on reset day, even for the weekly rank quest and call to arms (271 likes). The posted average wait runs well short of the real one. Alliance players report 30-second queues."
     }
    ]
   },
@@ -620,13 +628,17 @@
    "community": "\"Since when did open racism become acceptable in WoW?\" (770+ replies, 1,495 likes) and \"Chat cesspool\" ask for real enforcement in general and trade chat, alongside the name enforcement.",
    "firstSeen": "2026-10-09",
    "fit": "compatible",
-   "lastChecked": "2026-12-11",
+   "lastChecked": "2026-12-16",
    "owner": "",
    "relayed": false,
    "sources": [
     {
      "label": "Forum: Racist Guild Name",
      "url": "https://us.forums.blizzard.com/en/wow/t/2437144"
+    },
+    {
+     "label": "Forum: Harassing players because of their guild's associations",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2451025"
     }
    ],
    "status": "open",
@@ -644,6 +656,10 @@
     {
      "date": "2026-12-11",
      "note": "Checked: still live. \"Racist Guild Name\" (750 likes, Dec 3) says a guild name can't be reported directly, only its members. No blue reply."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "A thread (676 likes) reports players joining guilds and cursing out members, or picking fights at campfires, because the guild's name ties it to a streamer's community."
     }
    ]
   },
@@ -655,7 +671,7 @@
    "community": "Hunter pets losing abilities on relog, casting interrupted by auto-attack, spellcasting timing.",
    "firstSeen": "2026-09-18",
    "fit": "bug",
-   "lastChecked": "2026-12-11",
+   "lastChecked": "2026-12-16",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -698,6 +714,10 @@
     {
      "label": "Forum: Winter's Chill not applying on low-rank Frostbolt",
      "url": "https://us.forums.blizzard.com/en/wow/t/2447714"
+    },
+    {
+     "label": "Blizzard: WoW Forever hotfixes (Dec 14 and 15 sections)",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2403040"
     }
    ],
    "status": "open",
@@ -743,6 +763,10 @@
     {
      "date": "2026-12-11",
      "note": "Dec 10 hotfixes fix Hunter traps. New reports: Winter's Chill not applying from Frostbolt ranks 1 to 9, and worg pets missing sounds."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "Dec 14: Winter's Chill now scales its chance with Frostbolt's cast time, which fixes the low-rank report. Dec 15: set bonuses for Rock Sentinel Slicer, Matron's Call and Spirit of Eskhandar now activate."
     }
    ]
   },
@@ -1027,7 +1051,7 @@
    "community": "The day runs on North American real time, so Oceanic players who play after work see only night, and anyone on a fixed schedule sees the same hour every session. \"OCE vs NA DAY/NIGHT CYCLE – Devs Want Your Feedback\" reached 4,575 likes and 1,838 replies, the largest world thread of the game. Proposals range from a 12 to 23 hour cycle to a regional clock to Kalimdor running a few hours behind the Eastern Kingdoms. Time-of-day content (Moonbrook's ghouls after dark, Pyrewood at dusk) makes it more than lighting. Raid items now key on the hour: tooltips double some bonuses at night (datamined as about 9 p.m. to 5:30 a.m. server time) and others during the day.",
    "firstSeen": "2026-09-28",
    "fit": "compatible",
-   "lastChecked": "2026-12-11",
+   "lastChecked": "2026-12-16",
    "owner": "Josh Greenfield",
    "relayed": false,
    "sources": [
@@ -1062,6 +1086,10 @@
     {
      "label": "Output Lag: raid gear that doubles at night",
      "url": "https://outputlag.com/news/wow-forevers-raid-gear-that-doubles-at-night-is-blizzards-answer-to-best-in-slot-and-not-every-raider-is-happy/"
+    },
+    {
+     "label": "Kaivax: the WoW Forever 1.60.2 PTR",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2452142"
     }
    ],
    "status": "acknowledged",
@@ -1087,6 +1115,10 @@
     {
      "date": "2026-12-11",
      "note": "Podcast 10: no change planned yet. Raid gear with day and night bonuses gives the clock a mechanical stake, since a guild's raid hour now decides which items work."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "A player checked the 1.60.2 PTR and found no change to the cycle."
     }
    ]
   },
@@ -1141,7 +1173,7 @@
    "community": "A full run is worth about 1 to 1.5 bars. 9 to 18 XP per elite in Ragefire Chasm. Groups run each dungeon once, skip every pack, and never come back. Defenders say a first clear pays about three runs' worth. The Oct 1 quest XP cut set off the beta's biggest argument: three threads past 1,000 replies in a week. Healers, tanks, and friends-and-family groups level through dungeons.",
    "firstSeen": "2026-09-19",
    "fit": "compatible",
-   "lastChecked": "2026-11-20",
+   "lastChecked": "2026-12-16",
    "owner": "Josh Greenfield",
    "relayed": false,
    "sources": [
@@ -1216,6 +1248,10 @@
     {
      "label": "Forum: Podcast 8 summary",
      "url": "https://us.forums.blizzard.com/en/wow/t/podcast-8-summary/2422612"
+    },
+    {
+     "label": "Forum: Dungeon XP should have been buffed",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2451210"
     }
    ],
    "status": "fixed",
@@ -1281,6 +1317,10 @@
     {
      "date": "2026-11-20",
      "note": "Hotfix: each dungeon can be reset and entered 5 times per hour, down from 10. Aimed at farming loops, not leveling groups."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "Second wave after a month of questing: \"Dungeon XP should have been BUFFED, not nerfed\" (230 likes, Dec 15) and \"Can we buff dungeon xp already? I am burnt on questing\" (45)."
     }
    ]
   },
@@ -1350,7 +1390,7 @@
    "community": "Accounts suspected of buying or selling gold lose trade, mail, guild bank and auction house access while Blizzard investigates. Players report strangers mailing streamers exactly 7 gold from characters deleted right after, so the mail can't be returned (unverified). Others were held after a friend gave them gold. Nobody knows whether gold between guildmates is safe.",
    "firstSeen": "2026-10-13",
    "fit": "compatible",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-12-16",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -1361,6 +1401,10 @@
     {
      "label": "Forum: 7 gold mailed to streamers",
      "url": "https://us.forums.blizzard.com/en/wow/t/2380970"
+    },
+    {
+     "label": "Forum: Zul'Farrak gold farming",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2452662"
     }
    ],
    "status": "acknowledged",
@@ -1378,6 +1422,10 @@
     {
      "date": "2026-11-27",
      "note": "A Blizzard staffer says support has no involvement in the holds."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "A thread (150 likes) says Warriors and Balance Druids are farming about 100 gold an hour in Zul'Farrak. Player claim, no response."
     }
    ]
   },
@@ -1569,7 +1617,7 @@
    "community": "Players on PvP rulesets can't create Horde characters in North America or Alliance on EU Roleplay-PvP, which splits friends who planned to play together (\"Horde faction lock preventing friends from playing together\"). On the EU forums: \"So sad to feel forced to play Alliance.\"",
    "firstSeen": "2026-10-27",
    "fit": "reversal",
-   "lastChecked": "2026-12-11",
+   "lastChecked": "2026-12-16",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -1588,6 +1636,10 @@
     {
      "label": "Forum: Horde now locked out of RP-PvP ruleset",
      "url": "https://us.forums.blizzard.com/en/wow/t/2447945"
+    },
+    {
+     "label": "Forum: PSA: Horde RPPvP character creation is unlocked",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2446773"
     }
    ],
    "status": "wont-change",
@@ -1609,6 +1661,10 @@
     {
      "date": "2026-12-11",
      "note": "A player on the US forums reports Horde creation now closed on RP-PvP as well, which would leave no PvP ruleset open to new Horde characters. Player report, not confirmed by Blizzard."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "Horde creation on RP-PvP looks like it's toggling. A Dec 11 post said it had opened, and the Dec 12 post said it had closed again. Player reports both ways; Blizzard hasn't posted."
     }
    ]
   },
@@ -1958,6 +2014,41 @@
     {
      "date": "2026-10-07",
      "note": "Logged from the working notes."
+    }
+   ]
+  },
+  {
+   "id": "hardcore-ruleset",
+   "ask": "It's dated and the rules are out. The asks that can still move are the PvP and griefing rules (zone disruption, flagging), so read those closely before launch.",
+   "blizzard": "Hardcore goes live February 4 at 3:00 p.m. PST. Death is permanent (a dead character can transfer out to another ruleset, never back). No auto-flagging for PvP, and battlegrounds are off. Self-Found is optional at creation and blocks mail, trade and the auction house. Dungeons carry a 24-hour lockout below 60. Duels to the death through /makgora. Legacy points from other rulesets don't count in Hardcore.",
+   "category": "PvP and layering",
+   "community": "Players asked for at least a rough window (\"Forever Hardcore!\", Dec 13). The date landed during a night of US East disconnects, which the top reply pointed out. The raid launch has people worried Hardcore content will ship untested.",
+   "firstSeen": "2026-12-13",
+   "fit": "matches",
+   "lastChecked": "2026-12-16",
+   "owner": "Kaivax",
+   "relayed": false,
+   "sources": [
+    {
+     "label": "Blizzard: Hardcore ruleset goes live February 4",
+     "url": "https://news.blizzard.com/en-us/article/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4"
+    },
+    {
+     "label": "Forum: Forever Hardcore!",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2448890"
+    },
+    {
+     "label": "Forum: Get ready, HC coming Feb 4th",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2452963"
+    }
+   ],
+   "status": "change-coming",
+   "title": "Hardcore ruleset date and rules",
+   "type": "Design",
+   "updates": [
+    {
+     "date": "2026-12-16",
+     "note": "Blizzard announces Hardcore for February 4 with the full ruleset."
     }
    ]
   },
@@ -2405,7 +2496,7 @@
    "community": "\"Wow Forever; No Dungeon Finder. It's a problem\" (779 likes, 556 replies) asks for an automatic queue. \"Waiting in Group Finder for HOURS\" (424 likes, Dec 8) calls the manual tool a bottleneck where groups pick from DPS tier lists. Players on the smaller roleplay rulesets report five or so people listed at a time. The podcast host asked for a way to remove a player who holds a listed group hostage.",
    "firstSeen": "2026-11-16",
    "fit": "compatible",
-   "lastChecked": "2026-12-11",
+   "lastChecked": "2026-12-16",
    "owner": "Nora Mills",
    "relayed": false,
    "sources": [
@@ -2424,6 +2515,10 @@
     {
      "label": "WoW Forever Podcast, episode 10 (design philosophy)",
      "url": "https://www.youtube.com/watch?v=7ZpIqLlEYKw"
+    },
+    {
+     "label": "Forum: Group Finder needs to be automated",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2451863"
     }
    ],
    "status": "acknowledged",
@@ -2437,6 +2532,10 @@
     {
      "date": "2026-12-10",
      "note": "Podcast 10: Mills describes the filtering fixes and the longer listing timer."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "\"Group Finder needs to be automated\" (283 likes, Dec 15) describes four groups waiting on a tank while a lone DPS grabs the one that shows up. Asks for an automatic match that only works from the dungeon's stone."
     }
    ]
   },
@@ -3187,6 +3286,41 @@
    ]
   },
   {
+   "id": "pvp-gear-ilvl",
+   "ask": "Check the PTR versions piece by piece and report any that lost stats, with the item name. That's the fastest way to get the mistakes out before live.",
+   "blizzard": "Kaivax (Dec 15): \"Yes. We've been working on updates to PvP items.\" Epic PvP armor goes to item level 68, epic chests and legs to 70, and Rank 14 weapons to 68 with their stats shifted toward Stamina. The changes will be confirmed in the next hotfixes post.",
+   "category": "PvP and layering",
+   "community": "Once the Dec 14 raid buffs landed, \"Is PvP Gear going to be updated as well?\" (462 likes) asked for the same treatment. On the 1.60.2 PTR one tester says some PvP pieces gained item level but lost stats (the Premier Grand Marshal's Tome of Restoration).",
+   "firstSeen": "2026-12-15",
+   "fit": "compatible",
+   "lastChecked": "2026-12-16",
+   "owner": "Kaivax",
+   "relayed": false,
+   "sources": [
+    {
+     "label": "Forum: Is PvP gear going to be updated as well?",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2450860"
+    },
+    {
+     "label": "Forum: PvP gear oversights (PTR)",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2452769"
+    }
+   ],
+   "status": "change-coming",
+   "title": "PvP gear behind raid gear",
+   "type": "Design",
+   "updates": [
+    {
+     "date": "2026-12-15",
+     "note": "Kaivax confirms PvP item updates are coming."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "PTR testers start reporting stat mistakes."
+    }
+   ]
+  },
+  {
    "id": "queues-login",
    "ask": "Nothing to send.",
    "blizzard": "Stone called the turnout insane and said they were scaling up. No longer the main topic by Sept 18.",
@@ -3349,13 +3483,13 @@
   },
   {
    "id": "raid-date",
-   "ask": "Date is settled, and tuning has moved three times in three days. Feedback that names specific bosses, consumable costs and the healing load lands better than general difficulty complaints.",
-   "blizzard": "The date held. Raids opened Dec 9 at 3:00 p.m. PST in all regions: Barrow Deeps (10 players, 8 bosses), Hyjal Summit (20 players, 13 bosses) and Onyxia's Lair (40 players). Barrow Deeps' last three bosses sit behind a reputation-gated door, so it can't be cleared in week one. Greenfield after night one: the raids were \"a harder than we expected,\" and \"this likely overshot a bit.\" Dec 10: enemy melee damage cut 25% in both new raids, with 10 to 20% health cuts on ten bosses. Dec 11: consumable costs cut and stat elixirs extended, to \"relieve pressure on the heaviest raid bottlenecks\"; Anara Chillwind's Singularity and Starfall in Hyjal cut 35% and made resistible.",
+   "ask": "The tuning question is mostly answered. What's left is consumables (a world-first guild spent an estimated 12,500 to 15,400 gold across its first clears). Ask for the cost of a normal guild's clear after the Dec 16 cuts, and for the January podcast to put a number on it.",
+   "blizzard": "The date held. Raids opened Dec 9 at 3:00 p.m. PST in all regions: Barrow Deeps (10 players, 8 bosses), Hyjal Summit (20 players, 13 bosses) and Onyxia's Lair (40 players). Barrow Deeps' last three bosses sit behind a reputation-gated door, so it can't be cleared in week one. Greenfield after night one: the raids were \"a harder than we expected,\" and \"this likely overshot a bit.\" Dec 10: enemy melee damage cut 25% in both new raids, with 10 to 20% health cuts on ten bosses. Dec 11: consumable costs cut and stat elixirs extended, to \"relieve pressure on the heaviest raid bottlenecks\"; Anara Chillwind's Singularity and Starfall in Hyjal cut 35% and made resistible. Dec 16 (dev team): \"the launch difficulty of the raids missed the mark in terms of our philosophy around the level of challenge and approachability intended for WoW: Forever.\" No public raid testing is a choice they're keeping. Consumable and material availability is under discussion, and the January podcast will cover the process and the consumable paradigm.",
    "category": "Leveling and difficulty",
    "community": "\"Please delay the raids. Dec 9th is way too soon\" (182 replies). The roadmap puts Barrow Deeps, Hyjal Summit, and Onyxia five weeks after launch. A slower leveling journey and a December raid date pull against each other; being ready means roughly six hours a day.",
    "firstSeen": "2026-10-09",
    "fit": "compatible",
-   "lastChecked": "2026-12-11",
+   "lastChecked": "2026-12-16",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -3394,6 +3528,22 @@
     {
      "label": "Blizzard: WoW Forever hotfixes, Dec 11",
      "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+    },
+    {
+     "label": "Blizzard: WoW Forever hotfixes (Dec 14 and 15 sections)",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2403040"
+    },
+    {
+     "label": "Dev team: additional raid adjustments, Dec 16",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2452302"
+    },
+    {
+     "label": "Forum: Estimated 12-15k gold in consumes for world first",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2451700"
+    },
+    {
+     "label": "Forum: Forever raids did not reset on the weekly",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2451807"
     }
    ],
    "status": "wont-change",
@@ -3423,18 +3573,22 @@
     {
      "date": "2026-12-11",
      "note": "Consumables adjusted: flask herb cost 30 to 20 and secondary reagent 10 to 6, 30-minute stat elixirs now last an hour, Firewater 30 minutes, and Undermine supply crates yield more, now with Dark Rune and Death Lotus. Same-day hotfixes soften Anara Chillwind in Hyjal. Raid item changes are due Dec 14 (see Raid loot isn't an upgrade)."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "Three more rounds. Dec 14 cut the Underdusk Frenzies' melee hard. Dec 15 took 15% off all trash health in both raids and cut a dozen boss abilities (Anara's Lunar Mark now hits 4 targets). Dec 16 the dev team said the launch difficulty \"missed the mark\" and rolled out cuts to the health and damage of almost every encounter. Umbrinoth stays untouched as an optional boss. Some players report raid lockouts didn't reset after the Dec 15 maintenance."
     }
    ]
   },
   {
    "id": "raid-dps-balance",
    "ask": "Bring parse data by boss and by spec, as the mage and healer threads do. Blizzard has said balance follows raid data, so per-boss numbers are what move it.",
-   "blizzard": "Zierhut (podcast 10, Dec 10): the hunter changes were meant to be surgical, aimed at a melee-weaving build that sat far above every other, and killing that build wasn't the intent. Rogues were raised because \"rogues need to be the highest single target damage in a standstill fight.\" Holy Paladin is meant to be the best tank and single-target healer, which meters understate; \"we are on board with more increases to them as we need them.\" Druid and Shaman talent revisions are hoped for in the next patch, which Greenfield placed around spring 2027.",
+   "blizzard": "Zierhut (podcast 10, Dec 10): the hunter changes were meant to be surgical, aimed at a melee-weaving build that sat far above every other, and killing that build wasn't the intent. Rogues were raised because \"rogues need to be the highest single target damage in a standstill fight.\" Holy Paladin is meant to be the best tank and single-target healer, which meters understate; \"we are on board with more increases to them as we need them.\" Druid and Shaman talent revisions are hoped for in the next patch, which Greenfield placed around spring 2027. Dec 15: healing buffs for Holy Paladin, Priest and Restoration Shaman, plus the Warrior pass, all shipped as previewed by Kaivax on Dec 11. Nothing yet for Mage or Hunter.",
    "category": "Classes",
    "community": "With a week of raid logs, \"Mage is currently the worst DPS class in the game\" (242 likes) puts Frost last on every Hyjal boss at about half a Subtlety rogue, and Arcane, the best mage spec, below seven hybrid specs. A data thread (62 likes) finds Holy Paladin and Restoration Shaman parsing well below Restoration Druid and Holy Priest on every boss. \"How my Hunter feels after the nerfs\" (386 likes) says the early-December cuts reached past melee weaving into leveling. A warrior thread collects battleground statistics and logs (192 likes).",
    "firstSeen": "2026-12-10",
    "fit": "compatible",
-   "lastChecked": "2026-12-11",
+   "lastChecked": "2026-12-16",
    "owner": "Kris Zierhut",
    "relayed": false,
    "sources": [
@@ -3457,6 +3611,26 @@
     {
      "label": "WoW Forever Podcast, episode 10 (design philosophy)",
      "url": "https://www.youtube.com/watch?v=7ZpIqLlEYKw"
+    },
+    {
+     "label": "Kaivax: class tuning incoming, Dec 15",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2447984"
+    },
+    {
+     "label": "Blizzard: WoW Forever hotfixes (Dec 14 and 15 sections)",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2403040"
+    },
+    {
+     "label": "Forum: I quit mage",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2450845"
+    },
+    {
+     "label": "Forum: Hunters are in an awful place",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2451325"
+    },
+    {
+     "label": "Forum: Rogues by far top DPS",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2452333"
     }
    ],
    "status": "acknowledged",
@@ -3470,18 +3644,22 @@
     {
      "date": "2026-12-11",
      "note": "Mage and healer threads post the first per-boss data."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "Dec 15 maintenance shipped the healer pass (Holy Shock and Penance base healing doubled, Riptide on an 8-second cooldown with an initial tick, Power Infusion now always hits the Priest too) and a Warrior pass (Mortal Strike to 150% weapon damage, Spearing Strike now generates rage). Dec 14 fixed Winter's Chill so low-rank Frostbolt applies it at the same overall rate. Mage threads keep growing (\"I QUIT MAGE\", 593 likes) and hunters say mana and the nerfs have left them behind (391 likes). One thread says rogues are far ahead of every other DPS."
     }
    ]
   },
   {
    "id": "raid-loot-upgrades",
-   "ask": "Judge the Dec 14 changes against the 20-flask arithmetic: a clear should return more than it costs. The power ceiling is stated policy, so the asks that can land are reward per clear (more drops, cheaper consumables) and conditions a raid can actually meet.",
+   "ask": "Check a few drops against the pre-raid items they replace now. If a clear still costs more in consumables than it returns, say so with the numbers, now that the Dec 16 cuts lower the consumable bill too.",
    "blizzard": "Kaivax (Dec 11): hotfixes expected Monday, Dec 14 rework most raid drops. Items from the first half of each raid get changes to make them more useful, and the second half gets modest item level increases. \"we've made a long-term commitment to minimizing the increase of player power in WoW: Forever.\" Players are told to keep their drops. Zierhut (podcast 10): the reputation vendor sells supplements and never primary gear, because a currency price turns a drop into a chore.",
    "category": "Raids and endgame",
    "community": "\"So, why even raid?\" (785 likes in its first day) says a character close to pre-raid best gains under 5% from the whole tier, so the weekly consumable bill buys almost nothing. \"20 Flasks, 5 Raid Bosses, Zero Upgrades\" (316 likes) lists a ten-player clear: the best drop was +10 Stamina and +2 attack power over a quest blue. \"Horizontal progression is literally poison for the game\" (191 likes) expects attendance to fall off. A smaller camp defends the cap. Conditional items (doubled at night, in snow, against undead) read to many as sidegrades with a condition attached.",
    "firstSeen": "2026-12-11",
    "fit": "compatible",
-   "lastChecked": "2026-12-11",
+   "lastChecked": "2026-12-16",
    "owner": "Kris Zierhut",
    "relayed": false,
    "sources": [
@@ -3504,9 +3682,21 @@
     {
      "label": "Output Lag: raid gear that doubles at night",
      "url": "https://outputlag.com/news/wow-forevers-raid-gear-that-doubles-at-night-is-blizzards-answer-to-best-in-slot-and-not-every-raider-is-happy/"
+    },
+    {
+     "label": "Blizzard: WoW Forever hotfixes (Dec 14 and 15 sections)",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2403040"
+    },
+    {
+     "label": "Forum: RIP Horizontal progression",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2450113"
+    },
+    {
+     "label": "ForeverChanges: Dec 14 raid item changes",
+     "url": "https://foreverchanges.pro/"
     }
    ],
-   "status": "change-coming",
+   "status": "fixed",
    "title": "Raid loot isn't an upgrade",
    "type": "Design",
    "updates": [
@@ -3517,6 +3707,10 @@
     {
      "date": "2026-12-11",
      "note": "Kaivax announces item changes for Dec 14 and restates the commitment to minimal power growth."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "Shipped Dec 14: \"Most gear rewards from raid encounters in Barrow Deeps, Hyjal Summit, and Onyxia's Lair have been modestly improved.\" ForeverChanges counts 378 items changed. The Wild King quest got a reward on Dec 15. The other side showed up the same day (\"RIP Horizontal progression\", 446 likes)."
     }
    ]
   },
@@ -3528,7 +3722,7 @@
    "community": "A thread reads Forever as vertical progression despite the horizontal framing at BlizzCon, and asks for a hard power ceiling in the style of Guild Wars 2 or Elder Scrolls Online. Replies say BlizzCon promised chase items keeping old tiers relevant, not full horizontal progression, and that a subscription game needs numbers to go up.",
    "firstSeen": "2026-09-26",
    "fit": "reversal",
-   "lastChecked": "2026-12-11",
+   "lastChecked": "2026-12-16",
    "owner": "Tim Jones",
    "relayed": false,
    "sources": [
@@ -3551,6 +3745,14 @@
     {
      "label": "Kaivax: raid items update incoming, Dec 11",
      "url": "https://us.forums.blizzard.com/en/wow/t/2447823"
+    },
+    {
+     "label": "Blizzard: WoW Forever hotfixes (Dec 14 and 15 sections)",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2403040"
+    },
+    {
+     "label": "Forum: RIP Horizontal progression",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2450113"
     }
    ],
    "status": "wont-change",
@@ -3576,6 +3778,10 @@
     {
      "date": "2026-12-11",
      "note": "Kaivax restates the policy: \"a long-term commitment to minimizing the increase of player power.\" Reaction now runs the other way, with the largest threads asking for more power from raid loot. Tracked under Raid loot isn't an upgrade."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "Dec 14 item buffs shipped with the note: \"we've made a long-term commitment to minimizing the increase of player power in WoW: Forever.\" The pro-ceiling camp reads the buffs as the start of power creep (\"RIP Horizontal progression\", 446 likes; \"Might as well just raise the level at that point\")."
     }
    ]
   },
@@ -3784,7 +3990,7 @@
    "community": "A large ask across many threads. Launch has Normal, PvP, and Roleplaying, with Hardcore later; Roleplaying runs on Normal rules. RP isn't selectable in the beta at all. With no transfers between rulesets and the PvP ruleset locking the account to one faction, an RP player who wants world PvP gives up either the community or the danger on every character.",
    "firstSeen": "2026-09-23",
    "fit": "compatible",
-   "lastChecked": "2026-11-09",
+   "lastChecked": "2026-12-16",
    "owner": "",
    "relayed": false,
    "sources": [
@@ -3807,6 +4013,10 @@
     {
      "label": "Kaivax: PvP faction balance updates, Nov 10",
      "url": "https://us.forums.blizzard.com/en/wow/t/2408781"
+    },
+    {
+     "label": "Forum: Is RP-PvP a failing experiment?",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2452581"
     }
    ],
    "status": "fixed",
@@ -3832,6 +4042,10 @@
     {
      "date": "2026-11-09",
      "note": "Kaivax's PvP faction balance post names \"EU Roleplay-PvP\" alongside the PvP rulesets, so an RP-PvP ruleset shipped. The reversal itself wasn't found in an official post."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "\"Is RP-PvP a failing experiment?\" (211 likes): a guild leader on the ruleset reports few level 60s for raid pugs in week two. Replies say most players are still leveling."
     }
    ]
   },
@@ -4284,13 +4498,13 @@
   },
   {
    "id": "skyborne-sd-models",
-   "ask": "Launch ships without them, but there's a date. Hold the early 2027 models to the art cohesion checks: detail painted densely into the surface, metal that reads as metal, an earthy palette.",
+   "ask": "Testable now. Ask for eye color in SD and for the HD hairstyles to keep their shapes in SD. Both are feature parity on a race people paid for, which is the strongest framing.",
    "blizzard": "Committed (Oct 7): SD Skyborne models in early 2027, the first major update. Blizzard agrees the HD Skyborne are \"jarring\" beside SD models and the world.",
    "category": "Skyborne",
    "community": "The HD toggle doesn't work on Skyborne. Called a broken promise that needs fixing by launch. One guess: the SD models aren't finished.",
    "firstSeen": "2026-09-17",
    "fit": "compatible",
-   "lastChecked": "2026-12-11",
+   "lastChecked": "2026-12-16",
    "owner": "Josh Greenfield",
    "relayed": false,
    "sources": [
@@ -4313,6 +4527,18 @@
     {
      "label": "4Gamers: Stone and Longdale interview (Chinese)",
      "url": "https://www.4gamers.com.tw/news/detail/82510/wow-forever-gdkp-ban-europe-america-sd-high-elf"
+    },
+    {
+     "label": "Kaivax: the WoW Forever 1.60.2 PTR",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2452142"
+    },
+    {
+     "label": "Forum: SD Skelf model feedback",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2452217"
+    },
+    {
+     "label": "Warcraft Tavern: 1.60.2 on the PTR with Skyborne SD models",
+     "url": "https://www.warcrafttavern.com/forever/news/wow-forever-patch-1-60-2-is-on-the-ptr-includes-skyborne-sd-models"
     }
    ],
    "status": "change-coming",
@@ -4338,6 +4564,10 @@
     {
      "date": "2026-12-11",
      "note": "Checked: no change before the committed early 2027 update."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "The 1.60.2 PTR (opened Dec 15) has Skyborne SD models, plus new faction icons for the High Order and the Windshapers. First feedback: the female models and hairstyles match TBC Classic well. The male model's open mouth reads badly, the Prince and Braided Tail hairstyles changed, tattoos come out symmetrical, and SD has no eye color choice (it follows skin color)."
     }
    ]
   },
@@ -4882,6 +5112,41 @@
    ]
   },
   {
+   "id": "us-east-disconnects",
+   "ask": "Report it with times and a traceroute through the support site. A thread with region, time and world latency numbers gets further than \"is it down\".",
+   "blizzard": "No response found yet. Battle.net was hit by a confirmed DDoS on Nov 12, which is part of why people assume one now.",
+   "category": "Launch and performance",
+   "community": "US East players report weeks of lag spikes and disconnects, worst around Dec 15 and 16 (\"Lag and disconnects, US East, yet again\", 137 likes; \"DDoS again?\", 128; \"What is wrong with your east coast servers\", 97). Some call it a DDoS. That isn't confirmed.",
+   "firstSeen": "2026-12-15",
+   "fit": "bug",
+   "lastChecked": "2026-12-16",
+   "owner": "",
+   "relayed": false,
+   "sources": [
+    {
+     "label": "Forum: Lag and disconnects, US East, yet again",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2451665"
+    },
+    {
+     "label": "Forum: DDoS again?",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2452912"
+    },
+    {
+     "label": "Forum: What is wrong with your east coast servers",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2450990"
+    }
+   ],
+   "status": "open",
+   "title": "Lag and disconnects on US East",
+   "type": "Bug",
+   "updates": [
+    {
+     "date": "2026-12-16",
+     "note": "Disconnect threads spike over two nights."
+    }
+   ]
+  },
+  {
    "id": "warlock-pet-health",
    "ask": "Retest pet health at 60 after Dec 8 against the pre-Oct 15 numbers.",
    "blizzard": "No word on the Oct 15 drop. Pet crit (Oct 13): pets have a baseline crit and take only the master's crit stat; scaling stays off until the baseline is removed (#331). Dec 8: hunter and warlock pet base health and health scaling +25%, auto attack -20%, called a bug fix; Health Funnel +25%.",
@@ -4932,13 +5197,21 @@
    "community": "\"Warrior need be able to charge in combat for pvp\" (200 replies). Ranged classes now have more ways to keep warriors out of melee, so with rage fixed the warrior complaint moved to reaching targets.",
    "firstSeen": "2026-10-09",
    "fit": "compatible",
-   "lastChecked": "2026-12-11",
+   "lastChecked": "2026-12-16",
    "owner": "",
    "relayed": false,
    "sources": [
     {
      "label": "Forum: Warrior mobility rework, Charge and Intercept",
      "url": "https://us.forums.blizzard.com/en/wow/t/2445578"
+    },
+    {
+     "label": "Kaivax: class tuning incoming, Dec 15",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2447984"
+    },
+    {
+     "label": "Blizzard: WoW Forever hotfixes (Dec 14 and 15 sections)",
+     "url": "https://us.forums.blizzard.com/en/wow/t/2403040"
     }
    ],
    "status": "open",
@@ -4952,6 +5225,10 @@
     {
      "date": "2026-12-11",
      "note": "Checked: still asked after launch, now as player-written mobility reworks (Dec 1, Dec 10). No response."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "Dec 15 Warrior pass, aimed at PvP: Spearing Strike generates 15 rage on a 15-second cooldown and hits harder through physical absorbs (Ice Barrier, Power Word: Shield), Mortal Strike deals 150% weapon damage, Fury Enrage now procs when hit, and Iron Will is a 3-point talent (15% shorter fears and stuns). Charge in combat is still not part of it."
     }
    ]
   },
@@ -7226,6 +7503,16 @@
      "id": "raid-loot-upgrades",
      "strength": "direct",
      "why": "He posted the Dec 11 raid items update."
+    },
+    {
+     "id": "pvp-gear-ilvl",
+     "strength": "direct",
+     "why": "He confirmed the PvP item updates on Dec 15."
+    },
+    {
+     "id": "hardcore-ruleset",
+     "strength": "likely",
+     "why": "Ruleset and schedule announcements come through his posts."
     }
    ],
    "name": "Kaivax",
@@ -7826,5 +8113,5 @@
    "why": "No server or PvP engineer is named, and there was no blue reply."
   }
  ],
- "exported": "2026-12-12"
+ "exported": "2026-12-16"
 }
