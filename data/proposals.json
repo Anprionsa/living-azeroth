@@ -3,8 +3,8 @@
     "document": "A Living Azeroth",
     "version": "1.4",
     "generated": "2026-08-01",
-    "updated": "2026-12-14",
-    "count": 95,
+    "updated": "2026-12-16",
+    "count": 96,
     "axes": {
       "tier": "Architectural risk and reversibility. 1 = cosmetic or behavioral, patchable anytime. 2 = a contained system needing engineering. 3 = architectural, touches how the world stores state.",
       "cost": "Art and engineering hours. Deliberately separate from tier, because 12.5 and 13.4 are cases where the two diverge sharply.",
@@ -977,6 +977,16 @@
       "factions": [], "systems": ["Ambient life"],
       "dependsOn": [], "enables": [],
       "note": "Hyjal Summit already has a river with a current. It carries a swimmer downstream and makes the swim upstream slow and hard. Outside the raid every river in the world is still water, and a swimmer crosses the Southfury the same way in either direction. Give the open-world rivers the same current, set per river: a slow drift in the lowland channels, a hard pull at rapids, and falls that cannot be swum up at all. Going downstream becomes a quiet way to travel, and a river becomes something to cross rather than a floor with a different texture. Lakes and the sea keep no current; the sea already has its swell under 15.1. Creatures caught in the current drift with it but never past their leash, so the river cannot be used to drag a pack away or to reset a fight."
+    },
+    {
+      "id": "harbor-breakwaters",
+      "title": "Breakwaters for the open-coast harbors",
+      "section": "15.19",
+      "tier": 1, "cost": "medium", "deployment": "live", "layer": 1, "change": "additive",
+      "zones": ["Stormwind", "Ratchet", "Darkshore", "Wetlands", "Stranglethorn Vale"],
+      "factions": [], "systems": ["Art direction"],
+      "dependsOn": ["water-swell"], "enables": [],
+      "note": "Once the sea rolls under 15.1, a harbor needs a reason for flat water. Booty Bay has one in its ring of cliffs and narrow mouth. Stormwind, Ratchet and Auberdine run their docks straight off open coast, and Stormwind's walls face the sea for defense, with nothing built to break a wave. Give each a breakwater of the builders' own stone: dressed granite and a lighthouse for Stormwind, rubble and scrap for Ratchet, pale stone for Auberdine. Menethil, partway up its bay, needs only a short mole at the mouth. Inside the wall the swell drops to nothing and the moored ships sit still. The wall is also a place, with a light at its end, a few fishermen on the stones and, if 15.2 ships, its foot showing at low water. Transports keep their routes through the mouth. The engineering is no stretch for a kingdom that walled its harbor before the First War, with the Stonewrought Dam and the Thandol Span in the same world."
     }
   ]
 }
